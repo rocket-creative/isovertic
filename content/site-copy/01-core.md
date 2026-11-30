@@ -107,7 +107,7 @@ A traditional agency puts planners, writers, designers, developers, and account 
 
 Diagram: price
 
-AI now does most of the production work. That work is research, first drafts, layouts, and code. AI cannot tell you whether a sentence about your assay is right. It cannot tell you whether your contact form leaks private information.
+AI now does most of the production work. That work is research, first drafts, layouts, and code. A year ago this website was a $34,000 project. Today it is $4,995. A $74,000 catalog site now starts at $9,995. AI cannot tell you whether a sentence about your assay is right. It cannot tell you whether your contact form leaks private information.
 
 The two of us check those things.
 

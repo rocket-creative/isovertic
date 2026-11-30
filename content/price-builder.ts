@@ -46,6 +46,7 @@ export const builderGroups: BuilderGroup[] = [
       { id: "care", name: "Care", detail: "Hosting, daily backups, uptime checks, and security updates.", monthly: 50, choice: "care" },
       { id: "care-plus", name: "Care Plus", detail: "Everything in Care, plus one hour of changes each month.", monthly: 150, choice: "care" },
       { id: "catalog-care", name: "Catalog Care", detail: "For large catalog sites. Two hours of changes, and your requests are answered first.", monthly: 300, choice: "care" },
+      { id: "care-unlimited", name: "Care Unlimited", detail: "Everything in Care, plus unlimited changes by email. Ready within one business day, and live when you approve.", monthly: 495, choice: "care" },
     ],
   },
   {

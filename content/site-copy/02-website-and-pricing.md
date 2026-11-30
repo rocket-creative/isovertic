@@ -136,8 +136,11 @@ H2: What the website costs per month after launch
 | Care | $50 a month | We host the site, back it up every day, watch that it stays online, and install security updates |
 | Care Plus | $150 a month | Everything in Care, plus one hour of changes each month |
 | Catalog Care | $300 a month | For large, busy catalog sites. Everything in Care, plus two hours of changes, and we answer your requests first |
+| Care Unlimited | $495 a month | Everything in Care, plus unlimited changes. You email the change, it is ready within one business day, and nothing goes live until you approve it |
 
 Changes beyond your plan cost $125 an hour. We bill in half hour steps. You can also host the site yourself, because it is yours.
+
+**How Care Unlimited works.** Anyone on your approved list emails the change in plain words and attaches any files. Our AI assistant makes the change. George or Kristen checks it. You get a private link to review, and it goes live when you approve it. Every change is logged with who asked, who approved, and what changed, and any change can be undone. The site has no login page and no add ons, so there is nothing for an attacker to break into.
 
 ## Proof
 
@@ -234,6 +237,13 @@ Design, first drafts, and code used to be most of the bill. AI now does a first 
 Image: /images/figures/website-who-does-what.svg | AI does the first pass at design, drafts, and code. People decide what the site says, check that it is true, and make it safe.
 
 Some agencies kept their prices and their profit where they were, and we lowered our prices.
+
+| The same website | A year ago | Today |
+|---|---|---|
+| Up to 15 pages, written, designed, built, and secured | $34,000 | $4,995 |
+| A catalog or large site built from your data | $74,000 | from $9,995 |
+
+The pages, the checks, and the people did not change. The hours did. The production work that took a team three months now takes days, and you pay for the expert time that is left.
 
 ## What it costs after launch
 
@@ -338,7 +348,10 @@ H2: Website hosting and maintenance, per month
 | **Care** | $50 a month | We host the site, back it up every day, watch that it stays online, and install security updates |
 | **Care Plus** | $150 a month | Everything in Care, plus one hour of changes each month |
 | **Catalog Care** | $300 a month | For large, busy catalog sites. Everything in Care, plus two hours of changes, and we answer your requests first |
+| **Care Unlimited** | $495 a month | Everything in Care, plus unlimited changes. You email the change, it is ready within one business day, and nothing goes live until you approve it. Every change is logged and can be undone. |
 | Changes beyond your plan | $125 an hour | Billed in half hour steps |
+
+Care Unlimited covers text, images, documents, team and news updates, and new pages in your existing layouts. New features and redesigns get their own written price.
 
 ## Growth, itemized
 
