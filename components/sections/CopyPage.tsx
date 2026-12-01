@@ -123,7 +123,7 @@ function Block({ b }: { b: CopyBlock }) {
     case "image":
       return <ImageSlot brief={b.brief} src={b.src} ratio={/^portrait/i.test(b.brief) ? "portrait" : "standard"} className="mt-8 max-w-[720px]" />;
     case "video":
-      return <VideoSlot src={b.src} srcVertical={b.srcVertical} caption={b.caption} className="mt-8 max-w-[820px]" />;
+      return <VideoSlot src={b.src} srcVertical={b.srcVertical} caption={b.caption} sound={b.wide} className={b.wide ? "mt-8 w-full" : "mt-8 max-w-[820px]"} />;
     case "cards":
       return (
         <div className={`mt-12 grid gap-x-10 gap-y-12 ${b.items.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>

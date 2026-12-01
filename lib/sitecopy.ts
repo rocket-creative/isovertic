@@ -25,7 +25,7 @@ export type CopyBlock =
   | { type: "choice" | "fields"; items: string[] }
   | { type: "diagram"; name: string }
   | { type: "image"; brief: string; src?: string }
-  | { type: "video"; src: string; srcVertical?: string; caption: string }
+  | { type: "video"; src: string; srcVertical?: string; caption: string; wide?: boolean }
   | { type: "cards"; items: { kicker?: string; title: string; blocks: CopyBlock[] }[] }
   | { type: "linkcards"; items: { title: string; text: string; link: CopyLink }[] };
 export type CopySection = { id: string; title: string; h2?: string; blocks: CopyBlock[]; faqs?: { q: string; a: string }[] };
@@ -188,12 +188,14 @@ function build(): CopyPage[] {
         if ((v = directive(line, "Closing line")) !== null) { flushPara(); blocks.push({ type: "closing", text: v }); continue; }
         if (directive(line, "Stat row") !== null) { flushPara(); pending = "stats"; continue; }
         if ((v = directive(line, "Diagram")) !== null) { flushPara(); blocks.push({ type: "diagram", name: v }); continue; }
-        if ((v = directive(line, "Video")) !== null) {
+        if ((v = directive(line, "Video wide")) !== null || (v = directive(line, "Video")) !== null) {
           flushPara();
           // "Video: /wide.mp4 /tall.mp4 | caption". The second file, when given, plays on narrow screens.
+          // "Video wide:" fills the width of the page and plays with its sound on.
+          const wide = /^video wide:/i.test(line);
           const [srcs, ...rest] = v.split("|");
           const [src, srcVertical] = srcs.trim().split(/\s+/);
-          blocks.push({ type: "video", src, srcVertical, caption: stripNotes(rest.join("|")) });
+          blocks.push({ type: "video", src, srcVertical, caption: stripNotes(rest.join("|")), wide });
           continue;
         }
         if ((v = directive(line, "Image")) !== null) {

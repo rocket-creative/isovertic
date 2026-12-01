@@ -12,14 +12,14 @@ const posterFor = (src: string) => {
   return src.startsWith("/") && exists(p) ? p : undefined;
 };
 
-function Player({ src, caption, tall, className }: { src: string; caption: string; tall?: boolean; className?: string }) {
+function Player({ src, caption, tall, sound, className }: { src: string; caption: string; tall?: boolean; sound?: boolean; className?: string }) {
   return (
     <video
       src={src}
       poster={posterFor(src)}
       controls
       playsInline
-      muted
+      muted={!sound}
       preload="metadata"
       className={`block w-full rounded-[2px] border border-rule bg-ink object-contain ${tall ? "aspect-[9/16] max-w-[420px]" : "aspect-video"} ${className ?? ""}`}
       aria-label={caption}
@@ -27,7 +27,7 @@ function Player({ src, caption, tall, className }: { src: string; caption: strin
   );
 }
 
-export function VideoSlot({ src, srcVertical, caption, className = "" }: { src: string; srcVertical?: string; caption: string; className?: string }) {
+export function VideoSlot({ src, srcVertical, caption, sound, className = "" }: { src: string; srcVertical?: string; caption: string; sound?: boolean; className?: string }) {
   if (!exists(src)) return <ImageSlot brief={`Video: ${caption}`} ratio="standard" className={className} />;
   const tall = srcVertical && exists(srcVertical) ? srcVertical : null;
   return (
@@ -35,11 +35,11 @@ export function VideoSlot({ src, srcVertical, caption, className = "" }: { src: 
       <figure>
         {tall ? (
           <>
-            <Player src={tall} caption={caption} tall className="md:hidden" />
-            <Player src={src} caption={caption} className="hidden md:block" />
+            <Player src={tall} caption={caption} tall sound={sound} className="md:hidden" />
+            <Player src={src} caption={caption} sound={sound} className="hidden md:block" />
           </>
         ) : (
-          <Player src={src} caption={caption} />
+          <Player src={src} caption={caption} sound={sound} />
         )}
         <figcaption className="mt-3 max-w-[62ch] text-[14px] leading-relaxed text-ink-soft">{caption}</figcaption>
       </figure>

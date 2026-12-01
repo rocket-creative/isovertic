@@ -38,7 +38,7 @@ Trust line: Fixed price · Up to 15 pages · Checked by a scientist · Month to 
 
 H2: How Isovertic works, in one minute
 
-Video: /video/isovertic-explainer.mp4 | How a life science company gets found on Google and recommended by AI, and what it costs. No sound.
+Video wide: /video/isovertic-explainer.mp4 | How a life science company gets found on Google and recommended by AI, and what it costs.
 
 ## Proof (directly under hero)
 
