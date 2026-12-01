@@ -9,7 +9,7 @@ Next.js App Router, TypeScript strict, Tailwind v4 (CSS first, tokens in app/glo
 Editorial luxury minimalism. Warm white #F5F4F0, ink #14181B, one accent: Navy #0F2C3F. No gradients, no shadows, no border radius above 4px, no stock photos except generic people photos (licensed from Envato) that never claim to show a client or the founders, example pictures drawn by tools/figures always carry the word Example or Sample and use made up company names, no custom cursor (system cursor only), no decoration that does not encode information. The ISOVERTIC mark motif (.iso-mark) is the signature: a filled circle and an angled rise. Do not invent new motifs.
 
 ## Positioning canon
-`CORE-MESSAGE-FOUNDATION.md` at the repo root is the source of truth for what ISOVERTIC is. Every line of copy that describes the company traces to it. Short version: the growth agency for healthcare, pharma, biotech, medical devices, and life sciences; one senior team owns the pipeline from the first search to the booked meeting; the method is the how, not the hat, and it is not listed on public pages. Say growth agency, never growth firm, capture engine, or pipeline shop. Tier names are Ground State, Excitation, Amplification, Quantum Leap.
+`CORE-MESSAGE-FOUNDATION.md` at the repo root is the source of truth for what ISOVERTIC is. Every line of copy that describes the company traces to it. Short version: the growth agency for healthcare, pharma, biotech, medical devices, and life sciences; one senior team owns the pipeline from the first search to the booked meeting; the method is the how, not the hat, and it is not listed on public pages. Say growth agency, never growth firm, capture engine, or pipeline shop. The offer has three levels: the $4,999 website, a catalog site from $9,999, and Enterprise (no published price, contact us), plus monthly services bought one by one. Every price of ours ends in 9. The old packages (Ground State, Excitation, Amplification, Quantum Leap) and 12 month terms were removed on 2026-12-01; do not bring them back. Where this file or CORE-MESSAGE-FOUNDATION.md disagrees with content/site-copy, the site copy is current.
 
 ## Skills (docs/skills/)
 - `docs/skills/isovertic-voice/SKILL.md`: how to write anything a prospect or client reads. Load for copy, field notes, emails, decks.
@@ -36,3 +36,6 @@ Read the relevant SKILL.md before writing site copy or client material.
 1. `npm run lint:copy`
 2. `npm run build` passes with zero type errors
 3. View the page without JavaScript: the copy must be fully present in the HTML.
+
+## Checkout
+The price builder (content/price-builder.ts) is the price list. lib/price-math.ts does the arithmetic for both the page and the charge, lib/stripe.ts creates Stripe products and prices from the list, and app/pricing/actions.ts opens Stripe Checkout. The pay form shows to everyone only when builderCopy.checkoutOpen is true; /pricing#preview-checkout shows it for review. Production pushes go to both rewrite-preview and main (main is the live site).
