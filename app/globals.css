@@ -228,8 +228,55 @@ textarea.field { min-height: 96px; resize: vertical; }
 }
 .field-label { display: block; margin-bottom: 4px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-ink-soft); }
 
+/* Centered hero: display headline, one line, buttons, then the motion graphic cards in a row. */
+.hero-center { text-align: center; }
+.hero-center .hero-title { max-width: 22ch; margin-inline: auto; font-size: clamp(30px, 4.4vw, 60px); font-weight: 600; line-height: 1.05; letter-spacing: -0.03em; }
+.hero-center .hero-title.hero-title-xl { max-width: none; font-size: clamp(38px, 6.6vw, 96px); line-height: 1; }
+.hero-accent { color: var(--color-navy); }
+.hero-center .hero-sub { margin-inline: auto; max-width: 46rem; font-size: clamp(17px, 1.65vw, 24px); line-height: 1.45; }
+.hero-center .hero-cta, .hero-center .hero-cta > * { justify-content: center; }
+.hero-center .hero-price { margin-inline: auto; }
+
+/* Hero motion graphic: cards that play left to right and stay. Static by default. */
+.hero-explainer { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 16px; margin-top: 48px; text-align: left; }
+.hx-card { position: relative; background: var(--color-paper); border: 1px solid var(--color-rule); border-radius: 4px; padding: 20px 22px 22px; }
+.hx-small { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-ink-soft); margin-bottom: 14px; }
+.hx-gap { margin-top: 14px; }
+.hx-search { display: flex; align-items: center; gap: 12px; background: var(--color-bright); border: 1px solid var(--color-rule); border-radius: 4px; padding: 14px 16px; font-size: 16px; }
+.hx-search svg { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--color-ink); stroke-width: 2; stroke-linecap: round; }
+.hx-type { display: inline-block; white-space: nowrap; }
+.hx-row { position: relative; display: flex; align-items: center; gap: 12px; margin-top: 10px; height: 30px; padding: 0 10px; border-radius: 3px; }
+.hx-row i { width: 9px; height: 9px; border-radius: 50%; background: var(--color-ink-soft); flex: none; }
+.hx-ghost { height: 9px; background: var(--color-rule); border-radius: 2px; }
+.hx-you { background: var(--color-navy); color: var(--color-paper); }
+.hx-you i { background: var(--color-signal); position: relative; z-index: 1; }
+.hx-you strong { font-family: var(--font-display); font-weight: 600; font-size: 16px; position: relative; z-index: 1; }
+.hx-win { display: none; }
+.hx-barline { display: flex; align-items: center; gap: 14px; }
+.hx-when { width: 74px; flex: none; font-size: 13px; color: var(--color-ink-soft); }
+.hx-bar { display: block; height: 28px; width: 44%; background: #c9c7c0; transform-origin: left center; flex: none; }
+.hx-bar-ours { width: 6.5%; background: var(--color-navy); }
+.hx-value { font-family: var(--font-display); font-weight: 600; font-size: 18px; white-space: nowrap; }
+.hx-value-ours { font-size: 38px; line-height: 1; letter-spacing: -0.02em; color: var(--color-navy); }
+.hx-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
+.hx-steps svg { width: 50px; height: 50px; margin: 0 auto 8px; display: block; fill: none; stroke: var(--color-navy); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.hx-steps span { font-family: var(--font-display); font-weight: 600; font-size: 17px; }
+
 .reveal { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: no-preference) {
+  .hx-in { animation: fade-up 600ms var(--ease-out-soft) both; }
+  @keyframes hx-type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+  .hx-type { animation: hx-type 1500ms both; }
+  @keyframes hx-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  .hx-grow { animation: hx-grow 900ms var(--ease-out-soft) both; }
+  @keyframes hx-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  .hx-draw { stroke-dasharray: 1; animation: hx-draw 900ms var(--ease-out-soft) both; }
+  /* "You" starts as one more grey row, then turns navy: you are now in the answer. */
+  @keyframes hx-win { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+  .hx-win { display: block; position: absolute; inset: 0; border-radius: 3px; background: var(--color-paper); transform-origin: right center; animation: hx-win 700ms var(--ease-out-soft) both; mix-blend-mode: normal; }
+  @keyframes hx-you-text { from { color: var(--color-ink-soft); } to { color: var(--color-paper); } }
+  .hx-you strong { animation: hx-you-text 500ms var(--ease-out-soft) both; }
+
   .reveal { opacity: 0; transform: translateY(28px); transition: opacity 600ms var(--ease-out-soft), transform 600ms var(--ease-out-soft); }
   .reveal.in { opacity: 1; transform: translateY(0); }
 

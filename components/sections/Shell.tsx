@@ -32,7 +32,20 @@ export function Section({
   );
 }
 
-export function HeroFrame({ children, image, after, aside, backdrop }: { children: ReactNode; image: string; after?: ReactNode; aside?: ReactNode; backdrop?: ReactNode }) {
+export function HeroFrame({ children, image, after, aside, backdrop, center = false }: { children: ReactNode; image: string; after?: ReactNode; aside?: ReactNode; backdrop?: ReactNode; center?: boolean }) {
+  // Centered heroes: headline, line and buttons in the middle, with the motion graphic cards in a row underneath.
+  if (center) {
+    return (
+      <section className="relative overflow-hidden border-b border-rule bg-bright">
+        {backdrop}
+        <div className="hero-top hero-center relative mx-auto max-w-[1440px] gutter pb-10 lg:pb-14">
+          <div className="relative z-10">{children}</div>
+          {aside}
+          {after}
+        </div>
+      </section>
+    );
+  }
   return (
     <section className="relative overflow-hidden border-b border-rule bg-bright">
       {backdrop}
@@ -55,18 +68,21 @@ export function HeroFrame({ children, image, after, aside, backdrop }: { childre
   );
 }
 
-export function PageHero({ eyebrow, h1, lead, cta, image, aside, backdrop }: { eyebrow?: string; h1: ReactNode; lead?: string | readonly string[]; cta?: ReactNode; image?: string; aside?: ReactNode; backdrop?: ReactNode }) {
+export function PageHero({ eyebrow, h1, lead, cta, image, aside, backdrop, display = false }: { eyebrow?: string; h1: ReactNode; lead?: string | readonly string[]; cta?: ReactNode; image?: string; aside?: ReactNode; backdrop?: ReactNode; display?: boolean }) {
   const leads = lead == null ? [] : typeof lead === "string" ? [lead] : [...lead];
   const title = typeof h1 === "string" ? h1 : undefined;
+  // A long eyebrow is a sentence, not a label. The centered hero only keeps labels.
+  const label = eyebrow && eyebrow.length <= 48 ? eyebrow : undefined;
+  // Short headlines are set at display size; long search headlines stay readable.
+  const big = display || (title !== undefined && title.length <= 46);
   return (
-    <HeroFrame image={image ?? describeHeroImage(eyebrow, title)} aside={aside} backdrop={backdrop}>
-      {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
-      <h1 className={`${eyebrow ? "mt-5" : ""} hero-title`}>{typeof h1 === "string" ? <HighlightedTitle text={h1} /> : h1}</h1>
+    <HeroFrame center image={image ?? describeHeroImage(eyebrow, title)} aside={aside} backdrop={backdrop}>
+      {label ? <p className="eyebrow">{label}</p> : null}
+      <h1 className={`${label ? "mt-5" : ""} hero-title${big ? " hero-title-xl" : ""}`}>{typeof h1 === "string" ? <HighlightedTitle text={h1} /> : h1}</h1>
       {leads.map((p, i) => (
         <p key={i} className={`${i === 0 ? "mt-5" : "mt-4"} hero-sub max-w-[62ch] text-[16px] leading-[1.55] text-ink-soft sm:text-[17px] sm:leading-relaxed`}><LinkedCopy text={p} /></p>
       ))}
       {cta ? <div className="hero-cta mt-8">{cta}</div> : null}
-      <div className="iso-mark rule-draw mt-8 max-w-[560px]" aria-hidden="true" />
     </HeroFrame>
   );
 }

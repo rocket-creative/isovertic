@@ -15,7 +15,8 @@ import { CopyDiagram } from "@/components/sections/CopyDiagram";
 import { CountText } from "@/components/ui/CountText";
 import { ImageSlot } from "@/components/ui/ImageSlot";
 import { VideoSlot } from "@/components/ui/VideoSlot";
-import IsoSphere from "@/components/ui/IsoSphere";
+import { HeroExplainer } from "@/components/sections/HeroExplainer";
+import { heroDesigns } from "@/content/hero-explainers";
 
 // Renders one page from content/site-copy. All copy comes from the markdown; nothing is written here.
 
@@ -275,7 +276,7 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
   }
   const name = page.title.split(" | ")[0];
   const links = relatedLinks(path);
-  const home = path === "/";
+  const design = heroDesigns[path];
   // A section that holds only a video that has not been recorded yet stays off the page until the file is in public/.
   const sections = page.sections.filter((s) => !(s.blocks.length && !s.faqs && s.blocks.every((b) => b.type === "video" && b.src.startsWith("/") && !fs.existsSync(nodePath.join(process.cwd(), "public", b.src)))));
   const last = sections.length - 1;
@@ -291,23 +292,11 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
       )}
       <PageHero
         eyebrow={page.eyebrow}
-        h1={heroTitle(page.h1)}
-        lead={page.lead}
-        aside={
-          home ? (
-            <div className="relative mx-auto hidden aspect-square w-full max-w-[520px] lg:block">
-              <IsoSphere />
-            </div>
-          ) : undefined
-        }
-        cta={
-          page.buttons.length || page.trust ? (
-            <>
-              {page.buttons.length > 0 && <Buttons links={page.buttons} />}
-              {page.trust && <p className="mt-6 text-[13px] uppercase tracking-[0.1em] text-ink-soft">{page.trust}</p>}
-            </>
-          ) : undefined
-        }
+        h1={design?.headline ? (<>{design.headline[0]}<br /><span className="hero-accent">{design.headline[1]}</span></>) : heroTitle(page.h1)}
+        display={Boolean(design?.headline)}
+        lead={design?.line ?? page.lead}
+        aside={design ? <HeroExplainer cards={design.cards} /> : undefined}
+        cta={page.buttons.length > 0 ? <Buttons links={page.buttons} /> : undefined}
       />
       {sections.map((s, i) => {
         const navy = closes && i === last;
