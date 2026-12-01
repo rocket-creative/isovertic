@@ -16,18 +16,18 @@ Site wide changes carried over from Kristen's version 3, section 4:
 # HOME
 
 URL: /
-Title tag: Life Science Website Design and AI Visibility Agency | Isovertic
-Meta description: A life science website for $4,999, up to 15 pages, built to show up in Google and ChatGPT. Start with a free AI visibility snapshot.
-Primary query: life science website design agency. Secondary: AI visibility audit, biotech website design, life science marketing agency.
+Title tag: AI Visibility Agency for Life Science Companies | Isovertic
+Meta description: Isovertic is the AI visibility agency for life science companies. Get found on Google and recommended by ChatGPT. Start with a free snapshot.
+Primary query: AI visibility agency for life science companies. Secondary: AI visibility for life science, life science AI visibility, AI visibility audit, life science marketing agency. The phrase "life science website design agency" belongs to /life-science-website-design, not to this page.
 
 ## Hero
 
 Eyebrow: For contract research organizations, research models and reagents, lab tools, diagnostics, biotech, and medtech
 
-H1: Life science websites that get found on Google and recommended by AI.
+H1: AI visibility for life science companies. Get found on Google and recommended by AI.
 
 Subhead:
-We write your website from your own science, so Google, ChatGPT, and other AI tools can read it and your buyers can trust it. It costs $4,999 for up to 15 pages, and a free AI visibility snapshot shows you where you stand first.
+Isovertic is an AI visibility agency for life science companies. Your buyers now ask ChatGPT and Google's AI who to hire, and we make sure those tools can read your company and recommend it. A free AI visibility snapshot shows you where you stand first. The website that gets you there is $4,999 for up to 15 pages, written from your own science.
 
 Primary button: Get your free AI visibility snapshot
 Secondary button: See what $4,999 includes

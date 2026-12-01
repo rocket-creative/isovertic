@@ -202,7 +202,7 @@ export function agencyLd(a: { description: string; knowsAbout: readonly string[]
     logo: imageLd("logo"),
     image: imageLd("og"),
     description: a.description,
-    slogan: "Websites and AI visibility for life science companies.",
+    slogan: "AI visibility and websites for life science companies.",
     telephone: site.phone,
     email: site.email,
     founder: { "@id": personId },

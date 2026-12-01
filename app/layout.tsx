@@ -15,7 +15,7 @@ const body = localFont({ src: "./fonts/inter-var.woff2", weight: "100 900", vari
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "Isovertic | Websites and AI Visibility for Life Science Companies", template: "%s | Isovertic" },
+  title: { default: "Isovertic | AI Visibility for Life Science Companies", template: "%s | Isovertic" },
   description: site.description,
   openGraph: { siteName: site.name, type: "website", images: [site.images.og] },
   twitter: { card: "summary_large_image", images: [site.images.og] },

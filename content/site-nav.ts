@@ -58,7 +58,7 @@ export const footerCols = [
   },
 ] as const;
 
-export const footerLine = "Websites and AI visibility for life science companies.";
+export const footerLine = "AI visibility and websites for life science companies.";
 export const contactForm = {
   error: "We need your name, a working email, and your company website. Please check those three and send it again.",
   failed: "Something failed on our side and your request did not reach us. Please email sales@isovertic.com and we will answer from there.",
@@ -85,12 +85,12 @@ export const related = { label: "Related", heading: "Related pages" } as const;
 export const llms = {
   name: "Isovertic",
   summary:
-    "Isovertic is a boutique marketing agency for life science companies, with the impact of a much larger firm. It builds complete websites for a fixed price of $4,999. It also helps life science companies show up on Google and in AI assistants such as ChatGPT. That includes contract research organizations, research model providers, reagent and antibody suppliers, lab equipment makers, diagnostics companies, medical device companies, and biotech startups.",
+    "Isovertic is an AI visibility agency for life science companies: a boutique agency with the impact of a much larger firm. It helps life science companies show up on Google and get recommended by AI assistants such as ChatGPT, and it builds the complete websites that make that possible for a fixed price of $4,999. That includes contract research organizations, research model providers, reagent and antibody suppliers, lab equipment makers, diagnostics companies, medical device companies, and biotech startups.",
   knowsAbout: [
-    "Life science website design",
-    "Biotech website design",
     "AI visibility",
     "AI search optimization",
+    "Life science website design",
+    "Biotech website design",
     "Life science SEO",
     "Scientific content marketing",
     "Google Ads for life science companies",

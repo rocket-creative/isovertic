@@ -44,8 +44,8 @@ export const heroDesigns: Record<string, HeroDesign> = {
   "/medical-device-marketing": asks("Which device is cleared for this procedure?"),
   "/biotech-marketing": asks("Who is developing a therapy for this target?"),
   "/": {
-    headline: ["Get found on Google.", "Get recommended by AI."],
-    line: "A year ago a life science website cost $34,000. Today it is $4,999, written from your science. If you are paying more, you are overpaying.",
+    headline: ["AI visibility for life science.", "Get recommended by AI."],
+    line: "Your buyers ask AI who to hire. We make sure it can read your company and recommend it. The website that does it cost $34,000 a year ago. Today it is $4,999.",
     cards: [search, answer, bars],
   },
   "/life-science-website-design": {

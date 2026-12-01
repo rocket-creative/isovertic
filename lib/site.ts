@@ -2,7 +2,7 @@ export const site = {
   name: "Isovertic",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://isovertic.com",
   description:
-    "Isovertic builds websites and AI visibility for life science companies. A website is $4,999, a catalog site starts at $9,999, and every price is published.",
+    "Isovertic is the AI visibility agency for life science companies. We get you found on Google and recommended by AI. A website is $4,999, a catalog site starts at $9,999, and every price is published.",
   locality: "Long Island, New York",
   // The date the page copy last changed. Used by the sitemap and by each page's structured data.
   copyUpdated: "2026-12-01",
