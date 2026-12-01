@@ -71,7 +71,7 @@ function ReportView({ job }: { job: Job }) {
       />
       <Section label={r.byAssistant.label} deferred={false}>
         <RevealBlock>
-          <h2 className="max-w-[26ch] font-display text-h2 font-medium">{r.byAssistant.h2}</h2>
+          <h2 className="font-display text-h2 font-medium">{r.byAssistant.h2}</h2>
         </RevealBlock>
         <RevealBlock className="mt-10 max-w-[880px] space-y-7">
           {report.byProvider.map((p) => (
@@ -91,7 +91,7 @@ function ReportView({ job }: { job: Job }) {
         </RevealBlock>
       </Section>
       <Section label={r.questions.label} tone="bright" deferred={false}>
-        <h2 className="max-w-[26ch] font-display text-h2 font-medium">{r.questions.h2}</h2>
+        <h2 className="font-display text-h2 font-medium">{r.questions.h2}</h2>
         <div className="t-wrap mt-8 max-w-[1040px]">
           <table className="t">
             <thead>
@@ -120,7 +120,7 @@ function ReportView({ job }: { job: Job }) {
       <Section label={r.competitors.label} deferred={false}>
         <div className="grid gap-14 lg:grid-cols-2">
           <div>
-            <h2 className="max-w-[22ch] font-display text-h2 font-medium">{r.competitors.h2}</h2>
+            <h2 className="font-display text-h2 font-medium">{r.competitors.h2}</h2>
             {report.competitors.length ? (
               <ol className="mt-8">
                 {report.competitors.map((x) => (
@@ -142,7 +142,7 @@ function ReportView({ job }: { job: Job }) {
         </div>
       </Section>
       <Section label={r.wrong.label} tone="bright" deferred={false}>
-        <h2 className="max-w-[26ch] font-display text-h2 font-medium">{r.wrong.h2}</h2>
+        <h2 className="font-display text-h2 font-medium">{r.wrong.h2}</h2>
         {report.wrong.length ? (
           <ul className="mt-8 max-w-[880px]">
             {report.wrong.map((w, i) => (
@@ -159,7 +159,7 @@ function ReportView({ job }: { job: Job }) {
       </Section>
       {crawl && (
         <Section label={r.crawl.label} deferred={false}>
-          <h2 className="max-w-[26ch] font-display text-h2 font-medium">{r.crawl.h2}</h2>
+          <h2 className="font-display text-h2 font-medium">{r.crawl.h2}</h2>
           {!crawl.reachable && <p className="mt-6 max-w-[68ch] border-l-2 border-signal pl-4 leading-relaxed">{r.crawl.unreachable}</p>}
           <ul className="mt-6 max-w-[68ch] space-y-2 leading-relaxed text-ink/90">
             {crawl.reachable && (
@@ -196,7 +196,7 @@ function ReportView({ job }: { job: Job }) {
       )}
       {report.fixes.length > 0 && (
         <Section label={r.fixes.label} tone="bright" deferred={false}>
-          <h2 className="max-w-[26ch] font-display text-h2 font-medium">{r.fixes.h2}</h2>
+          <h2 className="font-display text-h2 font-medium">{r.fixes.h2}</h2>
           <div className="mt-12 grid gap-x-10 gap-y-12 md:grid-cols-3">
             {report.fixes.map((f, i) => (
               <RevealBlock key={f.title} delay={i * 120} className="copy-card">
@@ -212,7 +212,7 @@ function ReportView({ job }: { job: Job }) {
       )}
       <Section label={r.google.label} deferred={false}>
         <div id="google" className="scroll-mt-32">
-          <h2 className="max-w-[26ch] font-display text-h2 font-medium">{r.google.h2}</h2>
+          <h2 className="font-display text-h2 font-medium">{r.google.h2}</h2>
           <p className="mt-6 max-w-[68ch] leading-relaxed text-ink/90">{r.google.text}</p>
           {job.google_requested_at ? (
             <p role="status" className="mt-8 max-w-[68ch] border-l-2 border-signal pl-4 leading-relaxed">{r.google.requested}</p>

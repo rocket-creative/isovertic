@@ -55,7 +55,7 @@ export default async function SnapshotStart({ searchParams }: { searchParams: Pr
       />
       <Section label={c.steps.label} deferred={false}>
         <RevealBlock>
-          <h2 className="max-w-[26ch] font-display text-h2 font-medium">{c.steps.h2}</h2>
+          <h2 className="font-display text-h2 font-medium">{c.steps.h2}</h2>
         </RevealBlock>
         <RevealBlock>
           <ol className="flow mt-12 grid gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
@@ -117,7 +117,7 @@ export default async function SnapshotStart({ searchParams }: { searchParams: Pr
           )}
           <div>
             <p className="eyebrow">{c.honest.label}</p>
-            <h2 className="mt-4 max-w-[24ch] font-display text-h3 font-medium">{c.honest.h2}</h2>
+            <h2 className="mt-4 font-display text-h3 font-medium">{c.honest.h2}</h2>
             <ul className="mt-6 space-y-5">
               {c.honest.points.map(([lead, text]) => (
                 <li key={lead} className="border-t border-rule pt-4 leading-relaxed text-ink/90">

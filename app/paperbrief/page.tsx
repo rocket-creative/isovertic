@@ -40,7 +40,7 @@ export default function PaperBriefPage() {
       />
       <Section label={c.how.label} deferred={false}>
         <RevealBlock>
-          <h2 className="max-w-[26ch] font-display text-h2 font-medium">{c.how.h2}</h2>
+          <h2 className="font-display text-h2 font-medium">{c.how.h2}</h2>
         </RevealBlock>
         <RevealBlock>
           <ol className="flow mt-12 grid gap-y-10 md:grid-cols-3">
@@ -60,7 +60,7 @@ export default function PaperBriefPage() {
           <PaperBriefGate labels={c.gate} />
           <div>
             <p className="eyebrow">{c.honest.label}</p>
-            <h2 className="mt-4 max-w-[22ch] font-display text-h3 font-medium">{c.honest.h2}</h2>
+            <h2 className="mt-4 font-display text-h3 font-medium">{c.honest.h2}</h2>
             <ul className="mt-6 space-y-5">
               {c.honest.points.map(([lead, text]) => (
                 <li key={lead} className="border-t border-rule pt-4 leading-relaxed text-ink/90">

@@ -319,7 +319,7 @@ export default async function PaperBriefDesk({ searchParams }: { searchParams: P
         <p className="mt-8 text-[13px] text-ink-soft">{d.source}</p>
       </Section>
       <Section label={d.settingsLabel} tone="bright" deferred={false}>
-        <h2 className="max-w-[26ch] font-display text-h2 font-medium">{d.settingsH2}</h2>
+        <h2 className="font-display text-h2 font-medium">{d.settingsH2}</h2>
         <p className="mt-4 max-w-[68ch] leading-relaxed text-ink/90">{d.settingsText}</p>
         <div className="mt-10">
           <SettingsForm w={workspace} />

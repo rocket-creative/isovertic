@@ -357,7 +357,7 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
             <div id={s.id} className="scroll-mt-32 [&>*:first-child]:mt-0">
               {s.h2 && (
                 <RevealBlock>
-                  <h2 className="max-w-[26ch] font-display text-h2 font-medium">{s.h2}</h2>
+                  <h2 className="font-display text-h2 font-medium">{s.h2}</h2>
                 </RevealBlock>
               )}
               {isForm ? (
