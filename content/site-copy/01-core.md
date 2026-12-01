@@ -121,7 +121,7 @@ Diagram: price
 
 AI now does most of the production work. That work is research, first drafts, layouts, and code. That is how a $34,000 project became $4,999. A $74,000 catalog site now starts at $9,999. AI cannot tell you whether a sentence about your assay is right. It cannot tell you whether your contact form leaks private information.
 
-The two of us check those things.
+Our experts check those things.
 
 **Kristen Coughlin** trained as a molecular biologist. She spent ten years selling translational research products. She reviews the technical copy before your expert sees it.
 
@@ -228,7 +228,7 @@ The price covers a fixed amount of work, which is up to 15 pages and two rounds 
 **Do you use AI to write?**
 Yes, and we say so. AI helps build the first draft from your materials. Kristen reviews the technical wording, and your team approves the copy before anything launches.
 
-**How can two people do all of this?**
+**How can a boutique agency do all of this?**
 AI now does much of the work that used to need a large agency staff. That leaves George and Kristen free for the parts where experience matters: what to say, how to say it, and checking the work. We bring in a specialist, such as a photographer or a developer, when a project needs one.
 
 **Can you guarantee that ChatGPT will recommend us?**
@@ -266,7 +266,7 @@ Eyebrow: AI visibility audit
 H1: Find out if ChatGPT and other AI assistants recommend your company.
 
 Subhead:
-A buyer may be looking for a custom mouse model, a validated antibody, or a preclinical contract research organization (CRO). That buyer can now ask an AI assistant before calling anyone. We ask the questions your buyers ask, on the AI assistants they use. We show you whether you were named, who was named instead, and what the AI got wrong. The snapshot is free and arrives within 24 hours. In the full audit, two people read every answer.
+A buyer may be looking for a custom mouse model, a validated antibody, or a preclinical contract research organization (CRO). That buyer can now ask an AI assistant before calling anyone. We ask the questions your buyers ask, on the AI assistants they use. We show you whether you were named, who was named instead, and what the AI got wrong. The snapshot is free and arrives within 24 hours. In the full audit, our team reads every answer.
 
 Primary button: Get the free snapshot
 Secondary button: See the full audit, $2,499

@@ -196,7 +196,7 @@ Eyebrow: Biotech website cost, 2026
 H1: How much does a biotech website cost?
 
 Short answer (first paragraph, written to be quoted):
-A biotech or life science website costs from about $5,000 to more than $200,000. That range comes from the prices agencies published in 2026. Most agencies that specialize in this field quote $15,000 to $40,000 for a custom site. Isovertic charges a fixed $4,999 for up to 15 pages. We can charge that because AI now does most of the production work and two experts check the result.
+A biotech or life science website costs from about $5,000 to more than $200,000. That range comes from the prices agencies published in 2026. Most agencies that specialize in this field quote $15,000 to $40,000 for a custom site. Isovertic charges a fixed $4,999 for up to 15 pages. We can charge that because AI now does most of the production work and experts check the result.
 
 Button: See what the $4,999 includes
 
@@ -226,7 +226,7 @@ H2: Five things that change what a biotech website costs
 2. **Who writes it.** Scientific text costs more when people who know the field write and check it. It costs less when you supply the text.
 3. **Custom features.** Online ordering, customer portals, and tools that build a price quote all add cost. So does connecting the site to your stock system or to the software where you keep customer records.
 4. **Legal rules.** Patient information needs the protections in HIPAA, the US law on patient health information. Claims about devices and treatments may need medical, legal, and regulatory review.
-5. **Agency size.** A team of eight with an account manager costs more per hour than two people. This is the biggest of the five, and it is the one that has changed.
+5. **Agency size.** A team of eight with an account manager costs more per hour than a lean senior team. This is the biggest of the five, and it is the one that has changed.
 
 ## What AI changed
 
@@ -445,7 +445,7 @@ Image: /images/figures/website-price-vs-typical.svg | A typical specialist agenc
 ## Questions
 
 **Why does Isovertic charge less than other agencies?**
-AI does the production work that used to need a large team. Two experienced people plan the work, check it, and secure it. We pass the saving on to you.
+AI does the production work that used to need a large team. Experienced people plan the work, check it, and secure it. We pass the saving on to you.
 
 **Is a cheaper agency worse?**
 Judge us by the work. Ask for the free snapshot, read it, and decide whether we understand your business.

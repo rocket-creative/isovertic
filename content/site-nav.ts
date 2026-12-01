@@ -85,7 +85,7 @@ export const related = { label: "Related", heading: "Related pages" } as const;
 export const llms = {
   name: "Isovertic",
   summary:
-    "Isovertic is a two person marketing agency for life science companies. It builds complete websites for a fixed price of $4,999. It also helps life science companies show up on Google and in AI assistants such as ChatGPT. That includes contract research organizations, research model providers, reagent and antibody suppliers, lab equipment makers, diagnostics companies, medical device companies, and biotech startups.",
+    "Isovertic is a boutique marketing agency for life science companies, with the impact of a much larger firm. It builds complete websites for a fixed price of $4,999. It also helps life science companies show up on Google and in AI assistants such as ChatGPT. That includes contract research organizations, research model providers, reagent and antibody suppliers, lab equipment makers, diagnostics companies, medical device companies, and biotech startups.",
   knowsAbout: [
     "Life science website design",
     "Biotech website design",

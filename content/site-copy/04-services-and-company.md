@@ -18,7 +18,7 @@ Eyebrow: Life science SEO and content
 H1: Life science SEO and scientific content for $999 a month
 
 Subhead:
-Search engines influence 87% of scientific purchases ([AZoNetwork, 2026](https://www.azonetwork.com/marketing-science/blog/state-of-scientific-purchasing-2026)). Search engine optimization (SEO) is the work of getting your pages to show up on Google. It takes accurate articles, published on a regular schedule. Most small teams cannot keep that up. We are a two person agency, and we do it for $999 a month. We write from your science. Kristen, a molecular biologist, checks every piece before your expert sees it.
+Search engines influence 87% of scientific purchases ([AZoNetwork, 2026](https://www.azonetwork.com/marketing-science/blog/state-of-scientific-purchasing-2026)). Search engine optimization (SEO) is the work of getting your pages to show up on Google. It takes accurate articles, published on a regular schedule. Most small teams cannot keep that up. We are a boutique agency, and we do it for $999 a month. We write from your science. Kristen, a molecular biologist, checks every piece before your expert sees it.
 
 Primary button: Get your free AI visibility snapshot
 Secondary button: See what is included
@@ -218,7 +218,7 @@ Buttons: Talk to us about outreach · Get the free snapshot
 
 URL: /agency-vs-in-house
 Title tag: Life Science Marketing Agency vs In House Costs in 2026 | Isovertic
-Meta description: Life science marketing agency vs in house. What a hire, a full service agency, and a two person agency cost in 2026, and which fits a company your size.
+Meta description: Life science marketing agency vs in house. What a hire, a full service agency, and a boutique agency cost in 2026, and which fits a company your size.
 Primary query: life science marketing agency vs in house. Secondary: hiring a marketing agency vs in house, life science agency vs general agency, outsourced life science marketing.
 
 ## Hero
@@ -318,9 +318,9 @@ H2: Three situations we can help with
 
 H2: We also meet clients in New York and Boston
 
-We are based in Bohemia, New York. We can meet in person on Long Island, in New York City, and in Boston and Cambridge. Boston area agencies publish website prices of $15,000 to $200,000 ([Ladybugz](https://www.ladybugz.com/how-much-does-a-biotech-website-cost)). Ours is $4,999, and the two people you meet do the work.
+We are based in Bohemia, New York. We can meet in person on Long Island, in New York City, and in Boston and Cambridge. Boston area agencies publish website prices of $15,000 to $200,000 ([Ladybugz](https://www.ladybugz.com/how-much-does-a-biotech-website-cost)). Ours is $4,999, and the people you meet do the work.
 
-Image: Photo of the two people at Isovertic who meet you and do the work, together at a table with a laptop open.
+Image: Photo of the people at Isovertic who meet you and do the work, together at a table with a laptop open.
 
 ## Questions
 
@@ -343,17 +343,17 @@ Buttons: Get the free snapshot · See the $4,999 website
 
 URL: /about
 Title tag: About Isovertic | George Stoff and Kristen Coughlin
-Meta description: We are a two person life science marketing agency. One engineer with 30 years of builds, one molecular biologist. AI does the production work. We check it.
+Meta description: A boutique life science marketing agency with the impact of a much larger firm. An engineer with 30 years of builds and a molecular biologist lead the work.
 Primary query: Isovertic. Secondary: life science marketing consultant, science marketing agency.
 
 ## Hero
 
 Eyebrow: About
 
-H1: Isovertic is a two person life science marketing agency
+H1: Isovertic is a boutique life science marketing agency with the impact of a much larger firm
 
 Subhead:
-We are George Stoff and Kristen Coughlin. George builds the systems and keeps them secure. Kristen knows the science and the people who buy it. AI does the production work that used to take a much larger team. That is why we can charge what we do.
+Isovertic is led by George Stoff and Kristen Coughlin. George builds the systems and keeps them secure. Kristen knows the science and the people who buy it. AI does the production work that used to take a much larger team. That is how a lean firm delivers what a large agency does, at a fraction of the price.
 
 ## Why we changed our prices
 
@@ -365,7 +365,7 @@ Some parts did not get faster. We still have to know what the site should say. W
 
 We could have kept the old price. We would rather you hear about the change from us first.
 
-## The two of us
+## Who leads the work
 
 H2: Who does the work
 

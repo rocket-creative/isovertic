@@ -68,13 +68,13 @@ Link: Book a free first session
 
 ## Who teaches
 
-H2: Two people who use these tools on client work every week
+H2: Taught by people who use these tools on client work every week
 
 George Stoff has built software for more than 30 years. He builds AI tools for our clients and uses them in his own work every day. He teaches what works in a real business and says so when a tool does not earn its keep.
 
 Kristen Coughlin trained as a molecular biologist. She checks facts for a living. She teaches the part most courses skip, which is how to tell when the AI is wrong.
 
-Isovertic is based on Long Island, New York. You will learn from the two of us, not from a contractor reading slides.
+Isovertic is based on Long Island, New York. You will learn from us directly, not from a contractor reading slides.
 
 Link: More about George and Kristen
 
