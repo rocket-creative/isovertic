@@ -6,7 +6,8 @@ import { PageHero, Section } from "@/components/sections/Shell";
 import { FAQ } from "@/components/ui/FAQ";
 import { Arrow } from "@/components/ui/Arrow";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { breadcrumbLd, faqLd, offersLd, serviceLd } from "@/lib/schema";
+import { breadcrumbLd, faqLd, offersLd, serviceLd, webPageLd } from "@/lib/schema";
+import { site } from "@/lib/site";
 import { copyPage, fieldId, type CopyBlock, type CopyLink } from "@/lib/sitecopy";
 import { sendContact } from "@/app/contact/actions";
 import { contactForm, footerCols, publishedOffers, related } from "@/content/site-nav";
@@ -298,6 +299,7 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
   const faqs = page.sections.flatMap((s) => s.faqs ?? []);
   return (
     <>
+      <JsonLd data={webPageLd({ name, description: page.description, path, dateModified: site.copyUpdated })} />
       {faqs.length > 0 && <JsonLd data={faqLd(faqs)} />}
       {path !== "/" && <JsonLd data={breadcrumbLd([{ name: "Home", path: "/" }, { name, path }])} />}
       {!NOT_A_SERVICE.has(path) && <JsonLd data={serviceLd(name, page.description, path)} />}

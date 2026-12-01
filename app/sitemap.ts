@@ -9,12 +9,11 @@ import { copyPages } from "@/lib/sitecopy";
 // section is brought back at launch, add its collection here again (git history has the old list).
 // lastmod is the date the copy last changed, not the build time. Google ignores a lastmod that moves on
 // every deploy, and ignores priority and changefreq entirely, so neither is emitted.
-const COPY_UPDATED = "2026-11-19";
 
 export const dynamic = "force-dynamic";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date(COPY_UPDATED);
+  const lastModified = new Date(site.copyUpdated);
   return [
     ...copyPages().map((p) => ({ url: `${site.url}${p.path === "/" ? "" : p.path}`, lastModified })),
     { url: `${site.url}${visibility.path}`, lastModified },

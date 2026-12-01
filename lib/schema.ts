@@ -1,5 +1,5 @@
 import { site } from "./site";
-import { people } from "@/content/people";
+import { people, type Person } from "@/content/people";
 
 const orgId = `${site.url}/#org`;
 const personId = `${site.url}/#george`;
@@ -45,7 +45,7 @@ export function faqLd(faqs: { q: string; a: string }[]) {
 }
 
 function personRef(slug: string) {
-  return slug === "george-stoff" ? { "@id": personId } : { "@id": `${site.url}/people/${slug}#person` };
+  return slug === "george-stoff" ? { "@id": personId } : { "@id": `${site.url}/#${slug}` };
 }
 
 export function articleLd(a: { title: string; description: string; slug: string; datePublished: string; dateModified: string; author: string; reviewedBy?: string }) {
@@ -98,6 +98,56 @@ export function webApplicationLd(a: { name: string; description: string; path: s
   };
 }
 
+// A named person at the firm. The @id is the one the organization's founder and employee fields point at.
+export function personLd(p: Person) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    ...personRef(p.slug),
+    name: p.name,
+    jobTitle: p.title,
+    description: p.short,
+    url: `${site.url}/about`,
+    worksFor: { "@id": orgId },
+    knowsAbout: p.knowsAbout,
+    ...(p.alumniOf ? { alumniOf: p.alumniOf.map((name) => ({ "@type": "CollegeOrUniversity", name })) } : {}),
+    ...(p.sameAs ? { sameAs: p.sameAs } : {}),
+  };
+}
+
+// The site itself, so search engines show the right site name.
+export function websiteLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${site.url}/#website`,
+    name: "Isovertic",
+    alternateName: "ISOVERTIC",
+    url: site.url,
+    publisher: { "@id": orgId },
+    inLanguage: "en-US",
+  };
+}
+
+// One page: what it is, who publishes it, and when its copy last changed.
+export function webPageLd(a: { name: string; description: string; path: string; dateModified: string }) {
+  const url = `${site.url}${a.path === "/" ? "" : a.path}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: a.name,
+    description: a.description,
+    dateModified: a.dateModified,
+    isPartOf: { "@id": `${site.url}/#website` },
+    about: { "@id": orgId },
+    author: { "@id": orgId },
+    publisher: { "@id": orgId },
+    inLanguage: "en-US",
+  };
+}
+
 export function breadcrumbLd(items: { name: string; path: string }[]) {
   return {
     "@context": "https://schema.org",
@@ -145,7 +195,7 @@ export function agencyLd(a: { description: string; knowsAbout: readonly string[]
     "@type": "ProfessionalService",
     "@id": orgId,
     name: "Isovertic",
-    alternateName: site.name,
+    alternateName: "ISOVERTIC",
     legalName: site.legalName,
     url: site.url,
     sameAs: [site.linkedin],
@@ -156,7 +206,7 @@ export function agencyLd(a: { description: string; knowsAbout: readonly string[]
     telephone: site.phone,
     email: site.email,
     founder: { "@id": personId },
-    employee: people.map((p) => personRef(p.slug)),
+    employee: people.filter((p) => p.slug === "george-stoff" || p.slug === "kristen-coughlin").map((p) => personRef(p.slug)),
     knowsAbout: a.knowsAbout,
     areaServed: { "@type": "Country", name: "United States" },
     priceRange: "$4,999 for a website. Monthly services from $49.",

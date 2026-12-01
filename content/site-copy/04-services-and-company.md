@@ -84,7 +84,7 @@ Buttons: Get the free snapshot · Start search and publishing
 # LIFE SCIENCE GOOGLE ADS
 
 URL: /life-science-google-ads
-Title tag: Google Ads Agency for Life Science and Biotech Companies | Isovertic
+Title tag: Google Ads Agency for Life Science and Biotech | Isovertic
 Meta description: Google Ads for biotech and life science companies, built on the exact words buyers type. $749 a month plus 10% of ad spend. No long contract.
 Primary query: Google Ads agency for life science companies. Secondary: biotech PPC agency, life science PPC, Google Ads for medical device companies, Google Ads b2b lead generation.
 
@@ -343,7 +343,7 @@ Buttons: Get the free snapshot · See the $4,999 website
 
 URL: /about
 Title tag: About Isovertic | George Stoff and Kristen Coughlin
-Meta description: A boutique life science marketing agency with the impact of a much larger firm. An engineer with 30 years of builds and a molecular biologist lead the work.
+Meta description: A boutique life science marketing agency with the impact of a much larger firm. An engineer and a molecular biologist lead the work.
 Primary query: Isovertic. Secondary: life science marketing consultant, science marketing agency.
 
 ## Hero

@@ -230,7 +230,7 @@ Buttons: Get the free snapshot · See every price
 # LAB EQUIPMENT MARKETING
 
 URL: /lab-equipment-marketing
-Title tag: Lab Equipment and Scientific Instrument Marketing Agency | Isovertic
+Title tag: Lab Equipment and Instrument Marketing Agency | Isovertic
 Meta description: A marketing agency for lab equipment and scientific instrument makers. We build websites that turn spec sheet readers into quote requests. Website $4,999.
 Primary query: lab equipment marketing agency. Secondary: scientific instrument marketing, lab marketing agency, how to sell lab equipment, lab equipment lead generation.
 

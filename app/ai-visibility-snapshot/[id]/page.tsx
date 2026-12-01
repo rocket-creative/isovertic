@@ -167,6 +167,7 @@ function ReportView({ job }: { job: Job }) {
                 {r.crawl.words(crawl.words)} {crawl.words < 150 ? r.crawl.thin : ""}
               </li>
             )}
+            {crawl.noindex && <li className="border-l-2 border-signal pl-4 font-medium">{r.crawl.noindex}</li>}
             {crawl.robots === "missing" && <li>{r.crawl.robotsMissing}</li>}
             <li>{r.crawl.structured[crawl.structuredData ? 0 : 1]}</li>
             <li>{r.crawl.sitemap[crawl.sitemap ? 0 : 1]}</li>

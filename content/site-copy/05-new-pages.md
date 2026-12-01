@@ -162,7 +162,7 @@ Buttons: Get the free snapshot · See the $4,999 website
 # LIFE SCIENCE WEBSITE REDESIGN
 
 URL: /life-science-website-redesign
-Title tag: Biotech and Life Science Website Redesign Agency, $4,999 | Isovertic
+Title tag: Life Science and Biotech Website Redesign, $4,999 | Isovertic
 Meta description: Biotech and life science website redesign for a fixed $4,999. Up to 15 pages. You keep your place on Google. Checked by a molecular biologist.
 Primary query: biotech website redesign. Secondary: life science website redesign, medical device website redesign, outdated website redesign cost, website redesign without losing SEO.
 

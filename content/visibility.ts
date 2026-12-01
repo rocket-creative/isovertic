@@ -112,6 +112,7 @@ export const visibility = {
       label: "AI access check",
       h2: "Can AI read your website?",
       unreachable: "We could not load your homepage, so this check is not complete.",
+      noindex: "Your home page tells search engines not to index it. While that instruction is there, the page cannot appear in Google or Bing, or in the AI answers built on their results. Ask whoever maintains the site to remove the noindex tag or header. Fix this first.",
       robotsMissing: "We found no robots.txt. That is a small file on your site that tells AI companies' programs what they may read. No program is blocked by one.",
       bot: "AI program",
       owner: "Used by",

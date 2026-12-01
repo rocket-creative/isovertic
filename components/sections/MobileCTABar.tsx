@@ -10,10 +10,10 @@ export function MobileCTABar() {
     >
       <div className="flex">
         <Link
-          href="/pricing"
+          href="/ai-visibility-snapshot"
           className="flex h-14 flex-1 items-center justify-center border-r border-rule text-[13px] uppercase tracking-[0.1em]"
         >
-          Pricing
+          Free snapshot
         </Link>
         <Link
           href="/contact"

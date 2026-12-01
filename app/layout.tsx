@@ -5,7 +5,8 @@ import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
 import { MobileCTABar } from "@/components/sections/MobileCTABar";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { agencyLd } from "@/lib/schema";
+import { agencyLd, personLd, websiteLd } from "@/lib/schema";
+import { people } from "@/content/people";
 import { llms, publishedOffers } from "@/content/site-nav";
 import { site } from "@/lib/site";
 
@@ -14,13 +15,15 @@ const body = localFont({ src: "./fonts/inter-var.woff2", weight: "100 900", vari
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "ISOVERTIC | Business Development and Technology", template: "%s | ISOVERTIC" },
+  title: { default: "Isovertic | Websites and AI Visibility for Life Science Companies", template: "%s | Isovertic" },
   description: site.description,
   openGraph: { siteName: site.name, type: "website", images: [site.images.og] },
   twitter: { card: "summary_large_image", images: [site.images.og] },
-  robots: { index: false, follow: false },
   alternates: { types: { "application/rss+xml": "/feed.xml" } },
 };
+
+// The two people named on the site. Their Person nodes go on every page so the founder reference always resolves.
+const LEADS = new Set(["george-stoff", "kristen-coughlin"]);
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -35,6 +38,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         
         <JsonLd data={agencyLd({ description: llms.summary, knowsAbout: llms.knowsAbout, offers: publishedOffers })} />
+        <JsonLd data={websiteLd()} />
+        {people.filter((p) => LEADS.has(p.slug)).map((p) => (
+          <JsonLd key={p.slug} data={personLd(p)} />
+        ))}
         <div className="scroll-progress" aria-hidden="true" />
         <Header />
         <main id="main">{children}</main>

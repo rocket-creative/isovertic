@@ -12,6 +12,12 @@ const posterFor = (src: string) => {
   return src.startsWith("/") && exists(p) ? p : undefined;
 };
 
+// Captions sit next to the video as a .vtt file with the same name. A video with speech must have one.
+const captionsFor = (src: string) => {
+  const p = src.replace(/\.(mp4|webm|mov)$/i, ".vtt");
+  return src.startsWith("/") && exists(p) ? p : undefined;
+};
+
 function Player({ src, caption, tall, sound, className }: { src: string; caption: string; tall?: boolean; sound?: boolean; className?: string }) {
   return (
     <video
@@ -23,7 +29,9 @@ function Player({ src, caption, tall, sound, className }: { src: string; caption
       preload="metadata"
       className={`block w-full rounded-[2px] border border-rule bg-ink object-contain ${tall ? "aspect-[9/16] max-w-[420px]" : "aspect-video"} ${className ?? ""}`}
       aria-label={caption}
-    />
+    >
+      {captionsFor(src) && <track kind="captions" src={captionsFor(src)} srcLang="en" label="English" default={!!sound} />}
+    </video>
   );
 }
 

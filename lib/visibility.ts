@@ -24,6 +24,8 @@ export type Crawl = {
   structuredData: boolean;
   sitemap: boolean;
   llmsTxt: boolean;
+  /** The home page asks search engines not to index it, by meta tag or by header. Absent on reports made before 2026-12-01. */
+  noindex?: boolean;
 };
 export type Job = {
   id: string; created_at: string; account_id: string; company: string; domain: string; sells: string; buyers: string | null;
@@ -56,7 +58,7 @@ const BOTS: [string, string][] = [
   ["Googlebot", "Google Search and AI answers"],
 ];
 
-async function get(url: string, max = 700_000): Promise<{ ok: boolean; status: number; text: string }> {
+async function get(url: string, max = 700_000): Promise<{ ok: boolean; status: number; text: string; robotsHeader: string }> {
   try {
     const res = await fetch(url, {
       headers: { "User-Agent": "IsoverticSnapshot/1.0 (+https://isovertic.com/ai-visibility-audit)", Accept: "text/html,text/plain,*/*" },
@@ -64,9 +66,9 @@ async function get(url: string, max = 700_000): Promise<{ ok: boolean; status: n
       cache: "no-store",
     });
     const text = res.ok ? (await res.text()).slice(0, max) : "";
-    return { ok: res.ok, status: res.status, text };
+    return { ok: res.ok, status: res.status, text, robotsHeader: res.headers.get("x-robots-tag") ?? "" };
   } catch {
-    return { ok: false, status: 0, text: "" };
+    return { ok: false, status: 0, text: "", robotsHeader: "" };
   }
 }
 
@@ -140,6 +142,7 @@ export async function readSite(domain: string): Promise<{ crawl: Crawl; text: st
       structuredData: /application\/ld\+json/i.test(home.text),
       sitemap: sitemap.ok || /^sitemap:/im.test(robots.text),
       llmsTxt: llms.ok && !/<html/i.test(llms.text),
+      noindex: /noindex|none/i.test(home.robotsHeader) || [...home.text.matchAll(/<meta\b[^>]*>/gi)].some((m) => /name=["']?(robots|googlebot|bingbot)["']?/i.test(m[0]) && /content=["'][^"']*\b(noindex|none)\b/i.test(m[0])),
     },
   };
 }
@@ -203,7 +206,7 @@ Produce:
 - described: one or two sentences on how the assistants describe the company in the answers that mention it. If none mention it, say that plainly.
 - competitors: the other companies named most often across the answers as vendors or providers, with a count of answers naming each. Real company names only, most named first, at most eight. Leave out the company itself, the AI assistants, and publishers or directories.
 - wrong: statements the assistants made about this company that its own website contradicts. Quote or closely paraphrase what was said, then say what the site says. Include an item only when the site text you were given clearly says otherwise. A statement the site neither confirms nor contradicts is not an error; leave it out. At most six. An empty list is a good and common result.
-- fixes: exactly three, in priority order, chosen from what this evidence shows. Each has a short title, why it matters given these results, and how to do it in two or three sentences a marketing lead could hand to whoever maintains the website. Typical causes worth checking: a crawler blocked in robots.txt, a homepage with little readable text without JavaScript, no page that answers a question buyers asked, capabilities described vaguely where competitors are specific, or facts on the site that the assistants got wrong.
+- fixes: exactly three, in priority order, chosen from what this evidence shows. Each has a short title, why it matters given these results, and how to do it in two or three sentences a marketing lead could hand to whoever maintains the website. If the crawler check shows noindex is true, that is the first fix, because a page that asks not to be indexed cannot appear in search or in the AI answers built on search. Other typical causes worth checking: a crawler blocked in robots.txt, a homepage with little readable text without JavaScript, no page that answers a question buyers asked, capabilities described vaguely where competitors are specific, or facts on the site that the assistants got wrong.
 
 Rules:
 - Use only what is in front of you. Do not invent rankings, traffic, or anything about the company that is not in the site text or the answers.

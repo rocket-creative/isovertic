@@ -8,6 +8,7 @@
   --color-slate: color-mix(in oklab, #8A8A8A 60%, var(--color-paper) 40%);
   --color-slate-soft: color-mix(in oklab, #8A8A8A 16%, var(--color-paper) 84%);
   --color-signal: #0AB1FF;
+  --color-signal-ink: #0074AD;
   --color-brass: #0AB1FF;
   --color-paper: #F5F4F0;
   --color-bright: #FFFFFF;
@@ -153,7 +154,7 @@ a, button, summary, label, [role="button"] { touch-action: manipulation; }
   font-stretch: 125%;
   line-height: 0.95;
   letter-spacing: -0.035em;
-  color: var(--color-signal);
+  color: var(--color-signal-ink);
 }
 
 /* The one horizontal gutter. Held against the landscape notch inset, which on a
@@ -338,9 +339,9 @@ textarea.field { min-height: 96px; resize: vertical; }
 @media (prefers-reduced-motion: no-preference) {
   .hero-ch { transition: font-weight 80ms linear; }
 }
-.hero-highlight { color: var(--color-signal); }
-.title-emphasis { color: var(--color-signal); font-weight: 760; font-stretch: 125%; font-size: 1.5em; }
-.title-highlight { color: var(--color-signal); }
+.hero-highlight { color: var(--color-signal-ink); }
+.title-emphasis { color: var(--color-signal-ink); font-weight: 760; font-stretch: 125%; font-size: 1.5em; }
+.title-highlight { color: var(--color-signal-ink); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1 !important; transform: none !important; }
@@ -455,7 +456,7 @@ textarea.field { min-height: 96px; resize: vertical; }
 .link-card:hover svg { transform: translateX(5px); }
 .flow-step { position: relative; padding-right: 24px; }
 .flow-figure { display: block; font-family: var(--font-display); font-size: clamp(64px, 8vw, 120px); font-weight: 500; line-height: 0.9; letter-spacing: -0.04em; }
-.flow-step:last-child .flow-figure { color: var(--color-signal); }
+.flow-step:last-child .flow-figure { color: var(--color-signal-ink); }
 .flow-rule { display: block; height: 1.5px; margin-top: 18px; background: var(--color-ink); transform-origin: left center; }
 .t tbody tr { transition: background 200ms var(--ease-hover); }
 .t tbody tr:hover { background: color-mix(in oklab, var(--color-ink) 4%, transparent); }
@@ -513,10 +514,10 @@ textarea.field { min-height: 96px; resize: vertical; }
 .paper-row { border-top: 1px solid var(--color-rule); padding: 24px 0; transition: border-color 250ms var(--ease-hover); }
 .paper-row:hover { border-top-color: var(--color-signal); }
 .paper-tag { margin-left: 12px; padding: 3px 8px; border: 1px solid var(--color-rule); font-size: 11px; letter-spacing: 0.1em; }
-.paper-tag--ours { border-color: var(--color-signal); color: var(--color-signal); }
+.paper-tag--ours { border-color: var(--color-signal); color: var(--color-signal-ink); }
 .paper-action { min-height: var(--tap); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-ink-soft); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; transition: color 200ms var(--ease-hover); }
 .paper-action:hover { color: var(--color-ink); }
-.paper-action--signal { color: var(--color-signal); }
+.paper-action--signal { color: var(--color-signal-ink); }
 .paper-filter { display: inline-flex; gap: 8px; min-height: var(--tap); align-items: center; margin-bottom: -1px; border-bottom: 2px solid transparent; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; }
 .paper-filter--on { border-bottom-color: var(--color-signal); }
 .draft { margin-top: 12px; }
@@ -530,3 +531,8 @@ textarea.field { min-height: 96px; resize: vertical; }
 
 /* Headings break into even lines, so no heading ends on a single stranded word. */
 h1, h2, h3 { text-wrap: balance; }
+
+/* Blue used as text. #0074AD on the paper background is 4.6 to 1; the bright signal blue is 2.3 to 1 and stays for fills and rules. On navy the bright blue reads well, so it comes back there. */
+.tone-navy, .bg-navy { --color-signal-ink: var(--color-signal); }
+.text-signal, .hover\:text-signal:hover, .group:hover .group-hover\:text-signal { color: var(--color-signal-ink); }
+.\!text-signal { color: var(--color-signal-ink) !important; }

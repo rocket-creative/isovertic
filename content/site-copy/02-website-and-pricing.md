@@ -286,7 +286,7 @@ Buttons: Get a fixed price · See the $4,999 website
 # PRICING
 
 URL: /pricing
-Title tag: Life Science Marketing Agency Pricing, All Prices Listed | Isovertic
+Title tag: Life Science Marketing Agency Pricing, Every Price | Isovertic
 Meta description: See how much a life science marketing agency charges. Website $4,999. AI visibility audit $2,499. Hosting from $49 a month. No 12 month contract.
 Primary query: life science marketing agency pricing. Secondary: how much does life science marketing cost, SEO cost per month, Google Ads management cost, how much does a marketing agency cost per month.
 

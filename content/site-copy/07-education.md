@@ -8,7 +8,7 @@ Note for George and Kristen: this page was added November 27, 2026 at George's r
 
 URL: /ai-training-for-small-business
 Title tag: AI Training for Small Businesses on Long Island | Isovertic
-Meta description: AI training for small businesses on Long Island and in New York. Hands on workshops and one on one help with ChatGPT for owners and staff. First session free.
+Meta description: AI training for small businesses on Long Island and in New York. Hands on workshops and one on one help with ChatGPT. First session free.
 Primary query: AI training for small business Long Island. Secondary: ChatGPT training for small business, AI workshop for small business owners, AI classes for business owners near me, learn AI for my business New York.
 
 ## Hero

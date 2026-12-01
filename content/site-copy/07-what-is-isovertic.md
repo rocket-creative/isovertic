@@ -9,8 +9,8 @@ Videos go in public/video/what-is-isovertic/. Until a file is there, its slot sh
 # WHAT IS ISOVERTIC?
 
 URL: /what-is-isovertic
-Title tag: What Is Isovertic? AI Visibility for Life Science Companies | Isovertic
-Meta description: Isovertic helps life science companies get found on Google and recommended by AI assistants. See three real gene searches, then get a free AI visibility snapshot.
+Title tag: What Is Isovertic? AI Visibility for Life Science | Isovertic
+Meta description: Isovertic helps life science companies get found on Google and recommended by AI assistants. See three real gene searches and get a free snapshot.
 Primary query: what is isovertic. Secondary: isovertic, ai visibility for life science, life science ai visibility agency.
 
 ## Hero
