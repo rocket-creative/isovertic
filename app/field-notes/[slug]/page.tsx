@@ -52,8 +52,8 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
           <h1 className="hero-title mt-5">{a.title}</h1>
           <p className="mt-5 max-w-[62ch] text-[16px] leading-[1.55] text-ink-soft sm:text-[17px] sm:leading-relaxed">{a.description}</p>
           <p className="mt-5 max-w-[62ch] text-[15px] text-ink-soft">
-            By <Link href={`/people/${author?.slug}`} className="underline underline-offset-4 hover:text-navy">{author?.name}</Link>, {author?.title}
-            {reviewer && <> · Reviewed by <Link href={`/people/${reviewer.slug}`} className="underline underline-offset-4 hover:text-navy">{reviewer.name}</Link>, {reviewer.title}</>}
+            By <Link href="/about" className="underline underline-offset-4 hover:text-navy">{author?.name}</Link>, {author?.title}
+            {reviewer && <> · Reviewed by <Link href="/about" className="underline underline-offset-4 hover:text-navy">{reviewer.name}</Link>, {reviewer.title}</>}
           </p>
           <div className="iso-mark rule-draw mt-8 max-w-[560px]" aria-hidden="true" />
           {a.correction && (

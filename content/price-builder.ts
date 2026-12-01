@@ -150,12 +150,12 @@ export const builderCopy = {
   /** Monthly services at or above this make the website build free, on a three month term. */
   capFrom: 4999,
   /** The most that comes off a month. Above capFrom + maxDiscount the bill is the list price less this. */
-  maxDiscount: 2000,
+  maxDiscount: 1999,
   /** The most the free build is worth: the price of the standard website. */
   freeBuildValue: 4999,
   listMonthly: "Monthly services at list price",
   discount: "Discount",
-  discountNote: "Above $4,999 a month we take off the difference, up to $2,000, so your bill holds at $4,999.",
+  discountNote: "Above $4,999 a month we take off the difference, up to $1,999, so your bill holds at $4,999.",
   freeBuild: "Website build, free with a three month term",
   freeBuildNote: "Commit to three months at $4,999 a month or more and we build the website free.",
   nearCap: (gap: string) => `Add ${gap} a month more and the website build is free with a three month term.`,

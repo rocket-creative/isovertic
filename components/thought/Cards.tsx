@@ -120,11 +120,11 @@ export function AuthorGrid({ articles }: { articles: Article[] }) {
             <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-[2px] bg-navy font-display text-lg font-semibold text-paper" aria-hidden="true">{p!.initials}</div>
           )}
           <div>
-            <p className="font-display text-[17px] font-medium"><Link href={`/people/${p!.slug}`} className="hover:text-signal">{p!.name}</Link>, {p!.title}</p>
+            <p className="font-display text-[17px] font-medium"><Link href="/about" className="hover:text-signal">{p!.name}</Link>, {p!.title}</p>
             <p className="mt-2 text-[14px] leading-relaxed text-ink-soft">{p!.short}</p>
             <p className="mt-3 text-[12px] uppercase tracking-[0.1em] text-ink-soft">{count} {count === 1 ? "essay" : "essays"}</p>
             <div className="mt-4 flex flex-wrap gap-x-6">
-              <Link href={`/people/${p!.slug}`} className="cta-link">All by {p!.name.split(" ")[0]} <Arrow /></Link>
+              <Link href="/about" className="cta-link">All by {p!.name.split(" ")[0]} <Arrow /></Link>
               {p!.sameAs?.[0] && <a href={p!.sameAs[0]} rel="noopener noreferrer" className="cta-link">LinkedIn</a>}
             </div>
           </div>
@@ -153,7 +153,7 @@ export function AuthorBio({ slug, eyebrow }: { slug: string; eyebrow: string }) 
         <p className="mt-2 font-display text-[18px] font-medium">{p.name}, {p.title}</p>
         <p className="mt-3 text-[15px] leading-relaxed text-ink/90">{p.bio[0]}</p>
         <div className="mt-5 flex flex-wrap gap-x-8 gap-y-3">
-          <Link href={`/people/${p.slug}`} className="cta-link">Full bio and every essay <Arrow /></Link>
+          <Link href="/about" className="cta-link">Full bio and every essay <Arrow /></Link>
           {p.sameAs?.[0] && <a href={p.sameAs[0]} rel="noopener noreferrer" className="cta-link">LinkedIn</a>}
         </div>
       </div>

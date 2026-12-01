@@ -1,7 +1,5 @@
 import { site } from "./site";
-import type { Person } from "@/content/people";
 import { people } from "@/content/people";
-import { tiers, type Tier } from "@/content/tiers";
 
 const orgId = `${site.url}/#org`;
 const personId = `${site.url}/#george`;
@@ -22,98 +20,6 @@ function imageLd(which: "og" | "logo") {
   };
 }
 
-function tierOffer(t: Tier) {
-  const amount = `$${t.term.toLocaleString("en-US")}`;
-  return {
-    "@type": "Offer",
-    name: t.name,
-    price: t.term,
-    priceCurrency: "USD",
-    url: `${site.url}/pricing`,
-    availability: "https://schema.org/InStock",
-    validFrom: PRICE_CURRENT,
-    priceSpecification: {
-      "@type": "UnitPriceSpecification",
-      price: t.term,
-      priceCurrency: "USD",
-      unitCode: "MON",
-      unitText: "month",
-      validFrom: PRICE_CURRENT,
-    },
-    description: t.from
-      ? `${t.name} starts at ${amount} per month on a 12 month term.`
-      : t.slug === "ground-state"
-        ? `Lowest published tier. ${amount} per month on a 12 month term.`
-        : `${t.name} is ${amount} per month on a 12 month term.`,
-  };
-}
-
-export function organizationLd() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "@id": orgId,
-    name: site.name,
-    alternateName: "Isovertic",
-    legalName: site.legalName,
-    url: site.url,
-    sameAs: [site.linkedin],
-    foundingLocation: { "@type": "Place", name: "Long Island, New York" },
-    disambiguatingDescription: "ISOVERTIC at isovertic.com is the growth agency of Rocket Creative LLC in Bohemia, New York.",
-    logo: imageLd("logo"),
-    image: imageLd("og"),
-    description: site.description,
-    telephone: site.phone,
-    email: site.email,
-    founder: { "@id": personId },
-    employee: people.map((p) => personRef(p.slug)),
-    knowsAbout: site.knowsAbout,
-    areaServed: [
-      { "@type": "Country", name: "United States" },
-      { "@type": "AdministrativeArea", name: "Nassau County, New York" },
-      { "@type": "AdministrativeArea", name: "Suffolk County, New York" },
-      { "@type": "Place", name: "New York metropolitan area" },
-    ],
-    priceRange: "$3,000 to $25,000 per month",
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "Published tiers",
-      itemListElement: tiers.map(tierOffer),
-    },
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: site.address.street,
-      addressLocality: site.address.locality,
-      addressRegion: site.address.region,
-      postalCode: site.address.postalCode,
-      addressCountry: site.address.country,
-    },
-    contactPoint: { "@type": "ContactPoint", telephone: site.phone, email: site.email, contactType: "sales", url: `${site.url}/contact` },
-  };
-}
-
-export function personLd(p: Person) {
-  const id = p.slug === "george-stoff" ? personId : `${site.url}/people/${p.slug}#person`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": id,
-    name: p.name,
-    jobTitle: p.title,
-    description: p.short,
-    url: `${site.url}/people/${p.slug}`,
-    disambiguatingDescription: `${p.name} is ${p.title} at ISOVERTIC, isovertic.com, in Bohemia, New York.`,
-    worksFor: { "@id": orgId },
-    knowsAbout: p.knowsAbout,
-    ...(p.alumniOf ? { alumniOf: p.alumniOf.map((n) => ({ "@type": "CollegeOrUniversity", name: n })) } : {}),
-    ...(p.sameAs ? { sameAs: p.sameAs } : {}),
-  };
-}
-
-export function peopleLd() {
-  return people.map(personLd);
-}
-
 export function serviceLd(name: string, description: string, path: string) {
   return {
     "@context": "https://schema.org",
@@ -123,26 +29,6 @@ export function serviceLd(name: string, description: string, path: string) {
     url: `${site.url}${path}`,
     provider: { "@id": orgId },
     areaServed: "United States",
-  };
-}
-
-export function longIslandServiceLd() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    name: "Long Island advertising agency",
-    serviceType: "Advertising and marketing services",
-    url: `${site.url}/long-island`,
-    provider: { "@id": orgId },
-    areaServed: [
-      { "@type": "AdministrativeArea", name: "Nassau County, New York" },
-      { "@type": "AdministrativeArea", name: "Suffolk County, New York" },
-    ],
-    availableChannel: {
-      "@type": "ServiceChannel",
-      servicePhone: site.phone,
-      serviceUrl: `${site.url}/contact`,
-    },
   };
 }
 
@@ -179,84 +65,6 @@ export function articleLd(a: { title: string; description: string; slug: string;
   };
 }
 
-export function caseStudyLd(c: { title: string; metaDescription: string; publishedDate: string; clientName: string }) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: c.title,
-    description: c.metaDescription,
-    datePublished: c.publishedDate,
-    about: { "@type": "Organization", name: c.clientName },
-    author: { "@id": personId },
-    publisher: { "@id": orgId },
-    image: imageLd("og"),
-  };
-}
-
-// One question, one author, no user submitted answers: Google says that is not a QAPage. Article plus a single item FAQPage instead.
-export function answerLd(q: { question: string; answer: string; detail: string; slug: string; dateModified: string; author: string }) {
-  return [
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      headline: q.question,
-      description: q.answer,
-      articleBody: `${q.answer} ${q.detail}`,
-      datePublished: q.dateModified,
-      dateModified: q.dateModified,
-      author: personRef(q.author),
-      publisher: { "@id": orgId },
-      mainEntityOfPage: `${site.url}/answers/${q.slug}`,
-      articleSection: "Answers",
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [{ "@type": "Question", name: q.question, acceptedAnswer: { "@type": "Answer", text: q.answer } }],
-    },
-  ];
-}
-
-export function comparePageLd(p: { slug: string; h1: string; metaDescription: string; competitor: string }) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: p.h1,
-    description: p.metaDescription,
-    author: { "@id": personId },
-    publisher: { "@id": orgId },
-    mainEntityOfPage: `${site.url}/compare/${p.slug}`,
-    about: [{ "@id": orgId }, { "@type": "Organization", name: p.competitor }],
-    articleSection: "Comparisons",
-  };
-}
-
-export function definedTermLd(t: { term: string; definition: string; slug: string }) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "DefinedTerm",
-    name: t.term,
-    description: t.definition,
-    url: `${site.url}/glossary/${t.slug}`,
-    inDefinedTermSet: { "@type": "DefinedTermSet", name: "ISOVERTIC glossary", url: `${site.url}/glossary` },
-  };
-}
-
-export function problemLd(p: { slug: string; h1: string; metaDescription: string; dateModified: string }) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: p.h1,
-    description: p.metaDescription,
-    dateModified: p.dateModified,
-    datePublished: p.dateModified,
-    author: { "@id": personId },
-    publisher: { "@id": orgId },
-    articleSection: "Problems we solve",
-    mainEntityOfPage: `${site.url}/problems/${p.slug}`,
-  };
-}
-
 // Standards, decision guides, and compliance pages: Article with the founder as author and the firm as publisher.
 export function resourceLd(r: { headline: string; description: string; path: string; datePublished: string; dateModified: string; section?: string }) {
   return {
@@ -274,7 +82,7 @@ export function resourceLd(r: { headline: string; description: string; path: str
   };
 }
 
-// The Pipeline Ownership Audit.
+// The free tools: PaperBrief and the AI visibility snapshot.
 export function webApplicationLd(a: { name: string; description: string; path: string }) {
   return {
     "@context": "https://schema.org",
@@ -330,7 +138,7 @@ export function offersLd(name: string, offers: { name: string; price: number }[]
 }
 
 // The organization as the rewritten site describes it: a life science marketing agency with published,
-// itemized prices. Replaces organizationLd(), whose tiers and 12 month terms belong to the earlier site.
+// itemized prices.
 export function agencyLd(a: { description: string; knowsAbout: readonly string[]; offers: readonly { name: string; price: number; unit?: string }[] }) {
   return {
     "@context": "https://schema.org",

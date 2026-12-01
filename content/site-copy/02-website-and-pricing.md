@@ -403,7 +403,7 @@ H2: Spend $4,999 a month and the website is free
 Monthly services have no term. Two things change when your monthly services reach $4,999.
 
 - Commit to three months at $4,999 a month or more, and we build the $4,999 website free.
-- If your services add up to more than $4,999 a month, we take off the difference, up to $2,000. Your bill holds at $4,999.
+- If your services add up to more than $4,999 a month, we take off the difference, up to $1,999. Your bill holds at $4,999.
 
 You can buy monthly services without buying a website from us. We strongly recommend the rebuild first, because monthly work goes further on a site that Google and AI tools can read.
 

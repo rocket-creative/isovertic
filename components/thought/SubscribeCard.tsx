@@ -1,7 +1,7 @@
 "use client";
 import { useActionState, useEffect } from "react";
 import { usePathname } from "next/navigation";
-import { subscribe } from "@/app/resources/actions";
+import { subscribe } from "@/app/field-notes/actions";
 import type { CaptureState } from "@/lib/capture";
 import { track } from "@/lib/analytics";
 import { hub } from "@/content/thought";

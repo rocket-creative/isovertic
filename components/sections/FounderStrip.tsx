@@ -12,7 +12,7 @@ export function FounderStrip() {
             </div>
             <div>
               <p className="font-display text-[16px] font-medium">
-                <Link href={`/people/${p.slug}`} className="hover:text-signal">{p.name}</Link>, {p.title}
+                <Link href="/about" className="hover:text-signal">{p.name}</Link>, {p.title}
               </p>
               <p className="mt-3 text-[13px] leading-relaxed text-ink-soft">{p.card}</p>
               {p.sameAs?.[0] && (
