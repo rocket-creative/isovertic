@@ -1,14 +1,16 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useActionState, useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import { automationGroups, builderCopy as c, builderGroups, type BuilderItem } from "@/content/price-builder";
+import { startCheckout, type PayState } from "@/app/pricing/actions";
+import { totals } from "@/lib/price-math";
 import { site } from "@/lib/site";
 
 // Lets a buyer switch services on and off and see the one time and monthly totals as they go.
-// It only adds up published prices. Nothing is sent anywhere until the buyer emails the list.
+// It adds up published prices. The buyer can pay online when every price is fixed, or email the list.
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
-const pagePrice = builderGroups.flatMap((g) => g.items).find((i) => i.id === "pages")?.once ?? 0;
 
 export function PriceBuilder({ list = "web" }: { list?: "web" | "automation" }) {
   const web = list === "web";
@@ -40,36 +42,13 @@ export function PriceBuilder({ list = "web" }: { list?: "web" | "automation" }) 
       return next;
     });
 
-  const t = useMemo(() => {
-    const picked = items.filter((i) => qty[i.id]);
-    const onceList = picked.reduce((s, i) => s + (i.once ?? 0) * qty[i.id], 0);
-    const monthlyList = picked.reduce((s, i) => s + (i.monthly ?? 0) * qty[i.id], 0);
-    const site = picked.find((i) => i.choice === "site");
-    // Above the cap the difference comes off, up to the largest discount. Past that the bill is list less that discount.
-    const discount = web ? Math.min(c.maxDiscount, Math.max(0, monthlyList - c.capFrom)) : 0;
-    // At the cap the standard build is free. The audit credit is for buyers below it, so the two never stack.
-    const buildCredit = web && site && monthlyList >= c.capFrom ? Math.min(c.freeBuildValue, site.once ?? 0) : 0;
-    const credit = !buildCredit && qty.audit && site ? c.auditCredit : 0;
-    // What is left of the website is paid half to start and half at launch. The audit credit comes off the launch half.
-    const siteCost = (site?.once ?? 0) + (qty.pages ?? 0) * pagePrice - buildCredit;
-    // An odd dollar goes on the first half, so both halves are whole dollars.
-    const atLaunch = Math.max(0, siteCost - Math.ceil(siteCost / 2) - credit);
-    const once = onceList - buildCredit - credit;
-    return {
-      picked,
-      once,
-      monthly: monthlyList - discount,
-      monthlyList,
-      discount,
-      buildCredit,
-      credit,
-      atLaunch,
-      dueNow: once - atLaunch,
-      site: Boolean(site),
-      gap: web && monthlyList > 0 && monthlyList < c.capFrom ? c.capFrom - monthlyList : 0,
-      from: picked.some((i) => i.from),
-    };
-  }, [qty, items, web]);
+  const t = useMemo(() => totals(list, qty), [list, qty]);
+  const [pay, payAction, paying] = useActionState<PayState, FormData>(startCheckout, null);
+  const [canPay, setCanPay] = useState<boolean>(c.checkoutOpen);
+  useEffect(() => {
+    if (window.location.hash === "#preview-checkout") setCanPay(true);
+  }, []);
+  const selfServe = canPay && t.selfServe;
 
   const mail = `mailto:${site.email}?subject=${encodeURIComponent(web ? c.sendSubject : c.automationSubject)}&body=${encodeURIComponent(
     [
@@ -195,10 +174,34 @@ export function PriceBuilder({ list = "web" }: { list?: "web" | "automation" }) 
         {web && !t.site && t.monthlyList > 0 && <p className="mt-4 text-[13px] leading-relaxed text-ink-soft">{c.rebuild}</p>}
         <p className="mt-6 text-[13px] leading-relaxed text-ink-soft">{c.tax}</p>
         <p className="mt-2 text-[13px] leading-relaxed text-ink-soft">{web ? c.terms : c.automationTerms}</p>
-        {t.picked.length > 0 && (
-          <a href={mail} className="btn btn-solid mt-6 w-full justify-center">{c.send}</a>
+        {t.picked.length > 0 && selfServe && (
+          <form action={payAction} className="mt-6 space-y-4 border-t border-rule pt-6">
+            <input type="hidden" name="list" value={list} />
+            <input type="hidden" name="qty" value={JSON.stringify(qty)} />
+            <div className="hidden" aria-hidden="true">
+              <input type="text" name="hp_url" tabIndex={-1} autoComplete="off" />
+            </div>
+            <div>
+              <label htmlFor={`pay-email-${list}`} className="field-label">{c.payEmail}</label>
+              <input id={`pay-email-${list}`} name="email" type="email" required autoComplete="email" className="field" />
+            </div>
+            <div>
+              <label htmlFor={`pay-company-${list}`} className="field-label">{c.payCompany}</label>
+              <input id={`pay-company-${list}`} name="company" type="text" required autoComplete="organization" className="field" />
+            </div>
+            <button type="submit" disabled={paying} className="btn btn-solid w-full justify-center disabled:opacity-60">
+              {paying ? c.paying : c.pay(usd(t.payNow))}
+            </button>
+            {pay?.error && <p role="alert" className="text-[14px] leading-relaxed text-ink">{pay.error}</p>}
+            <p className="text-[13px] leading-relaxed text-ink-soft">
+              {c.payNote} {c.payTermsLead} <Link href="/terms" className="underline underline-offset-4">{c.payTerms}</Link>.
+            </p>
+          </form>
         )}
-        <p className="mt-4 text-[13px] leading-relaxed text-ink-soft">{c.checkoutSoon}</p>
+        {t.picked.length > 0 && !selfServe && <p className="mt-6 border-l-2 border-signal pl-3 text-[13px] leading-relaxed text-ink">{canPay ? c.quotedFirst : c.checkoutSoon}</p>}
+        {t.picked.length > 0 && (
+          <a href={mail} className={`btn mt-4 w-full justify-center ${selfServe ? "btn-ghost" : "btn-solid"}`}>{selfServe ? c.orSend : c.send}</a>
+        )}
       </aside>
     </div>
   );

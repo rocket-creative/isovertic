@@ -1,6 +1,6 @@
 // Privacy and terms copy. Plain language, no dashes. Have counsel read both before relying on them in a dispute.
 
-export const legalUpdated = "2026-09-05";
+export const legalUpdated = "2026-12-01";
 
 export const privacy = {
   title: "Privacy Policy | ISOVERTIC",
@@ -43,38 +43,36 @@ export const privacy = {
 export const terms = {
   title: "Terms of Service | ISOVERTIC",
   h1: "Terms of service",
-  lead: "The terms that apply when you sign up on this site. The client agreement you receive after checkout has the full detail and controls if the two differ.",
+  lead: "The terms that apply when you buy on this site. If you sign a separate client agreement with us, that agreement controls where the two differ.",
   sections: [
     { h2: "The parties", body: [
       "Services are provided by Rocket Creative LLC, doing business as ISOVERTIC, 600 Johnson Ave, Suite D5, Bohemia, NY 11716. You are the company named at checkout.",
     ]},
     { h2: "What you are buying", body: [
-      "The tier you selected at checkout, with the deliverables listed for it on the pricing page on the date of purchase. Ad spend and media are not included in tier fees; they run in accounts you own and are paid by you to the platforms.",
+      "The services you selected at checkout, as the pricing page describes them on the date of purchase. Ad spend is not included in our fees. Ads run in accounts you own, and you pay the platforms directly.",
     ]},
     { h2: "Billing", body: [
-      "Every tier is a 12 month term, billed monthly, quarterly, or up front as selected at checkout, in advance, by card or ACH debit through Stripe. Amplification and Quantum Leap are paid quarterly. A 90 day ramp with written deliverables applies to every new engagement. The website rebuild and hosting are included for the term.",
-      "Bank debits can take up to four business days to settle. The engagement start date is the date the first payment settles.",
-    ]},
-    { h2: "Early exit from a term", body: [
-      "If a 12 month term ends before month twelve at your request, the unbilled balance of the $14,999 website build is due on the final invoice, prorated to the months served. No other early termination charge applies. Code, content, and domain remain yours.",
+      "A website is one fixed price. You pay half to start and half at launch. Other one time services are paid in full at checkout. Monthly services are billed at the start of each month, by card or bank debit through Stripe.",
+      "There is no 12 month contract. You can stop any monthly service with 30 days notice. A service with a stated minimum, such as the quarterly content plan, runs for that minimum first.",
+      "Bank debits can take up to four business days to settle. Work starts when the first payment settles.",
     ]},
     { h2: "What you provide", body: [
-      "Access to your domain, ad accounts, and CRM; a point of contact who can approve work within 48 hours; and, if your content makes clinical, safety, or efficacy claims, a named reviewer with an MD or PhD credential. Delays on your side extend deliverable dates by the same period.",
+      "Access to your domain and to any accounts the work needs, a point of contact who can approve work within 48 hours, and one expert on your team who approves the science before it is published. Delays on your side extend delivery dates by the same period.",
     ]},
     { h2: "Ownership", body: [
-      "You own the website code, content, lists, sequences, recordings, and ad accounts produced for you, from the day they are delivered. ISOVERTIC retains its runbooks, templates, and internal tooling. Protocol runbooks are licensed to one company for internal use, without resale or redistribution.",
+      "You own the website code, content, and ad accounts produced for you, from the day they are delivered and paid for. ISOVERTIC keeps its templates and internal tools.",
     ]},
     { h2: "Results", body: [
-      "Amplification and Quantum Leap agree what counts as a qualified meeting, check that it was held, and report what it cost. They do not promise how many meetings a month. Ground State and Excitation carry stated deliverables. No tier carries a revenue or operational guarantee. The Quantum Leap operations audit delivers a map of how a lead moves through the company, written recommendations, the automations we build, and written SOPs. It is a deliverable, not a promise that the business, its profit, or its results will change. Published case studies follow the method on the results page.",
+      "Each service carries the deliverables stated on the pricing page. We do not guarantee search rankings, recommendations by AI assistants, leads, or revenue. AI answers change every time someone asks, and no one controls them.",
     ]},
     { h2: "Refunds and disputes", body: [
-      "Fees for months already served are not refunded. A payment disputed with your bank while services were delivered is treated as a breach; talk to us first, we answer the same business day. Disputes not resolved by conversation go to arbitration in Suffolk County, New York, under New York law.",
+      "Fees for work already delivered and months already served are not refunded. A payment disputed with your bank while services were delivered is treated as a breach; talk to us first, we answer the same business day. Disputes not resolved by conversation go to arbitration in Suffolk County, New York, under New York law.",
     ]},
     { h2: "Liability", body: [
-      "Our total liability under any engagement is capped at the fees you paid in the three months before the claim. We are not liable for ad platform policy decisions, search engine ranking changes, or results that depend on your sales team closing.",
+      "Our total liability under any engagement is capped at the fees you paid in the three months before the claim. We are not liable for ad platform policy decisions, search engine ranking changes, or what AI assistants say.",
     ]},
     { h2: "Changes", body: [
-      "The date at the top moves when these terms change. Changes apply to new engagements; existing engagements keep the terms in their client agreement.",
+      "The date at the top moves when these terms change. Changes apply to new purchases. Work already under way keeps the terms in place when it was bought.",
     ]},
   ],
 };

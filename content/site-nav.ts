@@ -52,6 +52,8 @@ export const footerCols = [
       ["Connecticut", "/connecticut-life-science-marketing-agency"],
       ["About", "/about"],
       ["Contact", "/contact"],
+      ["Terms", "/terms"],
+      ["Privacy", "/privacy"],
     ],
   },
 ] as const;
