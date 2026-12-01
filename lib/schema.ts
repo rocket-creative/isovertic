@@ -351,7 +351,7 @@ export function agencyLd(a: { description: string; knowsAbout: readonly string[]
     employee: people.map((p) => personRef(p.slug)),
     knowsAbout: a.knowsAbout,
     areaServed: { "@type": "Country", name: "United States" },
-    priceRange: "$4,995 for a website. Monthly services from $50.",
+    priceRange: "$4,999 for a website. Monthly services from $49.",
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Published prices",

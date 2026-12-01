@@ -39,10 +39,10 @@ export const industries = [
 
 export const tiers = [
   { value: "", label: "Not sure yet" },
-  { value: "Ground State, $3,000", label: "Ground State, $3,000" },
-  { value: "Excitation, $5,000", label: "Excitation, $5,000" },
-  { value: "Amplification, $10,000", label: "Amplification, $10,000" },
-  { value: "Quantum Leap, from $25,000", label: "Quantum Leap, from $25,000" },
+  { value: "Ground State, $2,999", label: "Ground State, $2,999" },
+  { value: "Excitation, $4,999", label: "Excitation, $4,999" },
+  { value: "Amplification, $9,999", label: "Amplification, $9,999" },
+  { value: "Quantum Leap, from $24,999", label: "Quantum Leap, from $24,999" },
   { value: "Protocol, team training", label: "Protocol, team training" },
 ];
 

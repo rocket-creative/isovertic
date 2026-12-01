@@ -17,7 +17,7 @@ Site wide changes carried over from Kristen's version 3, section 4:
 
 URL: /
 Title tag: Life Science Website Design and AI Visibility Agency | Isovertic
-Meta description: A life science website for $4,995, up to 15 pages, built to show up in Google and ChatGPT. Start with a free AI visibility snapshot.
+Meta description: A life science website for $4,999, up to 15 pages, built to show up in Google and ChatGPT. Start with a free AI visibility snapshot.
 Primary query: life science website design agency. Secondary: AI visibility audit, biotech website design, life science marketing agency.
 
 ## Hero
@@ -27,12 +27,18 @@ Eyebrow: For contract research organizations, research models and reagents, lab 
 H1: Life science websites that get found on Google and recommended by AI.
 
 Subhead:
-We write your website from your own science, so Google, ChatGPT, and other AI tools can read it and your buyers can trust it. It costs $4,995 for up to 15 pages, and a free AI visibility snapshot shows you where you stand first.
+We write your website from your own science, so Google, ChatGPT, and other AI tools can read it and your buyers can trust it. It costs $4,999 for up to 15 pages, and a free AI visibility snapshot shows you where you stand first.
 
 Primary button: Get your free AI visibility snapshot
-Secondary button: See what $4,995 includes
+Secondary button: See what $4,999 includes
 
 Trust line: Fixed price · Up to 15 pages · Checked by a scientist · Month to month after launch
+
+## In one minute
+
+H2: How Isovertic works, in one minute
+
+Video: /video/isovertic-explainer.mp4 | How a life science company gets found on Google and recommended by AI, and what it costs. No sound.
 
 ## Proof (directly under hero)
 
@@ -85,29 +91,35 @@ Google's AI answers are a separate step. Google gives no way to collect them wit
 
 ## What we do
 
-H2: Buy one service or all three, each priced separately
+H2: Three ways to work with us
 
-### See where you stand
-The AI visibility snapshot is free. The full AI visibility audit is $2,500. It covers 50 buyer questions, five AI assistants, and your top competitors. We check every fact and give you a list of fixes, most important first.
-Link: AI visibility audit
+### Website, $4,999
+The price is fixed and covers up to 15 pages. We write them from your materials and design them to match your brand. We build the pages so Google and AI tools can read every word. We secure the site before launch.
+Link: The $4,999 website
 
-### Build the website
-A life science website costs $4,995, and that price is fixed. It covers up to 15 pages. We write them from your materials and design them to match your brand. We build the pages so Google and AI tools can read every word. We secure the site before launch.
-Link: The $4,995 website
+### Catalog site, from $9,999
+For a company with hundreds or thousands of products, genes, or models. We build a page for each one from your own data. You get the price in writing before you commit.
+Link: See catalog site pricing
 
-### Keep it working
-Hosting and care starts at $50 a month. AI visibility monitoring starts at $500 a month. With monitoring, we check every month what AI assistants say about you. Search and publishing is $1,000 a month. Google Ads management is $750 a month plus 10% of what you spend on ads. All of it is month to month.
-Link: See every price
+### Enterprise
+For larger companies and several brands. Tell us what you need and we scope it with you.
+Link: Contact us
+
+After launch, add only the monthly services you want. Each one has its own price and runs month to month.
 
 ## Why it costs a third of what you were quoted
 
-H2: Why our life science websites cost $4,995
+H2: Why our life science websites cost $4,999
+
+A year ago this website cost $34,000. Today it costs $4,999. If you are paying more for the same site, you are overpaying.
+
+We lead with the newest technology, and we work the way your lab does. Every claim has evidence behind it, and every result can be repeated.
 
 A traditional agency puts planners, writers, designers, developers, and account managers on your project. You pay for all of them. Agencies that focus on life science publish website prices of $15,000 to $40,000 ([Digital Elevator's 2026 roundup](https://thedigitalelevator.com/blog/best-biotech-web-design-agencies)). Some quote far more.
 
 Diagram: price
 
-AI now does most of the production work. That work is research, first drafts, layouts, and code. A year ago this website was a $34,000 project. Today it is $4,995. A $74,000 catalog site now starts at $9,995. AI cannot tell you whether a sentence about your assay is right. It cannot tell you whether your contact form leaks private information.
+AI now does most of the production work. That work is research, first drafts, layouts, and code. That is how a $34,000 project became $4,999. A $74,000 catalog site now starts at $9,999. AI cannot tell you whether a sentence about your assay is right. It cannot tell you whether your contact form leaks private information.
 
 The two of us check those things.
 
@@ -128,7 +140,7 @@ H2: Three people at your company have to say yes
 
 **Tab 1: CEO or founder**
 **"What does it cost, and what happens after launch?"**
-The website is one payment of $4,995. After launch you choose what to keep paying for. Each service has its own published price. No service is tied to another, and nothing runs for a year unless you want it to.
+The website is one payment of $4,999. After launch you choose what to keep paying for. Each service has its own published price. No service is tied to another, and nothing runs for a year unless you want it to.
 Link: See every price
 
 **Tab 2: President or COO**
@@ -153,7 +165,7 @@ Anyone can build a website with an AI tool over a weekend. The tools are good, a
 
 **Accuracy.** AI writes confident sentences about science it has not read. A scientist on your buyer's team will spot the one that is wrong.
 
-If your site was already built with an AI tool, we can still help. We charge $2,500 to review the security of a site someone else built.
+If your site was already built with an AI tool, we can still help. We charge $2,499 to review the security of a site someone else built.
 
 ## Who we work with
 
@@ -187,15 +199,17 @@ H2: What a life science website costs, plus monthly add ons
 | The website | |
 |---|---|
 | AI visibility snapshot | Free |
-| Website, up to 15 pages | $4,995 |
-| Full AI visibility audit | $2,500 |
+| Full AI visibility audit | $2,499 |
+| Website, up to 15 pages | $4,999 |
+| Catalog site, built from your data | from $9,999 |
+| Enterprise | Contact us |
 
 | Add on, month to month | |
 |---|---|
-| Hosting and care | $50, $150, or $300 a month, depending on the size of the site |
-| AI visibility monitoring | from $500 a month |
-| Search and publishing, with eight social posts | $1,000 a month |
-| Google Ads management | $750 a month plus 10% of ad spend |
+| Hosting and care | $49, $149, or $299 a month, depending on the size of the site |
+| AI visibility monitoring | from $499 a month |
+| Search and publishing, with eight social posts | $999 a month |
+| Google Ads management | $749 a month plus 10% of ad spend |
 
 There is no 12 month contract. You can stop any monthly service with 30 days notice.
 
@@ -205,7 +219,7 @@ Button: See what each price includes
 
 H2: Questions life science companies ask us first
 
-**How can a life science website cost only $4,995?**
+**How can a life science website cost only $4,999?**
 AI does the production work that used to take a much larger team. George and Kristen plan it, check it, and secure it. You pay for about a week of expert time. You do not pay for three months of an agency's running costs.
 
 **What is the catch?**
@@ -232,7 +246,7 @@ H2: Let us check your AI visibility for free
 
 Confirm your company email and tell us what you sell. Within 24 hours you get a snapshot of how AI assistants describe you and what to fix first. If you are already in good shape, the report will say so.
 
-Buttons: Get your free AI visibility snapshot · See the $4,995 website
+Buttons: Get your free AI visibility snapshot · See the $4,999 website
 
 Closing line: You do the science. We make sure the people looking for it can find you.
 
@@ -255,7 +269,7 @@ Subhead:
 A buyer may be looking for a custom mouse model, a validated antibody, or a preclinical contract research organization (CRO). That buyer can now ask an AI assistant before calling anyone. We ask the questions your buyers ask, on the AI assistants they use. We show you whether you were named, who was named instead, and what the AI got wrong. The snapshot is free and arrives within 24 hours. In the full audit, two people read every answer.
 
 Primary button: Get the free snapshot
-Secondary button: See the full audit, $2,500
+Secondary button: See the full audit, $2,499
 
 Trust line: Free · No budget questions · Four AI assistants · Within 24 hours
 
@@ -292,7 +306,7 @@ Image: /images/examples/snapshot-report.webp | Sample: The one page snapshot rep
 
 ## The full audit
 
-H2: The full AI visibility audit costs $2,500
+H2: The full AI visibility audit costs $2,499
 
 The full audit is for companies that want the whole picture and a plan.
 
@@ -308,9 +322,9 @@ The full audit is for companies that want the whole picture and a plan.
 | Fix list | Top 3 | Full list, most important first |
 | Who reads it | Software only | George and Kristen, with a 45 minute call |
 | Measured again | No | At 90 days |
-| Price | Free | $2,500 |
+| Price | Free | $2,499 |
 
-If you buy a website from us within 60 days, we take the $2,500 off the price.
+If you buy a website from us within 60 days, we take the $2,499 off the price.
 
 Image: /images/examples/audit-competitors.webp | Sample: The full audit compares you with up to four competitors.
 Image: /images/examples/audit-fix-list.webp | Sample: The fix list from a full audit, most important first.
@@ -347,8 +361,8 @@ H2: What an AI visibility audit cannot promise
 H2: What you can do after the audit
 
 - Fix it yourself. The list is yours to keep.
-- Have us fix the site. If the problem is the website, our $4,995 website fixes most of it. Link: The $4,995 website
-- Have us watch it. With monitoring, we check every month what AI says about you. It is $500 a month, or $1,500 with up to six hours of fixes and new pages. Link: AI search optimization
+- Have us fix the site. If the problem is the website, our $4,999 website fixes most of it. Link: The $4,999 website
+- Have us watch it. With monitoring, we check every month what AI says about you. It is $499 a month, or $1,499 with up to six hours of fixes and new pages. Link: AI search optimization
 
 ## Questions
 
@@ -384,7 +398,7 @@ Buttons: Get the free snapshot · Book the full audit
 
 URL: /ai-search-optimization-life-sciences
 Title tag: AI Search Optimization for Biotech and Life Sciences | Isovertic
-Meta description: We help life science companies show up in ChatGPT, Gemini, Perplexity, and Google AI. Monitoring is from $500 a month, or $1,500 with fixes.
+Meta description: We help life science companies show up in ChatGPT, Gemini, Perplexity, and Google AI. Monitoring is from $499 a month, or $1,499 with fixes.
 Primary query: generative engine optimization for biotech and life sciences. Secondary: GEO agency for biotech, AEO for life science, how to get recommended by ChatGPT, how to show up in AI Overviews, how to get cited by Perplexity.
 
 ## Hero
@@ -415,9 +429,9 @@ Image: /images/examples/page-as-crawler.webp | Example: The same page as an AI c
 
 ## Two ways to buy it
 
-H2: Monitoring for $500 a month, or $1,500 with fixes
+H2: Monitoring for $499 a month, or $1,499 with fixes
 
-### Monitoring, $500 a month
+### Monitoring, $499 a month
 - A fixed set of buyer questions for what you sell. We ask them on five AI assistants and track the answers.
 - A monthly report. It shows how often you were named and how many runs are behind every number.
 - An accuracy check. We flag anything false or out of date that the assistants say about you.
@@ -425,7 +439,7 @@ H2: Monitoring for $500 a month, or $1,500 with fixes
 
 Image: /images/examples/monitoring-report.webp | Sample: The monthly monitoring report, with the runs behind every number.
 
-### Monitoring and fixes, $1,500 a month
+### Monitoring and fixes, $1,499 a month
 Everything in Monitoring, plus up to six hours a month of work on your site:
 - New pages that answer the buyer questions where AI leaves you out
 - Fixes to pages the assistants read wrong
@@ -473,6 +487,6 @@ For Monitoring, no. For fixes, yes. If you prefer, we send the changes to the pe
 
 H2: Start by finding out whether AI already recommends you.
 
-The snapshot is free and arrives within 24 hours. If AI already names you for the right things, you have saved $500 a month.
+The snapshot is free and arrives within 24 hours. If AI already names you for the right things, you have saved $499 a month.
 
 Buttons: Get the free snapshot · Talk to George and Kristen

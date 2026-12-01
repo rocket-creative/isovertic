@@ -6,7 +6,7 @@ export const aiHuman = {
   h2: "AI for automation. Humans for creation.",
   lead: "Automation handles scheduling, deployment, data collection, research, and reporting. People create, design, review, test, and engage. You are paying for judgment, not for someone to spend an afternoon moving a post between systems.",
   aiLabel: "AI runs",
-  aiNote: "Faster process, lower cost, and a tier price that starts at $3,000 instead of $8,500.",
+  aiNote: "Faster process, lower cost, and a tier price that starts at $2,999 instead of $8,500.",
   humanLabel: "Humans do",
   humanNote: "Only a human understands another human, and your buyer is one.",
   close: "Published pages are architected, edited, and fact-checked by people. Technical work is reviewed by people who know the subject. In regulated work, the method includes the approval and form-handling steps the account requires.",
@@ -54,7 +54,7 @@ export const buyerRoles = {
     {
       key: "cfo",
       tab: "CFO or finance lead",
-      question: "Is $10,000 a month worth it against hiring in house?",
+      question: "Is $9,999 a month worth it against hiring in house?",
       body: "We publish the cost-per-meeting method, the tier economics, and a model that puts a fully loaded hire beside every tier over 24 months, with your salary, benefits, overhead, and deal value in it. You see the math before the call, and we agree up front on the month when revenue becomes the measure.",
       cta: { label: "Run the agency versus in-house model", href: "/resources/agency-vs-inhouse" },
     },
@@ -120,7 +120,7 @@ export const home = {
     intro: "Every price is published. Every package is a 12-month engagement. Every one includes a $15,000 website rebuild and hosting, spread across the year. You can start with card or bank debit without a call.",
     items: [
       {
-        name: "Ground State, $3,000 per month",
+        name: "Ground State, $2,999 per month",
         for: "For a company that needs to show up consistently before it adds advertising or outbound calls and emails. Each month you get:",
         list: [
           "One published article on your site",
@@ -131,7 +131,7 @@ export const home = {
         ],
       },
       {
-        name: "Excitation, $5,000 per month plus advertising spend",
+        name: "Excitation, $4,999 per month plus advertising spend",
         for: "For a company with settled pricing, someone on staff who answers inbound inquiries, and $1,000 to $5,000 a month available for Google Ads. Everything in Ground State, plus:",
         list: [
           "One Google Ads campaign, built and managed",
@@ -142,7 +142,7 @@ export const home = {
         ],
       },
       {
-        name: "Amplification, $10,000 per month plus advertising spend",
+        name: "Amplification, $9,999 per month plus advertising spend",
         for: "For a company with a defined ideal client, at least $5,000 a month for advertising, and a designated person who owns the calendar. Everything in Excitation, plus:",
         list: [
           "Higher-volume publishing, including a YouTube channel",
@@ -152,7 +152,7 @@ export const home = {
         ],
       },
       {
-        name: "Quantum Leap, from $25,000 per month plus advertising spend",
+        name: "Quantum Leap, from $24,999 per month plus advertising spend",
         for: "For later-stage healthcare, pharma, biotech, medical device, and life sciences companies. Everything in Amplification on one brand, plus a second dedicated person calling and emailing your prospects, creative produced in house, streaming television and radio buying, and a quarterly review of how a lead moves through your company. It also covers the work that puts you in front of the market: your social posts written and published, conference and panel pitches submitted on your behalf, press releases written and pitched to the trade press, and a managed YouTube channel that answers buyer questions before the sale, walks customers through the product after it, and trains your own team inside the company. Advertising is billed as a percentage of your spend.",
         list: [] as string[],
       },

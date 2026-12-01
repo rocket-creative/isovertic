@@ -7,15 +7,15 @@ Draft, November 17, 2026. Not published. Prices are proposed until George and Kr
 # LIFE SCIENCE WEBSITE DESIGN
 
 URL: /life-science-website-design
-Title tag: Life Science Website Design, $4,995 Fixed Price | Isovertic
-Meta description: Life science and biotech website design for a fixed $4,995. You get up to 15 pages, written from your science and checked by a molecular biologist.
+Title tag: Life Science Website Design, $4,999 Fixed Price | Isovertic
+Meta description: Life science and biotech website design for a fixed $4,999. You get up to 15 pages, written from your science and checked by a molecular biologist.
 Primary query: life science website design agency. Secondary: biotech website design agency, biotech web design, biotech startup website, biotech website development, fixed price website design.
 
 ## Hero
 
 Eyebrow: Life science website design
 
-H1: We write, design, build, and secure your life science website for $4,995
+H1: We write, design, build, and secure your life science website for $4,999
 
 Subhead:
 You get up to 15 pages. We write them from your own messaging and data, in the words your buyers use. A molecular biologist checks the science. An engineer with 30 years of building experience protects the site from attacks. Most sites go live three to four weeks after the first call.
@@ -27,7 +27,7 @@ Trust line: One price · Up to 15 pages · Two rounds of edits · You own everyt
 
 ## What you get
 
-H2: What the $4,995 website includes
+H2: What the $4,999 website includes
 
 **Planning**
 - Two calls with George and Kristen. We learn what you sell, who buys it, and what buyers ask first.
@@ -61,17 +61,17 @@ Image: /images/examples/three-screen-sizes.webp | Recorded: One page of genetarg
 **Ownership**
 - You own the web address, the code, and the content. If you leave, you take all of it.
 
-## What is not in the $4,995
+## What is not in the $4,999
 
 H2: What costs extra
 
-Here is what the $4,995 does not cover, so you know before the first call.
+Here is what the $4,999 does not cover, so you know before the first call.
 
-- More than 15 pages. Extra pages are $250 each.
-- Catalog sites with hundreds or thousands of product, gene, or model pages built automatically from your data. Prices for these start at $9,995.
+- More than 15 pages. Extra pages are $249 each.
+- Catalog sites with hundreds or thousands of product, gene, or model pages built automatically from your data. Prices for these start at $9,999.
 - Online ordering, customer portals, or pages people must sign in to see. We give you a price for these.
 - Photo and video shoots. We give you a price, or you can send your own photos and video.
-- Forms and hosting that follow HIPAA, the US law on patient health information. $1,500 setup plus $300 a month. Link: Pricing
+- Forms and hosting that follow HIPAA, the US law on patient health information. $1,499 setup plus $299 a month. Link: Pricing
 - A new logo or brand design. We work with the brand you have.
 
 We put every price in writing. The price is fixed before you agree to anything.
@@ -109,7 +109,7 @@ Link: Read the Isovertic editorial standard
 
 H2: Three people at your company have to say yes
 
-- **CEO or founder: "What does it cost, and what happens after launch?"** The website costs $4,995, one time. Hosting, the service that keeps the site online, starts at $50 a month. Everything else is optional and has its own price.
+- **CEO or founder: "What does it cost, and what happens after launch?"** The website costs $4,999, one time. Hosting, the service that keeps the site online, starts at $49 a month. Everything else is optional and has its own price.
 - **President or COO: "How much of my team's time will this take?"** Two calls, the materials you already have, and one person to review drafts.
 - **Scientist or CSO: "Will our science be stated correctly?"** We write from your own messaging, publications, and data, using the terms your field uses. Kristen reviews the technical wording first, and we don't publish technical pages until your team signs off. If a claim isn't supported by your materials, we flag it or leave it out.
 
@@ -133,12 +133,12 @@ H2: What the website costs per month after launch
 
 | Plan | Price | What it covers |
 |---|---|---|
-| Care | $50 a month | We host the site, back it up every day, watch that it stays online, and install security updates |
-| Care Plus | $150 a month | Everything in Care, plus one hour of changes each month |
-| Catalog Care | $300 a month | For large, busy catalog sites. Everything in Care, plus two hours of changes, and we answer your requests first |
-| Care Unlimited | $495 a month | Everything in Care, plus unlimited changes. You email the change, it is ready within one business day, and nothing goes live until you approve it |
+| Care | $49 a month | We host the site, back it up every day, watch that it stays online, and install security updates |
+| Care Plus | $149 a month | Everything in Care, plus one hour of changes each month |
+| Catalog Care | $299 a month | For large, busy catalog sites. Everything in Care, plus two hours of changes, and we answer your requests first |
+| Care Unlimited | $499 a month | Everything in Care, plus unlimited changes. You email the change, it is ready within one business day, and nothing goes live until you approve it |
 
-Changes beyond your plan cost $125 an hour. We bill in half hour steps. You can also host the site yourself, because it is yours.
+Changes beyond your plan cost $129 an hour. We bill in half hour steps. You can also host the site yourself, because it is yours.
 
 **How Care Unlimited works.** Anyone on your approved list emails the change in plain words and attaches any files. Our AI assistant makes the change. George or Kristen checks it. You get a private link to review, and it goes live when you approve it. Every change is logged with who asked, who approved, and what changed, and any change can be undone. The site has no login page and no add ons, so there is nothing for an attacker to break into.
 
@@ -174,9 +174,9 @@ Yes. You pay half to start and half at launch.
 
 ## Final call to action
 
-H2: Find out if your website fits the $4,995 price
+H2: Find out if your website fits the $4,999 price
 
-Tell us what you sell. Within a day we will tell you whether it fits in the $4,995. If it does not, we will tell you what it costs.
+Tell us what you sell. Within a day we will tell you whether it fits in the $4,999. If it does not, we will tell you what it costs.
 
 Buttons: Start your website · Get a free AI visibility snapshot
 
@@ -186,7 +186,7 @@ Buttons: Start your website · Get a free AI visibility snapshot
 
 URL: /biotech-website-cost
 Title tag: How Much Does a Biotech Website Cost in 2026? | Isovertic
-Meta description: A biotech website costs from about $5,000 to more than $200,000 in 2026. See why the range is so wide and what a fixed $4,995 website includes.
+Meta description: A biotech website costs from about $5,000 to more than $200,000 in 2026. See why the range is so wide and what a fixed $4,999 website includes.
 Primary query: how much does a biotech website cost. Secondary: biotech website cost, life science website cost, CRO website cost, biotech website design cost, website redesign cost.
 
 ## Hero
@@ -196,9 +196,9 @@ Eyebrow: Biotech website cost, 2026
 H1: How much does a biotech website cost?
 
 Short answer (first paragraph, written to be quoted):
-A biotech or life science website costs from about $5,000 to more than $200,000. That range comes from the prices agencies published in 2026. Most agencies that specialize in this field quote $15,000 to $40,000 for a custom site. Isovertic charges a fixed $4,995 for up to 15 pages. We can charge that because AI now does most of the production work and two experts check the result.
+A biotech or life science website costs from about $5,000 to more than $200,000. That range comes from the prices agencies published in 2026. Most agencies that specialize in this field quote $15,000 to $40,000 for a custom site. Isovertic charges a fixed $4,999 for up to 15 pages. We can charge that because AI now does most of the production work and two experts check the result.
 
-Button: See what the $4,995 includes
+Button: See what the $4,999 includes
 
 ## The published prices
 
@@ -212,9 +212,9 @@ These prices come from the agencies' own pages or from articles that compare age
 | [Ladybugz, Boston](https://www.ladybugz.com/how-much-does-a-biotech-website-cost) | Refresh $15,000 to $35,000. What they call a "strategic build" $40,000 to $90,000. Full redesign $90,000 to $200,000 and up |
 | [Blend, UK and US](https://www.blendb2b.com/resources/best-website-agencies-for-life-science-companies) | From £30,000 |
 | Specialist agencies with fixed prices | About $5,000 for one to three pages. $6,000 and up for a small site |
-| Isovertic | $4,995 for up to 15 pages |
+| Isovertic | $4,999 for up to 15 pages |
 
-Image: /images/figures/website-price-published.svg | Published life science website prices as horizontal bars, from Isovertic at $4,995 to a full redesign at $90,000 to $200,000.
+Image: /images/figures/website-price-published.svg | Published life science website prices as horizontal bars, from Isovertic at $4,999 to a full redesign at $90,000 to $200,000.
 
 Note for George and Kristen: confirm each figure on the day this publishes and date the table.
 
@@ -240,8 +240,8 @@ Some agencies kept their prices and their profit where they were, and we lowered
 
 | The same website | A year ago | Today |
 |---|---|---|
-| Up to 15 pages, written, designed, built, and secured | $34,000 | $4,995 |
-| A catalog or large site built from your data | $74,000 | from $9,995 |
+| Up to 15 pages, written, designed, built, and secured | $34,000 | $4,999 |
+| A catalog or large site built from your data | $74,000 | from $9,999 |
 
 The pages, the checks, and the people did not change. The hours did. The production work that took a team three months now takes days, and you pay for the expert time that is left.
 
@@ -251,18 +251,18 @@ H2: How much a website costs per month after launch
 
 | Item | Typical market price | Isovertic |
 |---|---|---|
-| Hosting and maintenance, small site | $50 to $300 a month | $50 or $150 a month |
-| Hosting and maintenance, large catalog site | $300 to $1,000 a month | $300 a month |
-| Changes | $100 to $150 an hour | $125 an hour |
+| Hosting and maintenance, small site | $50 to $300 a month | $49 or $149 a month |
+| Hosting and maintenance, large catalog site | $300 to $1,000 a month | $299 a month |
+| Changes | $100 to $150 an hour | $129 an hour |
 
 Ask any agency three questions before you sign. Who owns the code? What is the monthly cost after launch? What does it cost to leave?
 
-Image: /images/figures/hosting-monthly.svg | Monthly hosting prices: small sites $50 to $300 typical against $50 or $150 at Isovertic, large catalog sites $300 to $1,000 typical against $300.
+Image: /images/figures/hosting-monthly.svg | Monthly hosting prices: small sites $50 to $300 typical against $49 or $149 at Isovertic, large catalog sites $300 to $1,000 typical against $299.
 
 ## Questions
 
 **How much does a contract research organization (CRO) website cost?**
-With us it is usually $4,995. A contract research organization with ten service lines usually fits in 15 pages. Prices published by other agencies start around $15,000. The same five things change the price.
+With us it is usually $4,999. A contract research organization with ten service lines usually fits in 15 pages. Prices published by other agencies start around $15,000. The same five things change the price.
 
 **How much does a biotech website redesign cost?**
 A redesign costs about the same as a new website, from about $5,000 to more than $200,000, because most redesigns are rebuilds. Ask any agency what will happen to your current Google rankings. We point every old page address to its new one, so you keep your rankings.
@@ -279,7 +279,7 @@ H2: Get a fixed price for your biotech website
 
 Tell us what you sell and about how many pages you have now. We reply within a day with a fixed price.
 
-Buttons: Get a fixed price · See the $4,995 website
+Buttons: Get a fixed price · See the $4,999 website
 
 ---
 
@@ -287,7 +287,7 @@ Buttons: Get a fixed price · See the $4,995 website
 
 URL: /pricing
 Title tag: Life Science Marketing Agency Pricing, All Prices Listed | Isovertic
-Meta description: See how much a life science marketing agency charges. Website $4,995. AI visibility audit $2,500. Hosting from $50 a month. No 12 month contract.
+Meta description: See how much a life science marketing agency charges. Website $4,999. AI visibility audit $2,499. Hosting from $49 a month. No 12 month contract.
 Primary query: life science marketing agency pricing. Secondary: how much does life science marketing cost, SEO cost per month, Google Ads management cost, how much does a marketing agency cost per month.
 
 ## Hero
@@ -316,7 +316,7 @@ H2: Check whether ChatGPT and other AI assistants mention you
 | | Price | What you get |
 |---|---|---|
 | **AI visibility snapshot** | Free | We ask four AI assistants ten questions your buyers would ask, three times each. We check whether the programs AI companies use to read websites can reach your pages. You get one page of findings and three fixes. |
-| **Full AI visibility audit** | $2,500 | We ask five AI assistants fifty questions and compare you with up to four competitors. We check every statement for accuracy. You get a list of fixes with the most important first, a call to go over the results, and a second measurement at 90 days. If you buy a website within 60 days, the $2,500 counts toward its price. |
+| **Full AI visibility audit** | $2,499 | We ask five AI assistants fifty questions and compare you with up to four competitors. We check every statement for accuracy. You get a list of fixes with the most important first, a call to go over the results, and a second measurement at 90 days. If you buy a website within 60 days, the $2,499 counts toward its price. |
 
 Image: /images/examples/snapshot-report.webp | Sample: The one page snapshot report, with sample numbers.
 
@@ -328,10 +328,11 @@ H2: Website design pricing
 
 | | Price | What you get |
 |---|---|---|
-| **Website** | $4,995 | Up to 15 pages. We write, design, build, secure, and launch them. Two rounds of edits. You own the code and the content. |
-| Extra pages | $250 each | Each page after the first 15 |
-| Catalog and large sites | from $9,995 | Product, gene, or model pages built automatically from your data. We give you the price in writing first. |
-| Security review | $2,500 | For a site someone else built, including one built with AI tools. You get a written report and the fixes we recommend. |
+| **Website** | $4,999 | Up to 15 pages. We write, design, build, secure, and launch them. Two rounds of edits. You own the code and the content. |
+| Extra pages | $249 each | Each page after the first 15 |
+| **Catalog site** | from $9,999 | Product, gene, or model pages built automatically from your data. We give you the price in writing first. |
+| **Enterprise** | Contact us | For larger companies and several brands. Tell us what you need and we scope it with you. |
+| Security review | $2,499 | For a site someone else built, including one built with AI tools. You get a written report and the fixes we recommend. |
 
 You pay half to start and half at launch.
 
@@ -345,11 +346,11 @@ H2: Website hosting and maintenance, per month
 
 | Plan | Price | What it covers |
 |---|---|---|
-| **Care** | $50 a month | We host the site, back it up every day, watch that it stays online, and install security updates |
-| **Care Plus** | $150 a month | Everything in Care, plus one hour of changes each month |
-| **Catalog Care** | $300 a month | For large, busy catalog sites. Everything in Care, plus two hours of changes, and we answer your requests first |
-| **Care Unlimited** | $495 a month | Everything in Care, plus unlimited changes. You email the change, it is ready within one business day, and nothing goes live until you approve it. Every change is logged and can be undone. |
-| Changes beyond your plan | $125 an hour | Billed in half hour steps |
+| **Care** | $49 a month | We host the site, back it up every day, watch that it stays online, and install security updates |
+| **Care Plus** | $149 a month | Everything in Care, plus one hour of changes each month |
+| **Catalog Care** | $299 a month | For large, busy catalog sites. Everything in Care, plus two hours of changes, and we answer your requests first |
+| **Care Unlimited** | $499 a month | Everything in Care, plus unlimited changes. You email the change, it is ready within one business day, and nothing goes live until you approve it. Every change is logged and can be undone. |
+| Changes beyond your plan | $129 an hour | Billed in half hour steps |
 
 Care Unlimited covers text, images, documents, team and news updates, and new pages in your existing layouts. New features and redesigns get their own written price.
 
@@ -359,10 +360,10 @@ H2: Monthly marketing services, each priced on its own
 
 | Service | Price | What you get each month |
 |---|---|---|
-| **AI visibility monitoring** | $500 a month | We track your buyers' questions across five AI assistants, so you can see whether you show up in the answers. Your report shows how many times we asked, behind every number. We alert you when an assistant says something false about you. |
-| **Monitoring and fixes** | $1,500 a month | Monitoring, plus up to six hours of new pages, corrections, technical fixes, and updates to your business listings. One call each month. |
-| **Search and publishing** | $1,000 a month | One article on your site, one newsletter to your email list, and eight social media posts. We check your Google Business Profile and check that Google has your pages in its search results. You get a short report. |
-| **Google Ads management** | $750 a month plus 10% of ad spend | We build ad campaigns around the exact words buyers type when they are ready. You get one landing page, which is the page an ad sends people to. We report what you pay in ads for each inquiry from a likely buyer. One time setup $750. You pay Google directly for the ads. |
+| **AI visibility monitoring** | $499 a month | We track your buyers' questions across five AI assistants, so you can see whether you show up in the answers. Your report shows how many times we asked, behind every number. We alert you when an assistant says something false about you. |
+| **Monitoring and fixes** | $1,499 a month | Monitoring, plus up to six hours of new pages, corrections, technical fixes, and updates to your business listings. One call each month. |
+| **Search and publishing** | $999 a month | One article on your site, one newsletter to your email list, and eight social media posts. We check your Google Business Profile and check that Google has your pages in its search results. You get a short report. |
+| **Google Ads management** | $749 a month plus 10% of ad spend | We build ad campaigns around the exact words buyers type when they are ready. You get one landing page, which is the page an ad sends people to. We report what you pay in ads for each inquiry from a likely buyer. One time setup $749. You pay Google directly for the ads. |
 | **Outreach** | By proposal | We research the labs and companies that should know you, and we write to them. The amount of work depends on your list and your offer. |
 
 Image: /images/examples/monitoring-report.webp | Sample: The monthly monitoring report, with the runs behind every number.
@@ -373,17 +374,17 @@ H2: Marketing consulting, video, and photography prices
 
 | Service | Price | What you get |
 |---|---|---|
-| **Consulting, monthly** | $2,000 a month | Two working calls a month, a written plan we keep up to date, and answers by email in between. |
-| **Marketing plan** | $3,500 | A written plan for the next 12 months. It covers who to reach, what to say, where to spend, and what to measure. |
-| Consulting by the hour | $150 an hour | For a single question or a second opinion. |
-| **Team headshot visit** | $750 | We come to you. Up to eight people, two retouched photos each. Each extra person is $95. |
-| **Half day photo shoot** | $1,200 | Lab, facility, and product photos. Up to four hours and 40 edited photos. |
-| **Full day photo shoot** | $2,200 | Up to eight hours and 80 edited photos. |
-| Product photos | $450 for ten | White background, cleaned up, ready for a catalog page. |
-| **Customer testimonial video** | $2,900 | Half day shoot, two cameras, one video of 60 to 120 seconds with captions, and two short clips. |
-| **Company, product, or lab tour video** | $4,500 | One shoot day, one video of 60 to 120 seconds with captions, and three short clips. |
-| Short clips | $600 for five | Clips of 15 to 45 seconds with captions, cut from a shoot. |
-| **Quarterly content plan** | $1,500 a month | One half day photo and video shoot each quarter, four clips a month, and 15 edited photos a quarter. Three month minimum. |
+| **Consulting, monthly** | $1,999 a month | Two working calls a month, a written plan we keep up to date, and answers by email in between. |
+| **Marketing plan** | $3,499 | A written plan for the next 12 months. It covers who to reach, what to say, where to spend, and what to measure. |
+| Consulting by the hour | $149 an hour | For a single question or a second opinion. |
+| **Team headshot visit** | $749 | We come to you. Up to eight people, two retouched photos each. Each extra person is $99. |
+| **Half day photo shoot** | $1,199 | Lab, facility, and product photos. Up to four hours and 40 edited photos. |
+| **Full day photo shoot** | $2,199 | Up to eight hours and 80 edited photos. |
+| Product photos | $449 for ten | White background, cleaned up, ready for a catalog page. |
+| **Customer testimonial video** | $2,899 | Half day shoot, two cameras, one video of 60 to 120 seconds with captions, and two short clips. |
+| **Company, product, or lab tour video** | $4,499 | One shoot day, one video of 60 to 120 seconds with captions, and three short clips. |
+| Short clips | $599 for five | Clips of 15 to 45 seconds with captions, cut from a shoot. |
+| **Quarterly content plan** | $1,499 a month | One half day photo and video shoot each quarter, four clips a month, and 15 edited photos a quarter. Three month minimum. |
 
 You can use every photo and video in your own marketing for as long as you like. Travel is included within 50 miles of our office.
 
@@ -391,18 +392,18 @@ You can use every photo and video in your own marketing for as long as you like.
 
 H2: Automation is a separate service
 
-Automation is the second thing we do, and it has its own prices. We keep it apart from the website and marketing prices on this page, and it does not count toward the $5,000 a month below.
+Automation is the second thing we do, and it has its own prices. We keep it apart from the website and marketing prices on this page, and it does not count toward the $4,999 a month below.
 
 Button: See what we automate
 
 ## When you buy a lot
 
-H2: Spend $5,000 a month and the website is free
+H2: Spend $4,999 a month and the website is free
 
-Monthly services have no term. Two things change when your monthly services reach $5,000.
+Monthly services have no term. Two things change when your monthly services reach $4,999.
 
-- Commit to three months at $5,000 a month or more, and we build the $4,995 website free.
-- If your services add up to more than $5,000 a month, we take off the difference, up to $2,000. Your bill holds at $5,000.
+- Commit to three months at $4,999 a month or more, and we build the $4,999 website free.
+- If your services add up to more than $4,999 a month, we take off the difference, up to $2,000. Your bill holds at $4,999.
 
 You can buy monthly services without buying a website from us. We strongly recommend the rebuild first, because monthly work goes further on a site that Google and AI tools can read.
 
@@ -412,8 +413,8 @@ H2: HIPAA and security add ons
 
 | Add on | Price | What it is |
 |---|---|---|
-| **HIPAA forms and hosting** | $1,500 setup plus $300 a month | HIPAA is the US law on patient health information. We set up your intake forms, hosting, and visitor tracking so that information is handled correctly. You get a signed business associate agreement. |
-| **Security questionnaires** | $125 an hour | Your customer or auditor may send you a security questionnaire for vendors. We fill it in for the systems we run. |
+| **HIPAA forms and hosting** | $1,499 setup plus $299 a month | HIPAA is the US law on patient health information. We set up your intake forms, hosting, and visitor tracking so that information is handled correctly. You get a signed business associate agreement. |
+| **Security questionnaires** | $129 an hour | Your customer or auditor may send you a security questionnaire for vendors. We fill it in for the systems we run. |
 
 ## How billing works
 
@@ -431,15 +432,15 @@ H2: How much other life science marketing agencies charge
 
 | | Published elsewhere | Isovertic |
 |---|---|---|
-| Life science website | $15,000 to $40,000 typical | $4,995 |
-| AI visibility audit | $1,500 to $5,000 | Free snapshot, or $2,500 for the full audit |
-| Life science search engine optimization (SEO), monthly fee | $3,000 to $5,500 a month | $1,000 a month |
+| Life science website | $15,000 to $40,000 typical | $4,999 |
+| AI visibility audit | $1,500 to $5,000 | Free snapshot, or $2,499 for the full audit |
+| Life science search engine optimization (SEO), monthly fee | $3,000 to $5,500 a month | $999 a month |
 | Full agency service, monthly fee | $9,500 to $16,000 a month | You buy only the items you want |
-| Google Ads management | 10% to 20% of ad spend, with minimums of $1,000 to $2,000 | $750 a month plus 10% of ad spend |
+| Google Ads management | 10% to 20% of ad spend, with minimums of $1,000 to $2,000 | $749 a month plus 10% of ad spend |
 
 Sources: [Digital Elevator](https://thedigitalelevator.com/blog/best-biotech-web-design-agencies), [Percepture](https://percepture.com/pricing/seo-pricing-packages/), [Altitude Marketing](https://altitudemarketing.com/pricing/). Read November 2026.
 
-Image: /images/figures/website-price-vs-typical.svg | A typical specialist agency quote of $15,000 to $40,000 beside the Isovertic price of $4,995.
+Image: /images/figures/website-price-vs-typical.svg | A typical specialist agency quote of $15,000 to $40,000 beside the Isovertic price of $4,999.
 
 ## Questions
 
@@ -459,7 +460,7 @@ No. The website is one project. Monthly services run until you stop them.
 We need the materials you already have, one person to review drafts, and one expert to approve the science.
 
 **Do you offer discounts?**
-We offer only one. If you pay for the $2,500 audit and buy a website within 60 days, the $2,500 counts toward the website. Otherwise everyone pays the same published price.
+We offer only one. If you pay for the $2,499 audit and buy a website within 60 days, the $2,499 counts toward the website. Otherwise everyone pays the same published price.
 
 ## Final call to action
 

@@ -1,6 +1,6 @@
 # Second main landing page: AI automation
 
-Note for George and Kristen: this page comes from the November 19 call. The site now has two main landing pages. Home sells the $4,995 website with AI visibility. This page sells automation. The prices were added November 20, 2026 from market research and are proposed, the free review is a proposed offer, and the publication watch is described as a pilot because it is one. Kristen has not checked the wording.
+Note for George and Kristen: this page comes from the November 19 call. The site now has two main landing pages. Home sells the $4,999 website with AI visibility. This page sells automation. The prices were added November 20, 2026 from market research and are proposed, the free review is a proposed offer, and the publication watch is described as a pilot because it is one. Kristen has not checked the wording.
 
 ---
 
@@ -99,16 +99,16 @@ The four jobs above are specific to life science. Most of the repeated work in a
 
 | Job | What it does | To build | Each month |
 |---|---|---|---|
-| **Work request and sign off board** | Your team fills in a form for each job. The right people sign off. One board shows where every job stands. It can include a link for the customer to pay. | $2,250 | $150 |
-| **Work board with customer login** | The same board, plus a login where your customers see their own jobs, sign off, and pay. | $4,500 | $150 |
-| **Billing on autopilot** | Invoices go out on their own, with deposits, milestone invoices, reminders, and follow up when a payment fails. Payments sync to your accounting software. | $2,500 | $150 |
-| **Inquiry follow up sequence** | An instant reply, up to five timed emails, scoring, routing to the right person, a booking link, and updates to your customer list. Text messages are a $500 add on. | $2,500 | $150 |
-| **Proposal and signature flow** | A proposal built from a template, sent for signature, and filed when it is signed. | $2,500 | $150 |
-| **New customer onboarding** | A new customer triggers the welcome email, the forms they need to fill in, and the tasks for your team. | $2,000 | $150 |
-| **Order and sample status updates** | Customers get an update at each step, without your team writing it. | $3,500 | $150 |
-| **Document intake** | Software reads incoming forms, orders, and PDFs and puts the details where they belong. A person checks anything it is unsure of. | $3,500 | $150 |
-| **Scheduled reports** | The same report built and sent on a schedule. | $1,500 | $150 |
-| **Meeting notes to your customer list** | Call notes and next steps filed against the right customer. | $1,500 | $150 |
+| **Work request and sign off board** | Your team fills in a form for each job. The right people sign off. One board shows where every job stands. It can include a link for the customer to pay. | $2,249 | $149 |
+| **Work board with customer login** | The same board, plus a login where your customers see their own jobs, sign off, and pay. | $4,499 | $149 |
+| **Billing on autopilot** | Invoices go out on their own, with deposits, milestone invoices, reminders, and follow up when a payment fails. Payments sync to your accounting software. | $2,499 | $149 |
+| **Inquiry follow up sequence** | An instant reply, up to five timed emails, scoring, routing to the right person, a booking link, and updates to your customer list. Text messages are a $499 add on. | $2,499 | $149 |
+| **Proposal and signature flow** | A proposal built from a template, sent for signature, and filed when it is signed. | $2,499 | $149 |
+| **New customer onboarding** | A new customer triggers the welcome email, the forms they need to fill in, and the tasks for your team. | $1,999 | $149 |
+| **Order and sample status updates** | Customers get an update at each step, without your team writing it. | $3,499 | $149 |
+| **Document intake** | Software reads incoming forms, orders, and PDFs and puts the details where they belong. A person checks anything it is unsure of. | $3,499 | $149 |
+| **Scheduled reports** | The same report built and sent on a schedule. | $1,499 | $149 |
+| **Meeting notes to your customer list** | Call notes and next steps filed against the right customer. | $1,499 | $149 |
 
 Three rules we keep.
 
@@ -148,7 +148,7 @@ H2: If buyers cannot find you yet, start with the website
 
 Automation saves hours once inquiries are coming in. If buyers and AI assistants cannot find you yet, start with the website and the free AI visibility snapshot.
 
-Buttons: See the $4,995 website · Get your free AI visibility snapshot
+Buttons: See the $4,999 website · Get your free AI visibility snapshot
 
 ## Questions
 
@@ -178,6 +178,6 @@ H2: Tell us one repetitive task you want to hand off
 
 Send us the task and how often your team does it. We will reply and tell you whether it can be automated and what a person still needs to check. The reply includes a fixed quote.
 
-Buttons: Tell us the task you would hand off · See the $4,995 website
+Buttons: Tell us the task you would hand off · See the $4,999 website
 
 Closing line: You do the science, and software does the repetitive work.

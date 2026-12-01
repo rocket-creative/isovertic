@@ -37,7 +37,7 @@ export const problems: Problem[] = [
     lead: "Sometimes it is a relative, sometimes a first hire out of school, sometimes a good generalist. The pattern is the same. Six months in, the social feed is active, the newsletter goes out, and the lead count has not moved. Before you blame the person, check the job you gave them. One marketer cannot build a website, run paid search, write technical content, and prospect. Nobody can.",
     callout: {
       label: "Where this lives",
-      body: "Most owners in this spot keep the marketer and add Excitation at $5,000 a month: one Google Ads campaign, a landing page, and content run by a senior team, with the in house person owning social and the newsletter. Amplification at $10,000 adds a dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard. Pricing is published.",
+      body: "Most owners in this spot keep the marketer and add Excitation at $4,999 a month: one Google Ads campaign, a landing page, and content run by a senior team, with the in house person owning social and the newsletter. Amplification at $9,999 adds a dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard. Pricing is published.",
     },
     searchPhrases: ["in house marketer not generating leads", "hired a marketing person no leads", "our marketing coordinator is not producing results", "should I fire my marketing manager or get an agency", "one person marketing team not working"],
     sections: [
@@ -50,9 +50,9 @@ export const problems: Problem[] = [
         "The other tell is the website. If the marketer inherited a five year old brochure site, every dollar they spend lands on a page that does not convert. We see conversion rates under 1 percent on those sites and 3 to 5 percent on pages built for the query. The marketer cannot fix that alone.",
       ]},
       { h2: "The three options, priced", body: [
-        "Option one: keep the person, buy the missing steps. Excitation at $5,000 a month runs one Google Ads campaign, builds the landing page, and produces the search content, while your marketer keeps social and the list. The same team that will eventually run outbound builds the content, so nothing is thrown away later.",
+        "Option one: keep the person, buy the missing steps. Excitation at $4,999 a month runs one Google Ads campaign, builds the landing page, and produces the search content, while your marketer keeps social and the list. The same team that will eventually run outbound builds the content, so nothing is thrown away later.",
         "Option two: keep the person, teach them the system. The Protocol is one day at your office at $5,000, and your marketer leaves with the written instructions for the steps taught that day. Good for a capable person who was never given a process.",
-        "Option three: replace the function, not the person. Amplification at $10,000 a month runs the whole pipeline including a dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard. The in house marketer becomes the point of contact who approves in 48 hours, which is the only job on your side the system needs.",
+        "Option three: replace the function, not the person. Amplification at $9,999 a month runs the whole pipeline including a dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard. The in house marketer becomes the point of contact who approves in 48 hours, which is the only job on your side the system needs.",
       ]},
       { h2: "How to decide in one meeting", body: [
         "Ask three questions. How many qualified meetings did marketing produce last quarter, and how do we know? Which of the five steps is running today? What would the person do with a senior team behind them? If the answer to the first is a shrug, the problem was never the person. It was that nobody wrote the number down. Writing it down is the first hour of every engagement we run.",
@@ -76,7 +76,7 @@ export const problems: Problem[] = [
     lead: "The retainer bills on the first of the month. The report arrives on the fifth. It shows impressions up, followers up, and a traffic chart with an arrow. Nowhere on it is the number you hired them for. That is not an accident of reporting. The agency model is built to be paid for activity, and activity is what you are getting.",
     callout: {
       label: "Where this lives",
-      body: "Every ISOVERTIC tier states its deliverables for the 90 day ramp in writing. Amplification at $10,000 a month adds a dedicated person calling and emailing your prospects. We define what counts, we verify each meeting, and we report cost per qualified meeting. If the work is not meeting the standard, the review at day 90 says what changes, in writing. Pricing is published.",
+      body: "Every ISOVERTIC tier states its deliverables for the 90 day ramp in writing. Amplification at $9,999 a month adds a dedicated person calling and emailing your prospects. We define what counts, we verify each meeting, and we report cost per qualified meeting. If the work is not meeting the standard, the review at day 90 says what changes, in writing. Pricing is published.",
     },
     searchPhrases: ["marketing agency not producing leads", "paying an agency and getting no results", "how long should I give a marketing agency", "agency reports traffic but no sales", "how to tell if my marketing agency is bad"],
     sections: [
@@ -88,7 +88,7 @@ export const problems: Problem[] = [
         "What did the agreement say would be finished by day 90? If it names activity and nothing you can check, you bought activity. How many of last month's inquiries became a held conversation, and who counted? If nobody can answer, nobody is tracking the handoff between marketing and sales. Who actually works on the account, and have they sold to your buyer before? If the answer is a rotating group of juniors, you are training them with your budget.",
       ]},
       { h2: "What to buy instead", body: [
-        "Buy the whole pipeline or buy nothing. One team that builds the page, writes the content, runs the ads, and books the meeting cannot point at a handoff it does not own. Our Excitation tier at $5,000 a month runs content, one Google Ads campaign, a landing page, and automated lead follow up within 30 seconds. Amplification at $10,000 adds the dedicated person calling and emailing your prospects. We agree what counts as a qualified meeting, we check that it was held, and we report what it cost. We do not promise how many.",
+        "Buy the whole pipeline or buy nothing. One team that builds the page, writes the content, runs the ads, and books the meeting cannot point at a handoff it does not own. Our Excitation tier at $4,999 a month runs content, one Google Ads campaign, a landing page, and automated lead follow up within 30 seconds. Amplification at $9,999 adds the dedicated person calling and emailing your prospects. We agree what counts as a qualified meeting, we check that it was held, and we report what it cost. We do not promise how many.",
         "The 90 day ramp has deliverables in writing and a written review at day 90 that reads leading indicators. The term is a year, because sales cycles in this work are often long, and revenue is judged at months six and twelve. If the leading indicators are not moving by day 60 we say so and change the plan before day 90.",
       ]},
       { h2: "How long to give an agency", body: [
@@ -164,7 +164,7 @@ export const problems: Problem[] = [
         "In our engagements, fixing the handoff before touching any new channel has produced more held meetings in month one than any campaign, because the leads were already there.",
       ]},
       { h2: "What we do about it on each tier", body: [
-        "Excitation at $5,000 a month includes automated lead follow up within 30 seconds, with the sequence worked by our team, with the sequence written to your offer. Amplification adds the dedicated person calling and emailing your prospects, which runs the same sequences on cold prospects and confirms every meeting so it holds. If you would rather own it, the Protocol teaches the lead handoff runbook to your team in a day for $5,000, or $3,500 as a client.",
+        "Excitation at $4,999 a month includes automated lead follow up within 30 seconds, with the sequence worked by our team, with the sequence written to your offer. Amplification adds the dedicated person calling and emailing your prospects, which runs the same sequences on cold prospects and confirms every meeting so it holds. If you would rather own it, the Protocol teaches the lead handoff runbook to your team in a day for $5,000, or $3,500 as a client.",
       ]},
     ],
     faqs: [
@@ -185,7 +185,7 @@ export const problems: Problem[] = [
     lead: "Referral businesses are good businesses. They close at high rates and they cost nothing to acquire. They also have a ceiling set by other people's calendars, and when the two people who send you most of your work retire, move, or get acquired, the ceiling drops to the floor with no warning. Consistency requires at least one channel you control the volume of.",
     callout: {
       label: "Where this lives",
-      body: "Ground State at $3,000 a month builds the content and the site that turn a referral into a booked meeting instead of a maybe. Excitation at $5,000 adds the first channel you control, one Google Ads campaign. Amplification at $10,000 adds outbound with meetings verified against the meeting quality standard. Pricing is published.",
+      body: "Ground State at $2,999 a month builds the content and the site that turn a referral into a booked meeting instead of a maybe. Excitation at $4,999 adds the first channel you control, one Google Ads campaign. Amplification at $9,999 adds outbound with meetings verified against the meeting quality standard. Pricing is published.",
     },
     searchPhrases: ["business relies too much on referrals", "referrals slowing down what to do", "how to get clients without referrals", "diversify lead sources small business", "referral only business growth"],
     sections: [
@@ -218,7 +218,7 @@ export const problems: Problem[] = [
     lead: "Revenue depends on you explaining the product, and you are already explaining it 30 hours a week. The instinct is to hire a salesperson. The spreadsheet usually disagrees, because the part of your week worth renting is not the closing. It is the prospecting, the follow up, and the content that answers the question before the call.",
     callout: {
       label: "Where this lives",
-      body: "Amplification at $10,000 a month runs the prospecting, the follow up, and the content, and books qualified meetings on your calendar with a brief. You take the meeting, which is the one job only you can do. Pricing is published.",
+      body: "Amplification at $9,999 a month runs the prospecting, the follow up, and the content, and books qualified meetings on your calendar with a brief. You take the meeting, which is the one job only you can do. Pricing is published.",
     },
     searchPhrases: ["founder led sales not scalable", "founder is the only salesperson", "how to get out of founder led sales", "founder doing all the selling", "should a founder hire a salesperson or outsource prospecting"],
     sections: [
@@ -231,7 +231,7 @@ export const problems: Problem[] = [
         "For a technical product this is worse. The rep also has to explain a knockout model, a diagnostic, or a billing workflow to a buyer who knows more than they do.",
       ]},
       { h2: "What to buy by stage", body: [
-        "Under $1 million: the founder sells, and the money goes to a site and content that carry the technical explanation so each call starts halfway done. That is Ground State at $3,000. $1 million to $10 million: rent the pipeline and keep the close. Amplification at $10,000 runs content, ads, and one dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard, and the founder takes the meetings. Past $10 million with a sales team: hire sales leadership and hand them a documented system rather than a blank page. The Protocol exists for that handoff.",
+        "Under $1 million: the founder sells, and the money goes to a site and content that carry the technical explanation so each call starts halfway done. That is Ground State at $2,999. $1 million to $10 million: rent the pipeline and keep the close. Amplification at $9,999 runs content, ads, and one dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard, and the founder takes the meetings. Past $10 million with a sales team: hire sales leadership and hand them a documented system rather than a blank page. The Protocol exists for that handoff.",
       ]},
       { h2: "What changes in your week", body: [
         "Prospecting hours go to zero. Meeting prep drops because every meeting arrives with a brief. Calls get shorter because the prospect has read the pricing page and the case study before showing up. Founders on Amplification typically hold 8 to 15 more qualified conversations a month and spend fewer hours in sales than before, because the hours that remain are the ones that close.",
@@ -255,7 +255,7 @@ export const problems: Problem[] = [
     lead: "The severance is paid and the pipeline is exactly where it was a year ago, minus the $100,000 you spent finding that out. Before hiring again, understand what the rep walked into. In most companies at this stage, the rep failed on the demand environment, not on effort, and the next rep will fail the same way.",
     callout: {
       label: "Where this lives",
-      body: "Amplification at $10,000 a month replaces the prospecting half of the hire and builds the demand environment the next hire will need: the site, the content, the ads, and a dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard. Pricing is published.",
+      body: "Amplification at $9,999 a month replaces the prospecting half of the hire and builds the demand environment the next hire will need: the site, the content, the ads, and a dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard. Pricing is published.",
     },
     searchPhrases: ["first sales hire failed", "salesperson not producing results", "sales rep quit after six months", "why do first sales hires fail", "rebuild sales pipeline after rep left"],
     sections: [
@@ -288,7 +288,7 @@ export const problems: Problem[] = [
     lead: "The account was fine two years ago. Same budget, same campaigns, and now each lead costs twice what it did. Before you blame Google, read the search term report and the landing page. In most accounts we take over, cost per lead is rising for reasons inside the account, and the fix is on the page, not in the bid.",
     callout: {
       label: "Where this lives",
-      body: "Excitation at $5,000 a month runs one Google Ads campaign to a cost per meeting, with the search term report read weekly by a person and the landing page built by us. Amplification runs multiple campaigns with A/B testing. Spend stays in your own account. Pricing is published.",
+      body: "Excitation at $4,999 a month runs one Google Ads campaign to a cost per meeting, with the search term report read weekly by a person and the landing page built by us. Amplification runs multiple campaigns with A/B testing. Spend stays in your own account. Pricing is published.",
     },
     searchPhrases: ["google ads cost per lead increasing", "google ads leads getting more expensive", "why is my cost per lead going up", "google ads not working anymore small business", "google ads cost per conversion rising 2026"],
     sections: [
@@ -323,7 +323,7 @@ export const problems: Problem[] = [
     lead: "You bought a tool, bought a list, wrote a sequence, and sent 2,000 emails. Nine people replied and four of them said unsubscribe. The instinct is to rewrite the copy. The copy is rarely the problem. The list is, and in a technical market the first sentence is, because the buyer decides in that sentence whether you understand their work.",
     callout: {
       label: "Where this lives",
-      body: "Amplification at $10,000 a month includes one dedicated person calling and emailing your prospects: list building from primary data, sequences written by the team that wrote your site, coordinated email, phone, and LinkedIn, and meetings verified against the meeting quality standard. Excitation can add the seat for $4,500. Pricing is published.",
+      body: "Amplification at $9,999 a month includes one dedicated person calling and emailing your prospects: list building from primary data, sequences written by the team that wrote your site, coordinated email, phone, and LinkedIn, and meetings verified against the meeting quality standard. Excitation can add the seat for $4,500. Pricing is published.",
     },
     searchPhrases: ["cold email no replies", "cold email reply rate too low", "why is nobody responding to my cold emails", "cold outreach not working B2B", "cold email reply rate benchmark 2026"],
     sections: [
@@ -359,7 +359,7 @@ export const problems: Problem[] = [
     lead: "You have done this work for fifteen years and a company half your size ranks above you for it. The usual explanation is backlinks or some technical mystery. The usual cause is simpler: they have a page for the query and you have a paragraph. A 12 page site ranks for its brand name. A 150 page site ranks for the category.",
     callout: {
       label: "Where this lives",
-      body: "Ground State at $3,000 a month starts the drumbeat: one page a month written to be found and cited. Amplification runs the full content system. The programmatic page expansion add on ships 50 server rendered entity pages at a time for $3,000 a month. Pricing is published.",
+      body: "Ground State at $2,999 a month starts the drumbeat: one page a month written to be found and cited. Amplification runs the full content system. The programmatic page expansion add on ships 50 server rendered entity pages at a time for $3,000 a month. Pricing is published.",
     },
     searchPhrases: ["not showing up on google for my services", "competitors rank higher than us", "why does my business not appear in google search", "how to rank for our services", "how many pages does a website need to rank"],
     sections: [
@@ -392,7 +392,7 @@ export const problems: Problem[] = [
     lead: "A prospect told you they asked ChatGPT or Perplexity for a recommendation and your name was not in it. Your competitor's was. Ranking well on Google did not help, and it will not: Ahrefs found only 12 percent of URLs cited by AI tools overlap with Google's top ten organic results. Getting cited is a separate discipline, and most of it happens off your site.",
     callout: {
       label: "Where this lives",
-      body: "Every page we ship is server rendered with entity schema and a first paragraph that survives being quoted alone. Ground State at $3,000 publishes one page a month built that way. Amplification runs the full system. Pricing is published.",
+      body: "Every page we ship is server rendered with entity schema and a first paragraph that survives being quoted alone. Ground State at $2,999 publishes one page a month built that way. Amplification runs the full system. Pricing is published.",
     },
     searchPhrases: ["how to get my company mentioned in chatgpt", "competitors appear in ai search we do not", "why does chatgpt not recommend my business", "get cited by perplexity", "ai search visibility for b2b company"],
     sections: [
@@ -460,7 +460,7 @@ export const problems: Problem[] = [
     lead: "When revenue stalls, everyone points at the handoff next to them. The ads agency says the landing page is weak. The web shop says the traffic is bad. The SDR firm says the brand is invisible. Every one of them is right, and none of them is accountable, because you bought four parts of a system from four companies that have never spoken.",
     callout: {
       label: "Where this lives",
-      body: "One team, one number. Amplification at $10,000 a month runs the site, the content, the ads, and the dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard. Quantum Leap adds TV and a second seat, per brand. Pricing is published.",
+      body: "One team, one number. Amplification at $9,999 a month runs the site, the content, the ads, and the dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard. Quantum Leap adds TV and a second seat, per brand. Pricing is published.",
     },
     searchPhrases: ["too many marketing vendors", "consolidate marketing agencies", "one agency for website ads and outbound", "marketing vendors blaming each other", "single vendor for marketing and sales"],
     sections: [
@@ -471,7 +471,7 @@ export const problems: Problem[] = [
         "The person who writes your cold email wrote your website, so the prospect's diligence confirms the outreach. The person who builds the landing page reads the search term report, so the page matches the query. The objection heard on a Tuesday call is in the ad copy by Friday. None of that is possible across vendor boundaries, and all of it is why our case study clients see leads grow faster than traffic: the visitor lands on the page that answers the exact search.",
       ]},
       { h2: "What consolidation costs and saves", body: [
-        "Separately, credible vendors run $2,000 to $10,000 for SEO, $1,500 to $7,500 for ads management, $5,000 to $15,000 for appointment setting, plus a web retainer. That stack runs $10,000 to $35,000 a month with the handoffs unowned. Amplification runs all of it for $10,000 plus ad spend, with one report, one call a week, and cost per qualified meeting in the report. The parts are cheaper together because they share a team.",
+        "Separately, credible vendors run $2,000 to $10,000 for SEO, $1,500 to $7,500 for ads management, $5,000 to $15,000 for appointment setting, plus a web retainer. That stack runs $10,000 to $35,000 a month with the handoffs unowned. Amplification runs all of it for $9,999 plus ad spend, with one report, one call a week, and cost per qualified meeting in the report. The parts are cheaper together because they share a team.",
       ]},
     ],
     faqs: [
@@ -492,7 +492,7 @@ export const problems: Problem[] = [
     lead: "Every proposal you have received says it depends. It does depend, on your stage, your deal size, and your market, but the ranges are known, and the vendors who will not name them are protecting a sales process, not you. Here are the numbers, including ours.",
     callout: {
       label: "Where this lives",
-      body: "Four published tiers on a 12 month term: Ground State $3,000, Excitation $5,000, Amplification $10,000, Quantum Leap from $25,000, all per month, plus ad spend in your own accounts where the tier runs ads. Every tier is a 12 month term and includes the $15,000 website build. Every add on is priced on the pricing page. No discovery call required to learn a price.",
+      body: "Four published tiers on a 12 month term: Ground State $2,999, Excitation $4,999, Amplification $9,999, Quantum Leap from $24,999, all per month, plus ad spend in your own accounts where the tier runs ads. Every tier is a 12 month term and includes the $15,000 website build. Every add on is priced on the pricing page. No discovery call required to learn a price.",
     },
     searchPhrases: ["how much should a small business spend on marketing", "marketing budget for a $5 million company", "what does outsourced marketing cost", "marketing and sales budget by revenue", "how much does lead generation cost per month"],
     sections: [
@@ -503,7 +503,7 @@ export const problems: Problem[] = [
         "A marketing manager at $110,000 to $140,000 costs about $140,000 to $175,000 once tax and benefits are included. An SDR costs about $70,000 to $90,000 the same way. Tools and data add $20,000 a year. Ramp takes a quarter or two, and B2B sales hiring misses near half the time. One marketing lead plus one agency retainer runs $160,000 to $190,000 a year with the handoff between marketing and sales still unowned.",
       ]},
       { h2: "A budget by stage", body: [
-        "Under $1 million: $3,000 a month on content and a site that says something, and the founder sells. That is Ground State. $1 million to $3 million: $5,000 a month plus $3,000 to $10,000 in ad spend for content, one campaign, and a landing page per audience. That is Excitation. $3 million to $10 million: $10,000 a month plus spend for the full pipeline with a dedicated person calling and emailing your prospects and meetings verified against the meeting quality standard. That is Amplification. Past $10 million or more than one brand: from $25,000 with TV, two seats, and a board ready quarterly review. That is Quantum Leap.",
+        "Under $1 million: $2,999 a month on content and a site that says something, and the founder sells. That is Ground State. $1 million to $3 million: $4,999 a month plus $3,000 to $10,000 in ad spend for content, one campaign, and a landing page per audience. That is Excitation. $3 million to $10 million: $9,999 a month plus spend for the full pipeline with a dedicated person calling and emailing your prospects and meetings verified against the meeting quality standard. That is Amplification. Past $10 million or more than one brand: from $24,999 with TV, two seats, and a board ready quarterly review. That is Quantum Leap.",
         "As a share of revenue, those land between 3 and 8 percent for most companies, which matches what growing B2B companies spend when they are actually growing.",
       ]},
       { h2: "The number that makes the budget a decision", body: [
@@ -560,7 +560,7 @@ export const problems: Problem[] = [
     lead: "The feed is active, the follower count climbs, and the contact form is quiet. This is what happens when content is measured on engagement instead of on the questions it answers. Likes come from peers and friends. Inquiries come from buyers who found the answer to a specific question on your site. Those are different pieces of content, and most companies publish only the first kind.",
     callout: {
       label: "Where this lives",
-      body: "Ground State at $3,000 a month: one blog post written to be found and cited, one newsletter to your own list, eight social posts, and a one page report on what it produced. Excitation doubles the social and adds paid demand. Pricing is published.",
+      body: "Ground State at $2,999 a month: one blog post written to be found and cited, one newsletter to your own list, eight social posts, and a one page report on what it produced. Excitation doubles the social and adds paid demand. Pricing is published.",
     },
     searchPhrases: ["social media engagement but no leads", "blog not generating leads", "content marketing not working small business", "likes but no sales", "what content actually generates leads b2b"],
     sections: [
@@ -657,7 +657,7 @@ export const problems: Problem[] = [
     lead: "The second product line has a different buyer, a different vocabulary, and sometimes a different regulatory regime, and the plan is to have the same two people market both. That plan produces two half run brands. The fix is not more people. It is a system that runs per brand, with its own accounts, its own report, and its own number, from one team.",
     callout: {
       label: "Where this lives",
-      body: "Every additional brand on the same tier is 15 percent off, and every brand gets its own report, its own accounts, and its own number. A second product line in Google Ads is $1,000 a month as an add on. Quantum Leap, from $25,000, runs the full system per brand with two dedicated people calling and emailing your prospects and TV. Pricing is published.",
+      body: "Every additional brand on the same tier is 15 percent off, and every brand gets its own report, its own accounts, and its own number. A second product line in Google Ads is $1,000 a month as an add on. Quantum Leap, from $24,999, runs the full system per brand with two dedicated people calling and emailing your prospects and TV. Pricing is published.",
     },
     searchPhrases: ["marketing two brands with one team", "launching a second product line marketing", "multi brand marketing small company", "how to market two businesses at once", "second brand launch pipeline"],
     sections: [
@@ -668,7 +668,7 @@ export const problems: Problem[] = [
         "Each brand gets its own six step run: its own pages, its own content cadence, its own ad account and campaigns, its own outbound list and sequences, its own report. The team is shared, the system is not. A company with a research product and a clinical product is a common case: two brands on Amplification, each with a seat, each with meetings verified against the meeting quality standard, and the second at 15 percent off. The clinical brand adds the MLR gate; the research brand does not need it.",
       ]},
       { h2: "What the second brand costs", body: [
-        "On Excitation, the second product line in Google Ads is $1,000 a month with its own campaigns, landing page, and reporting, and the content cadence expands to cover it. On Amplification, the second brand runs at 15 percent off the tier price with its own seat. For companies running three or more brands, or ready to add TV, Quantum Leap from $25,000 runs everything per brand with creative production in house and a quarterly board ready review across all of them.",
+        "On Excitation, the second product line in Google Ads is $1,000 a month with its own campaigns, landing page, and reporting, and the content cadence expands to cover it. On Amplification, the second brand runs at 15 percent off the tier price with its own seat. For companies running three or more brands, or ready to add TV, Quantum Leap from $24,999 runs everything per brand with creative production in house and a quarterly board ready review across all of them.",
       ]},
     ],
     faqs: [
@@ -689,7 +689,7 @@ export const problems: Problem[] = [
     lead: "A great quarter, everyone too busy delivering to sell, then the cliff, then the scramble, then a great quarter born of panic. Founders blame the market, the team, or the season. It is none of those. Sales effort runs inversely to revenue, which guarantees a trough 90 days after every peak, and the only fix is a demand system that runs whether or not you are busy.",
     callout: {
       label: "Where this lives",
-      body: "Every tier runs continuously, especially when you are busy. Ground State at $3,000 keeps the drumbeat going. Amplification at $10,000 keeps a dedicated person calling and emailing your prospects through your busiest month. We agree what counts as a qualified meeting and report what it cost. We do not promise how many. Pricing is published.",
+      body: "Every tier runs continuously, especially when you are busy. Ground State at $2,999 keeps the drumbeat going. Amplification at $9,999 keeps a dedicated person calling and emailing your prospects through your busiest month. We agree what counts as a qualified meeting and report what it cost. We do not promise how many. Pricing is published.",
     },
     searchPhrases: ["feast or famine business cycle", "inconsistent sales pipeline", "revenue up and down every quarter", "how to get consistent leads", "boom and bust revenue small business"],
     sections: [
@@ -700,7 +700,7 @@ export const problems: Problem[] = [
         "Write the math down first: how many qualified meetings a month the business needs, and what each can cost by channel. That is the first hour of every engagement we run. We agree what counts and report the cost. We do not promise how many. Then set a response standard and a follow up sequence, which costs discipline. Add the channel you control third: content if you publish nothing, search if you have a site and no paid demand, outbound if you need conversations this quarter. Then run all of it continuously, because busy is when the next trough is being built.",
       ]},
       { h2: "What continuous looks like at each tier", body: [
-        "Ground State, $3,000: a newsletter, a post, and social every month, so demand exists before you need it. Excitation, $5,000: one Google Ads campaign and a landing page with leads worked within a business day, so the phone rings in July. Amplification, $10,000: a dedicated person calling and emailing your prospects working the list through your busiest quarter with meetings verified against the meeting quality standard, so the calendar for next quarter fills while this one delivers. The tier ladder exists because the fix is structural, not a campaign.",
+        "Ground State, $2,999: a newsletter, a post, and social every month, so demand exists before you need it. Excitation, $4,999: one Google Ads campaign and a landing page with leads worked within a business day, so the phone rings in July. Amplification, $9,999: a dedicated person calling and emailing your prospects working the list through your busiest quarter with meetings verified against the meeting quality standard, so the calendar for next quarter fills while this one delivers. The tier ladder exists because the fix is structural, not a campaign.",
       ]},
     ],
     faqs: [
@@ -757,7 +757,7 @@ export const problems: Problem[] = [
     lead: "The scientific founders are the business development team. There is no ideal customer profile, no segmentation by therapeutic area or model type, no systematic prospecting, and no consistent follow up, so opportunities quietly disappear over a nine month sales cycle. Corstrate's 2026 write up of small CRO business development names those exact gaps. Our COO lived them for a decade selling translational research products.",
     callout: {
       label: "Where this lives",
-      body: "A CRO under $2 million: Ground State at $3,000 a month for a technical post, a newsletter to past clients, and social that shows the lab. At $3 million with a site and no paid demand: Excitation. At $5 million needing meetings this quarter: Amplification, with a dedicated person calling and emailing your prospects to lab managers and meetings verified against the meeting quality standard. Pricing is published.",
+      body: "A CRO under $2 million: Ground State at $2,999 a month for a technical post, a newsletter to past clients, and social that shows the lab. At $3 million with a site and no paid demand: Excitation. At $5 million needing meetings this quarter: Amplification, with a dedicated person calling and emailing your prospects to lab managers and meetings verified against the meeting quality standard. Pricing is published.",
     },
     searchPhrases: ["cro business development without sales team", "how do small cros get new clients", "contract research organization lead generation", "cro relying on referrals", "business development for small cro"],
     sections: [
@@ -825,7 +825,7 @@ export const problems: Problem[] = [
     lead: "A capable generalist rep, a good script, and a list of principal investigators. Reply rates at a fraction of a percent and the few calls that connect end in 90 seconds, because the rep called a floxed allele a product and the PI heard everything they needed to. Scientific buyers punish generic outreach faster than any market we work in, and the fix is not a better script.",
     callout: {
       label: "Where this lives",
-      body: "Amplification at $10,000 a month includes one dedicated person calling and emailing your prospects with sequences written in the register of the field, aimed at lab managers and core directors, with meetings verified against the meeting quality standard. Our COO is a molecular biologist with a decade of CRO sales, and the technical work is held to the standard she set. Pricing is published.",
+      body: "Amplification at $9,999 a month includes one dedicated person calling and emailing your prospects with sequences written in the register of the field, aimed at lab managers and core directors, with meetings verified against the meeting quality standard. Our COO is a molecular biologist with a decade of CRO sales, and the technical work is held to the standard she set. Pricing is published.",
     },
     searchPhrases: ["sales rep does not understand the science", "selling to scientists outbound", "sdr for life science company", "how to sell to principal investigators", "technical sales for biotech services"],
     sections: [
@@ -857,7 +857,7 @@ export const problems: Problem[] = [
     lead: "You built a list of 500 PIs from PubMed, wrote a respectful email about your services, and sent it. Three replies, two of them asking to be removed. PIs are the most emailed people in science and the least likely to buy anything directly. The person who does buy is down the hall, and they read vendor email because it is their job.",
     callout: {
       label: "Where this lives",
-      body: "Amplification at $10,000 a month includes a dedicated person calling and emailing your prospects working lab managers and core directors with publication and grant triggers, coordinated across email, phone, and LinkedIn, with meetings verified against the meeting quality standard. Pricing is published.",
+      body: "Amplification at $9,999 a month includes a dedicated person calling and emailing your prospects working lab managers and core directors with publication and grant triggers, coordinated across email, phone, and LinkedIn, with meetings verified against the meeting quality standard. Pricing is published.",
     },
     searchPhrases: ["emailing principal investigators no response", "how to reach lab managers", "cold outreach to academic labs", "selling to research labs who to contact", "grant cycle timing for vendor outreach"],
     sections: [
@@ -889,7 +889,7 @@ export const problems: Problem[] = [
     lead: "Orders arrive in waves after funding notices and vanish in between. The lab is overbooked in October and idle in July, and staffing for either is wrong. The grant calendar is not going away. What changes is whether your pipeline is built to ride it or to be surprised by it every year.",
     callout: {
       label: "Where this lives",
-      body: "Amplification at $10,000 a month runs a dedicated person calling and emailing your prospects timed to the grant cycle plus a separate sequence to venture backed industry accounts that do not run on it, with meetings verified against the meeting quality standard. Ground State keeps the content and newsletter running through the trough. Pricing is published.",
+      body: "Amplification at $9,999 a month runs a dedicated person calling and emailing your prospects timed to the grant cycle plus a separate sequence to venture backed industry accounts that do not run on it, with meetings verified against the meeting quality standard. Ground State keeps the content and newsletter running through the trough. Pricing is published.",
     },
     searchPhrases: ["life science revenue seasonal grant cycle", "cro revenue follows nih funding cycle", "how to smooth seasonal revenue biotech services", "grant cycle timing sales outreach", "summer slowdown research services"],
     sections: [
@@ -921,7 +921,7 @@ export const problems: Problem[] = [
     lead: "A sponsor compares you to a global CRO and picks the global CRO, and the conclusion is that size won. Corstrate's 2026 review of small CRO business development finds most small CROs describe themselves as flexible, high quality, and client focused, and notes that those are not differentiators because every competitor says them too. The sponsor did not choose size. The sponsor chose the firm whose website answered the question.",
     callout: {
       label: "Where this lives",
-      body: "Ground State at $3,000 a month builds the pages that carry the technical answer: model types, applications, methods, turnaround, validation. The brand and design work that makes a $5 million firm read like a $50 million one is scoped inside the ramp at $15,000 to $40,000. Pricing is published.",
+      body: "Ground State at $2,999 a month builds the pages that carry the technical answer: model types, applications, methods, turnaround, validation. The brand and design work that makes a $5 million firm read like a $50 million one is scoped inside the ramp at $15,000 to $40,000. Pricing is published.",
     },
     searchPhrases: ["small cro competing with large cros", "how to differentiate a small cro", "why do we lose to bigger competitors", "small biotech services company positioning", "compete with global cro on marketing"],
     sections: [
@@ -938,7 +938,7 @@ export const problems: Problem[] = [
     faqs: [
       { q: "Should we rebrand?", a: "Only if the identity signals junior work. Most small CROs need messaging and pages before a new logo. We scope identity inside pipeline engagements, not as a standalone project." },
       { q: "We cannot publish client names.", a: "Publish the method and the numbers with the client anonymized by category. A result with a baseline and a window is credible without a logo." },
-      { q: "Does this work for a CRO under $2 million?", a: "It works best there. Ground State at $3,000 a month publishes one specific page a month; twelve months later you own twelve searches the global firms never bothered with." },
+      { q: "Does this work for a CRO under $2 million?", a: "It works best there. Ground State at $2,999 a month publishes one specific page a month; twelve months later you own twelve searches the global firms never bothered with." },
     ],
     related: [{ label: "Brand and design", href: "/design-brand" }, { label: "Biotech and life sciences", href: "/industries/biotech" }, { label: "Marketing a CRO, biotech, or medtech", href: "/field-notes/marketing-cro-biotech-medtech" }],
   },
@@ -955,7 +955,7 @@ export const problems: Problem[] = [
     lead: "Physicians Practice puts referring physicians and word of mouth at 80 to 90 percent of new patients for specialty practices. That is not a marketing channel. It is a dependency, and it breaks when a referrer retires, when a hospital system employs them and points referrals inward, or when their front desk changes. Referring physicians are a market. Treat them like one.",
     callout: {
       label: "Where this lives",
-      body: "Amplification at $10,000 a month includes one dedicated person calling and emailing your prospects working a list of the practices whose patients you want, with meetings verified against the meeting quality standard. Excitation builds the clinician forward pages and outcome data the referral coordinator will look for first. Pricing is published.",
+      body: "Amplification at $9,999 a month includes one dedicated person calling and emailing your prospects working a list of the practices whose patients you want, with meetings verified against the meeting quality standard. Excitation builds the clinician forward pages and outcome data the referral coordinator will look for first. Pricing is published.",
     },
     searchPhrases: ["practice relies on few referring physicians", "how to get more physician referrals", "referring physician retiring lost referrals", "physician referral marketing specialty practice", "hospital system taking our referrals"],
     sections: [
@@ -988,7 +988,7 @@ export const problems: Problem[] = [
     lead: "The equipment is paid for, the clinician is trained, the front desk knows the script, and the schedule is empty. The program exists as one paragraph on the services page and one social post from launch week. Patients do not search for programs. They search for symptoms, and the practice that answers the symptom question gets the booking.",
     callout: {
       label: "Where this lives",
-      body: "Excitation at $5,000 a month plus ad spend builds the service line hub and the matching Google Ads campaign, with the HIPAA form and call stack add on at $750 so intake is covered before the first ad runs. Pricing is published.",
+      body: "Excitation at $4,999 a month plus ad spend builds the service line hub and the matching Google Ads campaign, with the HIPAA form and call stack add on at $750 so intake is covered before the first ad runs. Pricing is published.",
     },
     searchPhrases: ["new service line not getting patients", "how to market a new medical program", "service line marketing for practices", "launched new treatment no patients booking", "service line seo healthcare"],
     sections: [
@@ -1020,7 +1020,7 @@ export const problems: Problem[] = [
     lead: "The campaign was built, the budget was set, and the ads sit in disapproved with a policy label nobody on your side understands. Some healthcare categories require third party certification before Google or Meta will serve a single ad, the application takes weeks, and an agency that has never carried an account through it will stall for months. This is a known process with known steps.",
     callout: {
       label: "Where this lives",
-      body: "Excitation at $5,000 a month runs the campaign once certified, and the content system runs while certification is pending. We have carried accounts through LegitScript scoped programs and policy constrained categories. Category rules are scoped before we commit to any number. Pricing is published.",
+      body: "Excitation at $4,999 a month runs the campaign once certified, and the content system runs while certification is pending. We have carried accounts through LegitScript scoped programs and policy constrained categories. Category rules are scoped before we commit to any number. Pricing is published.",
     },
     searchPhrases: ["google ads disapproved healthcare", "legitscript certification for google ads", "healthcare ad account suspended", "restricted medical content google ads policy", "addiction treatment ads certification"],
     sections: [
@@ -1084,7 +1084,7 @@ export const problems: Problem[] = [
     lead: "The campaign report says 60 inquiries. The schedule shows nine new patients. The other 51 called during lunch, filled out a form that went to a shared inbox, or left a voicemail that was returned two days later after they had booked elsewhere. For a practice, the handoff between marketing and the front desk is where most of the ad budget dies.",
     callout: {
       label: "Where this lives",
-      body: "Excitation at $5,000 a month includes automated lead follow up within 30 seconds and a written sequence for web inquiries. The HIPAA form and call stack at $750 adds call tracking with consent so missed calls are visible. The lead handoff runbook is taught in the Protocol. Pricing is published.",
+      body: "Excitation at $4,999 a month includes automated lead follow up within 30 seconds and a written sequence for web inquiries. The HIPAA form and call stack at $750 adds call tracking with consent so missed calls are visible. The lead handoff runbook is taught in the Protocol. Pricing is published.",
     },
     searchPhrases: ["web leads not converting to appointments medical practice", "front desk missing new patient calls", "patient inquiry follow up process", "improve new patient conversion rate", "missed calls medical office losing patients"],
     sections: [
@@ -1116,7 +1116,7 @@ export const problems: Problem[] = [
     lead: "The group runs one website, one Google Ads campaign, and one report, and the leads go where the leads have always gone: the location with the original physician and the strongest reviews. The other locations get the overflow, which is not a marketing strategy. Each location is its own market and needs its own pages, its own campaign geography, and its own number.",
     callout: {
       label: "Where this lives",
-      body: "Amplification at $10,000 a month runs multiple Google Ads campaigns with A/B testing and multiple landing pages, one per location and service line, with a weekly call. Groups treating each location as a brand run Quantum Leap from $25,000, per brand. Pricing is published.",
+      body: "Amplification at $9,999 a month runs multiple Google Ads campaigns with A/B testing and multiple landing pages, one per location and service line, with a weekly call. Groups treating each location as a brand run Quantum Leap from $24,999, per brand. Pricing is published.",
     },
     searchPhrases: ["multi location medical practice marketing", "uneven patient volume across locations", "location pages for medical group seo", "google ads per location healthcare", "how to fill a new practice location"],
     sections: [
@@ -1148,7 +1148,7 @@ export const problems: Problem[] = [
     lead: "Patients search the specialty and the town, and three practices appear on the map before any website link. One of them is you, or none of them is, and a practice that opened two years ago sits at the top. The map pack does not rank outcomes. It ranks proximity, relevance, and prominence, and prominence is mostly reviews, review recency, and the pages on your site that name the town and the service.",
     callout: {
       label: "Where this lives",
-      body: "Excitation at $5,000 a month builds the local service pages and runs the review velocity system alongside the campaign. Google Business Profile discipline is part of the ramp on any tier for a practice. Pricing is published.",
+      body: "Excitation at $4,999 a month builds the local service pages and runs the review velocity system alongside the campaign. Google Business Profile discipline is part of the ramp on any tier for a practice. Pricing is published.",
     },
     searchPhrases: ["competitor outranks us on google maps", "how to rank higher in google map pack medical practice", "get more google reviews for doctors office", "local seo for medical practice", "google business profile optimization healthcare"],
     sections: [
@@ -1214,7 +1214,7 @@ export const problems: Problem[] = [
     lead: "You have a product, a runway, and a board that wants to see the top of the funnel move before it funds the bottom. The conventional answer is to hire an SDR. The SDR inherits an empty demand environment, ramps for four months, and leaves in fourteen. Build the environment first, at a price that fits the model, and hire the closer into a full calendar.",
     callout: {
       label: "Where this lives",
-      body: "Amplification at $10,000 a month plus ad spend replaces the first marketing hire and the first SDR: the site, the content, multiple campaigns, and one dedicated person calling and emailing your prospects. We define what counts, we verify each meeting, and we report cost per qualified meeting. Pricing is published so the cost line is in the model from day one.",
+      body: "Amplification at $9,999 a month plus ad spend replaces the first marketing hire and the first SDR: the site, the content, multiple campaigns, and one dedicated person calling and emailing your prospects. We define what counts, we verify each meeting, and we report cost per qualified meeting. Pricing is published so the cost line is in the model from day one.",
     },
     searchPhrases: ["how to build pipeline before hiring sales", "startup sales pipeline before first sdr", "outsourced sdr for seed stage startup", "when to hire first salesperson startup", "series a pipeline generation"],
     sections: [
@@ -1230,7 +1230,7 @@ export const problems: Problem[] = [
     ],
     faqs: [
       { q: "What does the board see?", a: "A 90 day ramp with deliverables in writing: pages live, campaigns at a stated cost per lead, and at Amplification a report of cost per qualified meeting. Paste the agreement into the update and report against it." },
-      { q: "We are pre revenue. Is Amplification too early?", a: "Yes. Amplification needs a closer on your side. Pre revenue, Ground State at $3,000 gives the company a voice; seed with budget, Excitation adds paid demand." },
+      { q: "We are pre revenue. Is Amplification too early?", a: "Yes. Amplification needs a closer on your side. Pre revenue, Ground State at $2,999 gives the company a voice; seed with budget, Excitation adds paid demand." },
       { q: "Can we pause between raises?", a: "The term is a year, so a pause is a conversation rather than a button. Paid demand can be turned down inside the term; most startups keep Ground State running through a raise because visibility compounds and restarts slowly." },
     ],
     related: [{ label: "Startups", href: "/industries/startups" }, { label: "Show pipeline to the board", href: "/answers/how-do-i-show-pipeline-to-my-board" }, { label: "Field notes", href: "/field-notes" }],
@@ -1240,24 +1240,24 @@ export const problems: Problem[] = [
     audience: "startup",
     dateModified: "2026-09-04",
     title: "Cannot Afford a $10,000 Agency Retainer? Start Here",
-    metaDescription: "Every credible agency quotes $8,500 and up. What a seed stage company can buy for $3,000 and $5,000 a month that still compounds, and why the floor moved.",
+    metaDescription: "Every credible agency quotes $8,500 and up. What a seed stage company can buy for $2,999 and $4,999 a month that still compounds, and why the floor moved.",
     eyebrow: "Problem · Startups",
     h1: "Every agency we talk to starts at $10,000 a month and we do not have it.",
-    lead: "The full service floor in this category was $8,500 a month for years, ours included. A seed stage company cannot put that in the model, so it hires a freelancer for the blog, another for the ads, and a founder's cousin for social, and owns every handoff between them. The floor moved. Here is what $3,000 and $5,000 buy when the same team that runs the $25,000 engagement runs them.",
+    lead: "The full service floor in this category was $8,500 a month for years, ours included. A seed stage company cannot put that in the model, so it hires a freelancer for the blog, another for the ads, and a founder's cousin for social, and owns every handoff between them. The floor moved. Here is what $2,999 and $4,999 buy when the same team that runs the $24,999 engagement runs them.",
     callout: {
       label: "Where this lives",
-      body: "Ground State at $3,000 a month: a newsletter, a post written to be found and cited, eight social posts, and a one page report. Excitation at $5,000 plus ad spend: content doubled, one Google Ads campaign, a landing page, lead follow up within a business day, a monthly call. Same team as Amplification. Pricing is published.",
+      body: "Ground State at $2,999 a month: a newsletter, a post written to be found and cited, eight social posts, and a one page report. Excitation at $4,999 plus ad spend: content doubled, one Google Ads campaign, a landing page, lead follow up within a business day, a monthly call. Same team as Amplification. Pricing is published.",
     },
     searchPhrases: ["affordable marketing agency for startups", "marketing agency under $5000 a month", "seed stage marketing budget", "cheap b2b marketing that works", "what can I get for $3000 a month marketing"],
     sections: [
       { h2: "Why the floor could move", body: [
-        "AI runs scheduling, deployment, data collection, research, and reporting on every account. Humans create, design, review, test, and engage. You pay for judgment, not for hours spent scheduling posts. That split is why a tier can start at $3,000 instead of $8,500 without a junior tier of staff behind the lower price. Ground State buys fewer steps of the system than Amplification, not a different team.",
+        "AI runs scheduling, deployment, data collection, research, and reporting on every account. Humans create, design, review, test, and engage. You pay for judgment, not for hours spent scheduling posts. That split is why a tier can start at $2,999 instead of $8,500 without a junior tier of staff behind the lower price. Ground State buys fewer steps of the system than Amplification, not a different team.",
       ]},
-      { h2: "What $3,000 actually produces", body: [
+      { h2: "What $2,999 actually produces", body: [
         "One page a month that answers a question your buyers type, with the answer in the first 40 words, one number a reader can quote, and schema so search and AI engines can name the entity. A newsletter that repeats the answer to your own list. Eight social posts from the founder's account, which reaches several times what a company page does in B2B. Twelve months later you own twelve searches and a list that opens your email. That is the demand environment the eventual hire, or the eventual Amplification upgrade, lands in.",
       ]},
-      { h2: "When $5,000 is the right number", body: [
-        "When there is budget for paid demand and a closer to take the calls it produces. Excitation adds one Google Ads campaign against commercial intent terms, a landing page built for the query, and automated follow up on every lead within 30 seconds. $3,000 a month in spend is the floor for stable reading. A seed company at $5,000 plus $3,000 in spend has content, paid demand, and follow up for less than half a junior marketing hire, with the 90 day deliverables written down.",
+      { h2: "When $4,999 is the right number", body: [
+        "When there is budget for paid demand and a closer to take the calls it produces. Excitation adds one Google Ads campaign against commercial intent terms, a landing page built for the query, and automated follow up on every lead within 30 seconds. $3,000 a month in spend is the floor for stable reading. A seed company at $4,999 plus $3,000 in spend has content, paid demand, and follow up for less than half a junior marketing hire, with the 90 day deliverables written down.",
       ]},
     ],
     faqs: [
@@ -1278,7 +1278,7 @@ export const problems: Problem[] = [
     lead: "The board deck has a slide titled pipeline and it contains a list of companies the founder has talked to. Investors want a number that was committed to before it was hit, a cost per meeting, and a trend. You do not have a sales team, so you cannot produce those the way a Series C company does. You can produce them another way: a 90 day ramp with deliverables in writing, reported against monthly.",
     callout: {
       label: "Where this lives",
-      body: "Every tier states its deliverables in the agreement. Amplification at $10,000 a month adds meetings verified against the meeting quality standard. Paste the agreement into the board update and report against it. Pricing is published so the cost line is already in the model.",
+      body: "Every tier states its deliverables in the agreement. Amplification at $9,999 a month adds meetings verified against the meeting quality standard. Paste the agreement into the board update and report against it. Pricing is published so the cost line is already in the model.",
     },
     searchPhrases: ["how to report pipeline to board early stage", "pipeline metrics for seed stage startup", "board update sales pipeline no sales team", "pipeline coverage startup without sales", "what pipeline metrics do investors want"],
     sections: [
@@ -1342,7 +1342,7 @@ export const problems: Problem[] = [
     lead: "The new name is better. The new site is prettier. And inbound dropped to a trickle, because the old name had two years of search presence and the new one has a logo. A rebrand is only finished when the pipeline runs under the new name, and most rebrands stop at the launch announcement.",
     callout: {
       label: "Where this lives",
-      body: "Amplification at $10,000 a month with a 12 month term includes the site rebuild under the new name plus the content, campaigns, and the calls and emails that put a pipeline behind it. Pricing is published.",
+      body: "Amplification at $9,999 a month with a 12 month term includes the site rebuild under the new name plus the content, campaigns, and the calls and emails that put a pipeline behind it. Pricing is published.",
     },
     searchPhrases: ["rebrand lost seo traffic", "company rename leads dropped", "how to rebrand without losing pipeline", "new brand name no search presence", "post rebrand marketing plan"],
     sections: [
@@ -1374,7 +1374,7 @@ export const problems: Problem[] = [
     lead: "You are not short on inquiries. You are short on hours, and every new job lands on the same three people who are already behind. So when someone offers you more leads, the honest reaction is dread. That is not a marketing problem and we will not sell you marketing for it. It is a flow problem: a lead enters the company and nobody can draw the path it takes from there.",
     callout: {
       label: "Where this lives",
-      body: "Quantum Leap, from $25,000 a month, starts inside the company before it turns up the ads and outbound. The operations audit maps how a lead moves through your business, finds where it leaks, builds the automations that remove the steps that do not need a person, and writes the SOPs. The pipeline work comes after. Pricing is published.",
+      body: "Quantum Leap, from $24,999 a month, starts inside the company before it turns up the ads and outbound. The operations audit maps how a lead moves through your business, finds where it leaks, builds the automations that remove the steps that do not need a person, and writes the SOPs. The pipeline work comes after. Pricing is published.",
     },
     searchPhrases: ["too busy to take on more customers", "business cannot handle more leads", "owner overwhelmed by growth", "we get inquiries but cannot keep up", "grow the business without drowning"],
     sections: [
@@ -1408,7 +1408,7 @@ export const problems: Problem[] = [
     lead: "You spun the company out of an academic lab, or you left a big supplier to build the thing they would not build. The science is sound. The customers who know you buy again. And the word marketing makes everyone in the room a little uncomfortable, because it sounds like the opposite of rigor. Here is the reassuring part: your buyer is a scientist too, and scientists do not respond to marketing. They respond to being found with the right answer at the moment they search for it.",
     callout: {
       label: "Where this lives",
-      body: "Ground State at $3,000 a month if you publish nothing today: a newsletter, a blog post written to be cited, and social, with the $15,000 website rebuild included on the 12 month term. Excitation at $5,000 when you are ready to spend on one Google Ads campaign against the terms your buyers type. Life science pages are written to a claim library and terminology controls set by a trained molecular biologist. Pricing is published.",
+      body: "Ground State at $2,999 a month if you publish nothing today: a newsletter, a blog post written to be cited, and social, with the $15,000 website rebuild included on the 12 month term. Excitation at $4,999 when you are ready to spend on one Google Ads campaign against the terms your buyers type. Life science pages are written to a claim library and terminology controls set by a trained molecular biologist. Pricing is published.",
     },
     searchPhrases: ["marketing for scientists who started a company", "biotech startup marketing where to start", "spinout company marketing plan", "how to market a research product", "life science startup first marketing hire or agency"],
     sections: [
@@ -1426,7 +1426,7 @@ export const problems: Problem[] = [
     faqs: [
       { q: "Should we hire a marketing person instead?", a: "Not yet. A marketing hire without a system produces social posts and a newsletter. Build the system first, then hire the person who will own it, and teach them at Protocol." },
       { q: "Will you write in the scientific register?", a: "Yes. Life science pages are written to terminology controls set by a trained molecular biologist, and the MLR review gate add on routes clinical claims through a reviewer you name." },
-      { q: "We have almost no budget. Is $3,000 a month the floor?", a: "Yes. Below that we cannot run the cadence and include the build, and we would rather tell you that than sell you a smaller version that does not work." },
+      { q: "We have almost no budget. Is $2,999 a month the floor?", a: "Yes. Below that we cannot run the cadence and include the build, and we would rather tell you that than sell you a smaller version that does not work." },
     ],
     related: [{ label: "Life science industry page", href: "/industries/biotech" }, pricing, { label: "Results", href: "/results" }],
   },
@@ -1441,7 +1441,7 @@ export const problems: Problem[] = [
     lead: "Your buyer is a billing director, a practice administrator, or a compliance lead, and they search the way they work: a CPT code, a statute section, a form number, a deadline. Type the generic term and the first page is CMS, a state agency, and four law firms with fifty attorneys each. You will not outrank them for that term, and you do not need to. The specific searches underneath it, the code plus the situation plus the question, are wide open.",
     callout: {
       label: "Where this lives",
-      body: "Excitation at $5,000 a month: the site rebuilt around the questions your buyers type, one page per code or scenario, plus one Google Ads campaign on the specific terms and a landing page for each. The HIPAA form and call stack add on at $750 covers intake where the inquiry contains patient information. Pricing is published.",
+      body: "Excitation at $4,999 a month: the site rebuilt around the questions your buyers type, one page per code or scenario, plus one Google Ads campaign on the specific terms and a landing page for each. The HIPAA form and call stack add on at $750 covers intake where the inquiry contains patient information. Pricing is published.",
     },
     searchPhrases: ["how to rank for cpt code searches", "healthcare software seo law firms outrank us", "rank for regulation keywords small company", "billing software content strategy procedure codes", "compete with government sites on google"],
     sections: [
@@ -1506,7 +1506,7 @@ export const problems: Problem[] = [
     lead: "Your Search Console report shows the same impressions as last year and fewer clicks, and when you search your own topic, the first thing on the page is a paragraph Google wrote, with three small citations, none of them you. The buyer got the answer and left. You did not lose a ranking. You lost the click to a summary, and the only way to get it back is to become what the summary quotes.",
     callout: {
       label: "Where this lives",
-      body: "Every tier, starting with Ground State at $3,000 a month: pages and posts written to be cited, with the structured answer and the schema the AI layer reads, on a server rendered site the engines can crawl in full. The $15,000 rebuild included in every term is what makes the citation possible. Pricing is published.",
+      body: "Every tier, starting with Ground State at $2,999 a month: pages and posts written to be cited, with the structured answer and the schema the AI layer reads, on a server rendered site the engines can crawl in full. The $15,000 rebuild included in every term is what makes the citation possible. Pricing is published.",
     },
     searchPhrases: ["ai overviews taking our clicks", "google ai overview cites competitor not us", "impressions up clicks down ai search", "how to get cited in ai overviews", "zero click searches hurting our traffic"],
     sections: [
@@ -1538,7 +1538,7 @@ export const problems: Problem[] = [
     lead: "You sell to engineers, and engineers do not book demos. They read the documentation, run the trial, check the changelog, and ask a peer. By the time one of them talks to a human, they have decided, and half the time they decided against you for a reason nobody on your side ever heard. Marketing to that buyer with a marketing voice makes it worse. Building for the way they actually evaluate is the only thing that works.",
     callout: {
       label: "Where this lives",
-      body: "Excitation at $5,000 a month when the site exists and paid demand does not. Amplification at $10,000 when the founder is still the only person booking meetings and the buying committee includes an engineering lead who has to be reached on their own terms, with a dedicated person calling and emailing your prospects and meetings verified against the meeting quality standard. Pricing is published.",
+      body: "Excitation at $4,999 a month when the site exists and paid demand does not. Amplification at $9,999 when the founder is still the only person booking meetings and the buying committee includes an engineering lead who has to be reached on their own terms, with a dedicated person calling and emailing your prospects and meetings verified against the meeting quality standard. Pricing is published.",
     },
     searchPhrases: ["marketing to developers who hate marketing", "technical buyers do not book demos", "developer tool pipeline without sales calls", "how to sell to engineers who evaluate with docs", "b2b technical marketing content engineers read"],
     sections: [
@@ -1570,7 +1570,7 @@ export const problems: Problem[] = [
     lead: "Clients hire your firm because of three or four specific people, and those people bill by the hour. Asking a partner to write a monthly article is asking for the most expensive hour in the building, so nothing gets written, and the firm's website says what every competitor's website says. The fix is not to make partners into writers. It is to capture what they already say, on calls, in pitches, over lunch, and turn that into the writing.",
     callout: {
       label: "Where this lives",
-      body: "Ground State at $3,000 a month: one field note a month in a named partner's voice, a newsletter, and the LinkedIn cadence, captured from a recorded thirty minute conversation rather than a blank page. Amplification when the firm wants outbound to the right 200 accounts with meetings verified against the meeting quality standard. Pricing is published.",
+      body: "Ground State at $2,999 a month: one field note a month in a named partner's voice, a newsletter, and the LinkedIn cadence, captured from a recorded thirty minute conversation rather than a blank page. Amplification when the firm wants outbound to the right 200 accounts with meetings verified against the meeting quality standard. Pricing is published.",
     },
     searchPhrases: ["how to get partners to write thought leadership", "law firm content partners will not write", "ghostwriting for consultants and partners", "professional services marketing founder led content", "consulting firm blog nobody writes"],
     sections: [

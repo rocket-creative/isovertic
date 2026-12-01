@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 import type { HeroCard } from "@/content/hero-explainers";
 
 // How long each card takes to play, so the next one starts when it is done.
-const LENGTH: Record<HeroCard["kind"], number> = { search: 1900, answer: 2300, bars: 2400, steps: 2400 };
+const LENGTH: Record<HeroCard["kind"], number> = { search: 1900, answer: 2300, bars: 2400, steps: 2400, flow: 3200 };
 const START_MS = 1100; // after the headline and buttons have come in
 
 const at = (ms: number): CSSProperties => ({ animationDelay: `${ms}ms` });
@@ -52,6 +52,19 @@ function Body({ card, t }: { card: HeroCard; t: number }) {
       </>
     );
   }
+  if (card.kind === "flow") {
+    return (
+      <div className="hx-flow">
+        {card.steps.map((step, i) => (
+          <div key={step} className={`hx-flow-step hx-in${i === card.steps.length - 1 ? " hx-flow-last" : ""}`} style={at(t + 300 + i * 700)}>
+            <span className="hx-flow-num" aria-hidden="true">{i + 1}</span>
+            <span>{step}</span>
+            {i < card.steps.length - 1 && <span className="hx-flow-arrow hx-grow" style={at(t + 650 + i * 700)} aria-hidden="true" />}
+          </div>
+        ))}
+      </div>
+    );
+  }
   return (
     <div className="hx-steps">
       {card.words.map((word, i) => (
@@ -71,7 +84,7 @@ function Body({ card, t }: { card: HeroCard; t: number }) {
 export function HeroExplainer({ cards }: { cards: readonly HeroCard[] }) {
   let t = START_MS;
   return (
-    <div className="hero-explainer hidden md:grid">
+    <div className="hero-explainer">
       {cards.map((card, i) => {
         const start = t;
         t += LENGTH[card.kind];

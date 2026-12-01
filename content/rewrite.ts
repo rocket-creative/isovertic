@@ -10,10 +10,10 @@ export const rewrite: Record<string, RewritePage> = {
     "sections": [
       {
         "label": "Start here",
-        "h2": "A stronger website, starting at $5,000.",
+        "h2": "A stronger website, starting at $4,999.",
         "body": [
           "Give buyers a clear picture of what you do and a practical way to take the next step. We plan and build websites around your services, your audience, and the questions that matter before someone contacts you.",
-          "Website projects start at $5,000 for an agreed scope. Page count, content, integrations, and launch requirements shape the final proposal. Hosting and ongoing services are scoped separately."
+          "Website projects start at $4,999 for an agreed scope. Page count, content, integrations, and launch requirements shape the final proposal. Hosting and ongoing services are scoped separately."
         ],
         "link": "/pricing",
         "linkText": "See how projects are scoped"
@@ -114,7 +114,7 @@ export const rewrite: Record<string, RewritePage> = {
       },
       {
         "q": "What does a website cost?",
-        "a": "Scoped website projects start at $5,000. The final price depends on the content, pages, functionality, integrations, and launch requirements. Hosting, maintenance, advertising, and other ongoing services are scoped separately."
+        "a": "Scoped website projects start at $4,999. The final price depends on the content, pages, functionality, integrations, and launch requirements. Hosting, maintenance, advertising, and other ongoing services are scoped separately."
       },
       {
         "q": "Do you guarantee leads or AI search rankings?",
@@ -144,7 +144,7 @@ export const rewrite: Record<string, RewritePage> = {
           "AI visibility: examine how your business is represented in selected AI answers, check the supporting sources, and identify content gaps. Findings are snapshots, not guarantees of placement."
         ],
         "link": "/pricing",
-        "linkText": "Website projects start at $5,000"
+        "linkText": "Website projects start at $4,999"
       },
       {
         "label": "Grow",
@@ -198,15 +198,15 @@ export const rewrite: Record<string, RewritePage> = {
     ]
   },
   "pricing": {
-    "title": "Website Projects Starting at $5,000 | ISOVERTIC",
-    "description": "Scoped website projects start at $5,000. Branding, visibility, business development, software, and automation are available individually by proposal.",
+    "title": "Website Projects Starting at $4,999 | ISOVERTIC",
+    "description": "Scoped website projects start at $4,999. Branding, visibility, business development, software, and automation are available individually by proposal.",
     "eyebrow": "Project pricing",
     "h1": "Start with the scope. Know what you are buying.",
-    "lead": "Website projects start at $5,000. Choose additional services around the needs of your business, rather than a package that assumes you need everything.",
+    "lead": "Website projects start at $4,999. Choose additional services around the needs of your business, rather than a package that assumes you need everything.",
     "sections": [
       {
         "label": "Websites",
-        "h2": "Website projects starting at $5,000.",
+        "h2": "Website projects starting at $4,999.",
         "body": [
           "The starting price applies to a defined website scope. We agree on the pages, content responsibilities, design work, functionality, and launch requirements in your proposal.",
           "A larger content library, custom integration, migration, application feature, or other additional requirement can change the price. We identify that work before you commit."
@@ -255,7 +255,7 @@ export const rewrite: Record<string, RewritePage> = {
     ],
     "faqs": [
       {
-        "q": "Is $5,000 an all-inclusive price for any website?",
+        "q": "Is $4,999 an all-inclusive price for any website?",
         "a": "No. It is the starting price for an agreed website scope. Your proposal identifies the included work and any additional requirements."
       },
       {

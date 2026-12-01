@@ -2,7 +2,7 @@
 
 export const startCopy = {
   title: "Start Your Tier | ISOVERTIC",
-  metaDescription: "Sign up for any tier by card or bank debit. Every tier is a 12 month term with the $15,000 website rebuild and hosting included. No call required.",
+  metaDescription: "Sign up for any tier by card or bank debit. Every tier is a 12 month term with the $14,999 website rebuild and hosting included. No call required.",
   eyebrow: "Start",
   h1: "Pick a tier. Pick how to bill the year. Check out.",
   lead: "No discovery call. Choose the tier, choose how the 12 month term is billed, and pay by card or bank debit on Stripe. You land on a ten minute intake form, and the first content calendar arrives inside five business days. A 15 minute call is there if you want one, after you sign up.",
@@ -10,7 +10,7 @@ export const startCopy = {
   billingLabel: "Billing",
   emailLabel: "Work email",
   companyLabel: "Company",
-  agreeLabel: "I agree to the 12 month term. If the term ends early, the unbilled balance of the $15,000 website build is due, prorated to months served.",
+  agreeLabel: "I agree to the 12 month term. If the term ends early, the unbilled balance of the $14,999 website build is due, prorated to months served.",
   submit: "Continue to secure checkout",
   stripeNote: "Payment runs on Stripe. Card, Apple Pay, Google Pay, or ACH bank debit. We never see your card or account number. Receipt and the intake link arrive by email.",
   bankNote: "For amounts above $10,000 we recommend the bank debit option on the Stripe page: 0.8 percent capped at $5 per payment instead of a card fee, and no issuer limit. Bank debits take up to four business days to clear and the engagement starts when the first one settles.",

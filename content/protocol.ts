@@ -32,7 +32,7 @@ export const protocol = {
   versions: [
     {
       name: "Protocol, one department",
-      price: "$5,000",
+      price: "$4,999",
       per: "one time",
       for: "This version is for one department and up to 15 people. It includes one day at your office, one step taught in depth, the standard runbook library, and one follow-up call at 30 days.",
       includes: [
@@ -45,7 +45,7 @@ export const protocol = {
     },
     {
       name: "Protocol, full team",
-      price: "$20,000",
+      price: "$19,999",
       per: "one time",
       for: "This version is for marketing, sales, and development together, with up to 40 people. It includes two days at your office, one preparation day, an audit of your current process, tools, and CRM before we arrive, all five steps, and a developer track.",
       includes: [
@@ -70,7 +70,7 @@ export const protocol = {
     h2: "What Protocol does not do",
     body: [
       "Protocol does not make a team available for a day they cannot protect. It does not replace a commercial owner who will make decisions, approve claims, or hold the calendar. It does not solve a website that cannot support the pitch without first doing the Build work.",
-      "If you need us to run the work, look at the monthly packages. Ground State supports steady publishing at $3,000 per month. Excitation adds Google Ads at $5,000 per month plus advertising spend. Amplification adds outbound and a higher-volume program at $10,000 per month plus advertising spend. Quantum Leap runs the system across multiple brands from $25,000 per month plus spend.",
+      "If you need us to run the work, look at the monthly packages. Ground State supports steady publishing at $2,999 per month. Excitation adds Google Ads at $4,999 per month plus advertising spend. Amplification adds outbound and a higher-volume program at $9,999 per month plus advertising spend. Quantum Leap runs the system across multiple brands from $24,999 per month plus spend.",
       "If your existing team already runs the system and it is working, we may be the wrong fit. That is a useful answer too.",
     ],
   },

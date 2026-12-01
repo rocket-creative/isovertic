@@ -63,8 +63,15 @@ export function Header() {
         <div className="gutter mx-auto max-w-[1440px]">
           <div className="flex h-16 items-center justify-between lg:h-[4.75rem]">
             <Link href="/" className="-ml-1 flex items-center px-1 select-none" aria-label={`${site.name} home`}>
-              <BrandLogo priority className="h-9 w-auto sm:h-11 lg:h-[3.5rem]" />
+              <BrandLogo priority className="h-9 w-auto sm:h-11 lg:h-12" />
             </Link>
+            <nav className="ml-auto mr-8 hidden items-center gap-7 text-[13px] uppercase tracking-[0.1em] lg:flex" aria-label="Primary">
+              {links.map((l) => (
+                <Link key={l.href} href={l.href} className="nav-link">
+                  {l.label}
+                </Link>
+              ))}
+            </nav>
             <Link href={headerCta.href} className="btn btn-solid hidden !px-5 lg:inline-flex">
               {headerCta.label}
             </Link>
@@ -81,14 +88,6 @@ export function Header() {
               <span className="ml-[10px] block h-[1px] w-4 self-start bg-current" />
             </button>
           </div>
-          <div className="hidden border-t border-rule lg:block" />
-          <nav className="hidden h-12 items-center justify-end gap-8 text-[13px] uppercase tracking-[0.1em] lg:flex" aria-label="Primary">
-            {links.map((l) => (
-              <Link key={l.href} href={l.href} className="nav-link">
-                {l.label}
-              </Link>
-            ))}
-          </nav>
         </div>
       </header>
 

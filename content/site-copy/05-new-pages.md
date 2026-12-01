@@ -12,7 +12,7 @@ Both shared blocks from `03-industries.md` (Prices, and "Already have a marketer
 
 URL: /cdmo-marketing
 Title tag: CDMO Marketing Agency for Contract Manufacturers | Isovertic
-Meta description: CDMO marketing agency for contract manufacturers. We build websites that help buyers find you on Google and in AI answers. Website $4,995. Free AI check.
+Meta description: CDMO marketing agency for contract manufacturers. We build websites that help buyers find you on Google and in AI answers. Website $4,999. Free AI check.
 Primary query: cdmo marketing agency. Secondary: contract manufacturing marketing, cdmo lead generation, cdmo website design, medical device contract manufacturer marketing, API supplier marketing.
 
 ## Hero
@@ -25,7 +25,7 @@ Subhead:
 We are a marketing agency for contract development and manufacturing organizations (CDMOs). We also work with active pharmaceutical ingredient (API) suppliers and with companies that make devices and components under contract. A person looking for a contract manufacturer searches for the thing they need made. That can be a formulation, a molecule, a component, or a process. We build your website and help that person find you on Google and in AI assistants. Each capability, which is one thing you can make or do, gets its own page. We write each page so an engineer or a buyer can check the facts.
 
 Primary button: See whether AI names your company
-Secondary button: See the $4,995 website
+Secondary button: See the $4,999 website
 
 ## The problem
 
@@ -67,7 +67,7 @@ Image: /images/figures/cdmo-three-readers.svg | The engineer or scientist, suppl
 Mostly through referrals and trade shows. After that, buyers search for the capability they need. The request goes to the manufacturer that has a page for that exact capability, with facts the buyer can check.
 
 **We sell molecules or components by name. Do we need a page for each?**
-Yes, for the ones you want buyers to find. A buyer searching for one molecule or one part wants the supplier with the best page for it. For a large list we quote a catalog site, from $9,995.
+Yes, for the ones you want buyers to find. A buyer searching for one molecule or one part wants the supplier with the best page for it. For a large list we quote a catalog site, from $9,999.
 
 **Our customer work is confidential. What can we show?**
 You can show your capabilities, your equipment, and your quality systems. You can describe the kinds of projects you have run without naming customers. That is enough for a first conversation.
@@ -81,7 +81,7 @@ H2: Ask an AI assistant who makes what you make
 
 Then ask us why you were on the list or why you were left off.
 
-Buttons: Get the free snapshot · See the $4,995 website
+Buttons: Get the free snapshot · See the $4,999 website
 
 ---
 
@@ -89,7 +89,7 @@ Buttons: Get the free snapshot · See the $4,995 website
 
 URL: /life-science-consulting-marketing
 Title tag: Marketing Agency for Life Science Consultants | Isovertic
-Meta description: Marketing agency for life science consultants in regulatory, quality, clinical, and commercial work. We help clients find you. Website $4,995.
+Meta description: Marketing agency for life science consultants in regulatory, quality, clinical, and commercial work. We help clients find you. Website $4,999.
 Primary query: marketing for life science consultants. Secondary: regulatory consulting marketing, quality consulting lead generation, pharmacovigilance consulting marketing, clinical CRO marketing, consulting firm website design.
 
 ## Hero
@@ -102,7 +102,7 @@ Subhead:
 People do not search for a consulting firm they have never heard of. They search for the problem in front of them. That can be an audit finding, a standard, a submission, or a trial problem. We are a marketing agency for life science consultants. We build you a website with a clear page for each of those problems. We also check whether AI assistants name you when someone asks who can help.
 
 Primary button: Get your free AI visibility snapshot
-Secondary button: See the $4,995 website
+Secondary button: See the $4,999 website
 
 ## The problem
 
@@ -121,7 +121,7 @@ H2: A page for each problem a client brings you
 - **Problem pages.** One page for each standard, submission type, or situation you handle. We write it the way the client would describe it.
 - **How you work.** What a project with you looks like, how long it takes, and what the client gets.
 - **Your record.** Your years, your roles, and the kinds of projects you have finished, without sharing anything confidential.
-- **Articles when you want them.** We draft one article a month from a 20 minute talk with you. It costs $1,000 a month and comes with a newsletter and social posts. Link: Search and publishing
+- **Articles when you want them.** We draft one article a month from a 20 minute talk with you. It costs $999 a month and comes with a newsletter and social posts. Link: Search and publishing
 - **AI visibility.** We test whether AI assistants name you for the problems you solve.
 
 Image: /images/examples/consulting-problem-page.webp | Example: A problem page with the heading in the client's own words.
@@ -131,7 +131,7 @@ Image: /images/examples/consulting-how-works.webp | Example: A page on how the c
 
 H2: A solo consultant can start with five pages
 
-A solo consultant does not need 15 pages. You need five good ones. They say who you are, the three or four problems you solve, and how to reach you. The price is the same $4,995. We hold the other pages until you need them. Hosting is $50 a month.
+A solo consultant does not need 15 pages. You need five good ones. They say who you are, the three or four problems you solve, and how to reach you. The price is the same $4,999. We hold the other pages until you need them. Hosting is $49 a month.
 
 Image: /images/figures/solo-consultant-five-pages.svg | A five page website: who you are, up to three problem pages, and how to reach you.
 
@@ -155,25 +155,25 @@ H2: Tell us the three problems clients bring you most
 
 We will show you who AI assistants recommend for each one.
 
-Buttons: Get the free snapshot · See the $4,995 website
+Buttons: Get the free snapshot · See the $4,999 website
 
 ---
 
 # LIFE SCIENCE WEBSITE REDESIGN
 
 URL: /life-science-website-redesign
-Title tag: Biotech and Life Science Website Redesign Agency, $4,995 | Isovertic
-Meta description: Biotech and life science website redesign for a fixed $4,995. Up to 15 pages. You keep your place on Google. Checked by a molecular biologist.
+Title tag: Biotech and Life Science Website Redesign Agency, $4,999 | Isovertic
+Meta description: Biotech and life science website redesign for a fixed $4,999. Up to 15 pages. You keep your place on Google. Checked by a molecular biologist.
 Primary query: biotech website redesign. Secondary: life science website redesign, medical device website redesign, outdated website redesign cost, website redesign without losing SEO.
 
 ## Hero
 
 Eyebrow: Biotech and life science website redesign
 
-H1: A life science website redesign costs $4,995, and you keep your place on Google
+H1: A life science website redesign costs $4,999, and you keep your place on Google
 
 Subhead:
-You have new services, new people, and maybe a new facility. Your website mentions none of them. We are a life science marketing agency, and we replace the site for $4,995. You get up to 15 pages, rewritten to match what you do today. You keep your place on Google.
+You have new services, new people, and maybe a new facility. Your website mentions none of them. We are a life science marketing agency, and we replace the site for $4,999. You get up to 15 pages, rewritten to match what you do today. You keep your place on Google.
 
 Primary button: Get a fixed price for your redesign
 Secondary button: Get a free AI visibility snapshot first
@@ -230,7 +230,7 @@ Image: /images/examples/redirect-list.webp | Example: Every old page address, an
 It can. Rankings drop when page addresses change and nobody points the old ones to the new pages, or when good pages are deleted. Before launch we list every old address and the new page it will point to, so that does not happen.
 
 **Can you fix the site we have and skip the rebuild?**
-Sometimes. If the site is built well underneath, a few hours at $125 an hour may be enough. We will look at the site and tell you which one it needs.
+Sometimes. If the site is built well underneath, a few hours at $129 an hour may be enough. We will look at the site and tell you which one it needs.
 
 **How long will the site be down?**
 It will not be down. We build the new site next to the old one and switch over in minutes.
@@ -239,7 +239,7 @@ It will not be down. We build the new site next to the old one and switch over i
 Usually. If you own the domain name, we can replace the site even when nobody has the old passwords.
 
 **What does the website cost after launch?**
-Hosting and care start at $50 a month. Link: Pricing
+Hosting and care start at $49 a month. Link: Pricing
 
 ## Final call to action
 
@@ -255,7 +255,7 @@ Buttons: Get a fixed price · Get a free AI visibility snapshot
 
 URL: /medical-device-launch-marketing
 Title tag: Medical Device Launch Marketing Agency | Isovertic
-Meta description: Medical device launch marketing. We build the website and clinician pages you need before and after clearance. Website $4,995. Free AI visibility snapshot.
+Meta description: Medical device launch marketing. We build the website and clinician pages you need before and after clearance. Website $4,999. Free AI visibility snapshot.
 Primary query: medical device launch marketing. Secondary: how to market a medical device after 510(k) clearance, medical device commercialization marketing, medical device go to market, product launch website.
 
 ## Hero
@@ -265,10 +265,10 @@ Eyebrow: For device and diagnostics companies approaching launch
 H1: What your medical device launch marketing needs before and after clearance
 
 Subhead:
-Clearance lets you sell your device. It does not tell a surgeon, a clinic, or a hospital committee that you exist. We are a medical device marketing agency. We build the website part of your go to market plan, which is your launch plan, for $4,995. These are the pages that must be live on launch day, written to match your cleared indication. We also check what AI assistants already say about your device.
+Clearance lets you sell your device. It does not tell a surgeon, a clinic, or a hospital committee that you exist. We are a medical device marketing agency. We build the website part of your go to market plan, which is your launch plan, for $4,999. These are the pages that must be live on launch day, written to match your cleared indication. We also check what AI assistants already say about your device.
 
 Primary button: Get your free AI visibility snapshot
-Secondary button: See the $4,995 website
+Secondary button: See the $4,999 website
 
 ## Before clearance
 
@@ -302,9 +302,9 @@ H2: Marketing after launch
 
 You buy only what you need, one month at a time.
 
-- **Search and publishing, $1,000 a month.** We publish one article a month about the procedure or problem your device is for.
-- **Google Ads, $750 a month plus 10% of spend.** We run ads on searches for the exact procedure and problem. We set them up to follow the health advertising rules.
-- **AI visibility monitoring, $500 a month.** We watch what AI assistants say about your device. That includes claims you are not allowed to make.
+- **Search and publishing, $999 a month.** We publish one article a month about the procedure or problem your device is for.
+- **Google Ads, $749 a month plus 10% of spend.** We run ads on searches for the exact procedure and problem. We set them up to follow the health advertising rules.
+- **AI visibility monitoring, $499 a month.** We watch what AI assistants say about your device. That includes claims you are not allowed to make.
 
 Image: /images/examples/ai-device-claim-circled.webp | Example: An AI assistant repeats a claim the company is not allowed to make.
 
@@ -331,4 +331,4 @@ H2: Ask an AI assistant about your device today
 
 If it makes claims you are not allowed to make, you will want to know before launch.
 
-Buttons: Get the free snapshot · See the $4,995 website
+Buttons: Get the free snapshot · See the $4,999 website

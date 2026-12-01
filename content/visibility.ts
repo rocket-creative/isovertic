@@ -142,10 +142,10 @@ export const visibility = {
     },
     next: {
       h2: "Want a website those assistants can read?",
-      text: "We build complete life science websites for $4,995. Each one is written from your science and made to be found on Google and named by AI.",
+      text: "We build complete life science websites for $4,999. Each one is written from your science and made to be found on Google and named by AI.",
       buttons: [
-        ["See the $4,995 website", "/life-science-website-design"],
-        ["See the full audit, $2,500", "/ai-visibility-audit"],
+        ["See the $4,999 website", "/life-science-website-design"],
+        ["See the full audit, $2,499", "/ai-visibility-audit"],
       ] as const,
     },
   },

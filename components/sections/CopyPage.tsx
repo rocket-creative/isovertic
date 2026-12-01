@@ -220,10 +220,16 @@ function Block({ b }: { b: CopyBlock }) {
   }
 }
 
+// Heroes with motion cards keep one sentence so the cards stay on the first screen.
+function firstSentence(text: string): string {
+  const m = text.match(/^.*?[.?!](?=\s|$)/);
+  return m ? m[0] : text;
+}
+
 // The website price in a headline gets its own line at display size. The sentence stays intact for readers
-// and crawlers. Only $4,995 gets this; other prices in headlines stay in the running text.
+// and crawlers. Only $4,999 gets this; other prices in headlines stay in the running text.
 function heroTitle(h1: string): React.ReactNode {
-  const m = h1.match(/^(.*?)(\$4,995)([.,]?)\s*(.*)$/);
+  const m = h1.match(/^(.*?)(\$4,999)([.,]?)\s*(.*)$/);
   if (!m) return h1;
   return (
     <>
@@ -277,6 +283,14 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
   const name = page.title.split(" | ")[0];
   const links = relatedLinks(path);
   const design = heroDesigns[path];
+  // What the hero no longer shows of the page's intro. It is printed directly under the hero.
+  const introRest: string[] = !design
+    ? []
+    : design.line
+      ? [...page.lead]
+      : page.lead[0]
+        ? [page.lead[0].slice(firstSentence(page.lead[0]).length).trim(), ...page.lead.slice(1)].filter(Boolean)
+        : [];
   // A section that holds only a video that has not been recorded yet stays off the page until the file is in public/.
   const sections = page.sections.filter((s) => !(s.blocks.length && !s.faqs && s.blocks.every((b) => b.type === "video" && b.src.startsWith("/") && !fs.existsSync(nodePath.join(process.cwd(), "public", b.src)))));
   const last = sections.length - 1;
@@ -294,10 +308,19 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
         eyebrow={page.eyebrow}
         h1={design?.headline ? (<>{design.headline[0]}<br /><span className="hero-accent">{design.headline[1]}</span></>) : heroTitle(page.h1)}
         display={Boolean(design?.headline)}
-        lead={design?.line ?? page.lead}
+        lead={design?.line ?? (design && page.lead[0] ? firstSentence(page.lead[0]) : page.lead)}
         aside={design ? <HeroExplainer cards={design.cards} /> : undefined}
         cta={page.buttons.length > 0 ? <Buttons links={page.buttons} /> : undefined}
       />
+      {introRest.length > 0 && (
+        <section className="border-b border-rule bg-bright">
+          <div className="mx-auto max-w-[1440px] gutter py-10 lg:py-12">
+            {introRest.map((p, i) => (
+              <p key={i} className={`mx-auto max-w-[68ch] text-center text-[16px] leading-relaxed text-ink-soft sm:text-[17px]${i ? " mt-4" : ""}`}>{p}</p>
+            ))}
+          </div>
+        </section>
+      )}
       {sections.map((s, i) => {
         const navy = closes && i === last;
         const isForm = s.blocks.some((b) => b.type === "fields");

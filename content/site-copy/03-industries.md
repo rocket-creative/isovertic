@@ -6,7 +6,7 @@ Seven pages, one per buyer segment. Each page follows the same order: the buyer'
 
 Shared block, used at the bottom of every industry page:
 
-> **Prices.** Free AI visibility snapshot. Full audit $2,500. Website $4,995 for up to 15 pages. Hosting and care from $50 a month. AI visibility monitoring from $500 a month. Search and publishing $1,000 a month. Google Ads management $750 a month plus 10% of spend. Month to month.
+> **Prices.** Free AI visibility snapshot. Full audit $2,499. Website $4,999 for up to 15 pages. Hosting and care from $49 a month. AI visibility monitoring from $499 a month. Search and publishing $999 a month. Google Ads management $749 a month plus 10% of spend. Month to month.
 > Button: See every price
 
 Second shared block, used above the questions on every industry page. Many prospects already have a sales or marketing lead:
@@ -33,7 +33,7 @@ Subhead:
 We are a marketing agency for contract research organizations (CROs) and contract development and manufacturing organizations (CDMOs). A study director who needs a preclinical CRO compares two or three. The request goes to those few. We build your website and help Google and AI assistants find you, so a smaller CRO can be one of them. The people who write your pages know a PK study from a tox study.
 
 Primary button: See whether AI names your CRO
-Secondary button: See the $4,995 website
+Secondary button: See the $4,999 website
 
 ## The problem
 
@@ -85,7 +85,7 @@ Research services usually do not need it. If you make clinical claims, you do.
 
 H2: See whether AI assistants name your CRO for your studies
 
-Buttons: Get the free snapshot · See the $4,995 website
+Buttons: Get the free snapshot · See the $4,999 website
 
 ---
 
@@ -153,7 +153,7 @@ Thin pages that repeat each other will. Pages built from real data, each with so
 Compete on the specific model. Do not try to win the whole category. A buyer searching for one gene wants the provider with the best page for that gene.
 
 **What does a catalog site cost?**
-From $9,995. We quote in writing after we see your data. Catalog Care hosting is $300 a month.
+From $9,999. We quote in writing after we see your data. Catalog Care hosting is $299 a month.
 
 ## Call to action
 
@@ -217,7 +217,7 @@ Yes. Scientists check the manufacturer's page even when they order somewhere els
 Yes. Send us an export. We will tell you what we can use and what is missing.
 
 **What does it cost?**
-A site with a few dozen products fits the $4,995 website. For large catalogs, quotes start at $9,995.
+A site with a few dozen products fits the $4,999 website. For large catalogs, quotes start at $9,999.
 
 ## Call to action
 
@@ -231,7 +231,7 @@ Buttons: Get the free snapshot · See every price
 
 URL: /lab-equipment-marketing
 Title tag: Lab Equipment and Scientific Instrument Marketing Agency | Isovertic
-Meta description: A marketing agency for lab equipment and scientific instrument makers. We build websites that turn spec sheet readers into quote requests. Website $4,995.
+Meta description: A marketing agency for lab equipment and scientific instrument makers. We build websites that turn spec sheet readers into quote requests. Website $4,999.
 Primary query: lab equipment marketing agency. Secondary: scientific instrument marketing, lab marketing agency, how to sell lab equipment, lab equipment lead generation.
 
 ## Hero
@@ -244,7 +244,7 @@ Subhead:
 Instrument buyers research for months. A scientist, a lab manager, and purchasing all take part. We are a lab equipment and scientific instrument marketing agency. We build a website that answers each of them, and we do the search work that brings them to it. We also set up a quote request that reaches the right person on your team and sends an automatic first reply.
 
 Primary button: Get your free AI visibility snapshot
-Secondary button: See the $4,995 website
+Secondary button: See the $4,999 website
 
 ## The problem
 
@@ -276,7 +276,7 @@ Image: /images/examples/first-reply-email.webp | Example: The first reply arrive
 Application pages bring the scientist in. A clear way to ask for a quote and a fast reply turn the visit into a conversation.
 
 **Does Google Ads work for instruments?**
-Yes, on specific searches such as the instrument type plus the application. Broad searches waste money. Ads management is $750 a month plus 10% of spend.
+Yes, on specific searches such as the instrument type plus the application. Broad searches waste money. Ads management is $749 a month plus 10% of spend.
 
 **Our sales cycle is nine months. How do we measure this?**
 Track the early signs every month: quote requests, demo requests, and who sent them. Then at six and twelve months, compare revenue against your real sales cycle.
@@ -285,7 +285,7 @@ Track the early signs every month: quote requests, demo requests, and who sent t
 
 H2: See which instrument makers AI recommends in your category
 
-Buttons: Get the free snapshot · See the $4,995 website
+Buttons: Get the free snapshot · See the $4,999 website
 
 ---
 
@@ -325,7 +325,7 @@ H2: A site for each audience, with the protections built in
 - **Test pages** with intended use, performance, specimen requirements, and turnaround time.
 - **Separate paths** for laboratories, clinicians, and patients where that applies.
 - **Claims that match your status.** Your test may be research use only, lab developed, cleared, or approved. We state which one correctly.
-- **HIPAA forms and hosting** when patient information is involved: $1,500 setup plus $300 a month, with a signed business associate agreement.
+- **HIPAA forms and hosting** when patient information is involved: $1,499 setup plus $299 a month, with a signed business associate agreement.
 - **Tracking that does not leak.** We put no ad tracking code on pages where patient information can appear.
 
 Image: /images/examples/dx-test-page.webp | Example: A test page with what a laboratory director looks for.
@@ -354,7 +354,7 @@ Buttons: Get the free snapshot · Talk to George and Kristen
 
 URL: /medical-device-marketing
 Title tag: Medical Device Marketing Agency and Website Design | Isovertic
-Meta description: A medical device marketing agency for before and after clearance. We build websites with claims your regulatory team can sign. Website $4,995.
+Meta description: A medical device marketing agency for before and after clearance. We build websites with claims your regulatory team can sign. Website $4,999.
 Primary query: medical device marketing agency. Secondary: medtech marketing agency, medical device website design, medical device SEO agency, medical device lead generation, how to market a medical device.
 
 ## Hero
@@ -367,7 +367,7 @@ Subhead:
 Before clearance, you can say less than you want to. After clearance, you can say exactly what the indication allows. We are a medical device marketing agency. We build the website and do the search work for both stages, and we write only what your label supports.
 
 Primary button: Get your free AI visibility snapshot
-Secondary button: See the $4,995 website
+Secondary button: See the $4,999 website
 
 ## The problem
 
@@ -415,7 +415,7 @@ Surgeons search by procedure and by problem. They find you when you have a page 
 
 H2: See how AI assistants describe your device today
 
-Buttons: Get the free snapshot · See the $4,995 website
+Buttons: Get the free snapshot · See the $4,999 website
 
 ---
 
@@ -423,17 +423,17 @@ Buttons: Get the free snapshot · See the $4,995 website
 
 URL: /biotech-marketing
 Title tag: Biotech Marketing Agency and Websites for Startups | Isovertic
-Meta description: A biotech marketing agency for early stage companies. A complete website for $4,995 so investors, partners, and recruits can find you. Fixed price.
+Meta description: A biotech marketing agency for early stage companies. A complete website for $4,999 so investors, partners, and recruits can find you. Fixed price.
 Primary query: biotech marketing agency. Secondary: biotech digital marketing, digital marketing for biotech companies, biotech startup website, biotech marketing strategy.
 
 ## Hero
 
 Eyebrow: For biotech companies, preclinical through commercial
 
-H1: A biotech startup website that gets the science right, for $4,995.
+H1: A biotech startup website that gets the science right, for $4,999.
 
 Subhead:
-Before you have a product, three groups read your website: investors, partners, and the people you want to hire. The site must state the science accurately and show the pipeline. It must also look like a company that will be here in five years. We are a biotech marketing agency. We build that site in 15 pages for $4,995.
+Before you have a product, three groups read your website: investors, partners, and the people you want to hire. The site must state the science accurately and show the pipeline. It must also look like a company that will be here in five years. We are a biotech marketing agency. We build that site in 15 pages for $4,999.
 
 Primary button: Start your website
 Secondary button: Get a free AI visibility snapshot
@@ -446,7 +446,7 @@ H2: Get an accurate website before you pay an agency monthly
 
 Early stage biotech companies get quotes of $15,000 to $40,000 for a website. They also get quotes of $10,000 a month for marketing they are not ready to use. Most need three things. An accurate site. A way to be found by name and by science. And nothing that embarrasses the chief scientific officer.
 
-Image: /images/figures/website-price-vs-typical.svg | A typical specialist agency quote of $15,000 to $40,000 beside the Isovertic price of $4,995.
+Image: /images/figures/website-price-vs-typical.svg | A typical specialist agency quote of $15,000 to $40,000 beside the Isovertic price of $4,999.
 
 ## What we build
 
@@ -467,9 +467,9 @@ Image: /images/examples/biotech-team.webp | Example: A team page with real biogr
 
 H2: Add services as the company grows
 
-Add search and publishing at $1,000 a month once you have something to say every month. Add AI visibility monitoring at $500 a month once people are asking about your target or modality. Hold off on Google Ads until you have something to sell.
+Add search and publishing at $999 a month once you have something to say every month. Add AI visibility monitoring at $499 a month once people are asking about your target or modality. Hold off on Google Ads until you have something to sell.
 
-Image: /images/figures/biotech-grow-services.svg | Services added in order: the $4,995 website, then search and publishing at $1,000 a month, then AI visibility monitoring at $500 a month, then Google Ads.
+Image: /images/figures/biotech-grow-services.svg | Services added in order: the $4,999 website, then search and publishing at $999 a month, then AI visibility monitoring at $499 a month, then Google Ads.
 
 ## Questions
 
@@ -487,6 +487,6 @@ We draft from your papers and decks. Kristen reviews the technical wording, and 
 
 ## Call to action
 
-H2: Send your deck. Hear within a day if $4,995 fits.
+H2: Send your deck. Hear within a day if $4,999 fits.
 
 Buttons: Start your website · Get a free AI visibility snapshot

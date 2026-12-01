@@ -56,7 +56,7 @@ export const terms = {
       "Bank debits can take up to four business days to settle. The engagement start date is the date the first payment settles.",
     ]},
     { h2: "Early exit from a term", body: [
-      "If a 12 month term ends before month twelve at your request, the unbilled balance of the $15,000 website build is due on the final invoice, prorated to the months served. No other early termination charge applies. Code, content, and domain remain yours.",
+      "If a 12 month term ends before month twelve at your request, the unbilled balance of the $14,999 website build is due on the final invoice, prorated to the months served. No other early termination charge applies. Code, content, and domain remain yours.",
     ]},
     { h2: "What you provide", body: [
       "Access to your domain, ad accounts, and CRM; a point of contact who can approve work within 48 hours; and, if your content makes clinical, safety, or efficacy claims, a named reviewer with an MD or PhD credential. Delays on your side extend deliverable dates by the same period.",

@@ -23,9 +23,9 @@ Subhead:
 Whether you are launching out of the lab, raising funding, or selling a product, the people you need search before they meet you. Investors, partners, and buyers ask Google, ChatGPT, and other AI about your field first. We write your science into pages they can find and trust, and we test whether AI assistants recommend you.
 
 Primary button: Get your free AI visibility snapshot
-Secondary button: See the $4,995 website package
+Secondary button: See the $4,999 website package
 
-Trust line: Founded by George Stoff and Kristen Coughlin · Websites from $4,995 · Free AI visibility snapshot
+Trust line: Founded by George Stoff and Kristen Coughlin · Websites from $4,999 · Free AI visibility snapshot
 
 ## The 70 second answer
 
@@ -50,7 +50,7 @@ H2: Pitching today? The judges, partners, and investors will search you tonight.
 Most teams at Pitchfest are moving from a Yale lab toward a company, in therapeutics, medical devices, or digital health. The step after a pitch is a search. Someone types your name, your target, or your technology into Google, ChatGPT, or another AI, and the answer shapes the next conversation.
 
 - **Still on grant funding?** Start with the free AI visibility snapshot. It shows what a search turns up today and costs nothing.
-- **Incorporated, or raising a seed round?** The $4,995 website gives you up to 15 pages that explain your science in plain words, checked by a molecular biologist.
+- **Incorporated, or raising a seed round?** The $4,999 website gives you up to 15 pages that explain your science in plain words, checked by a molecular biologist.
 - **Already funded?** We add search, publishing, and AI visibility work so partners and buyers find you before your competitors.
 
 ## Selling or raising
@@ -59,7 +59,7 @@ H2: Selling a product or raising a round, the first meeting starts with a search
 
 **Selling a product**
 A scientist searches for the gene, the assay, or the device they need, not for your company name. We give each thing you sell its own page, so the search ends with you.
-Link: See the $4,995 website
+Link: See the $4,999 website
 
 **Raising a round**
 Investors and pharma partners look you up before they take the meeting. A site that explains your science in plain words, and that AI assistants describe correctly, makes your company easier to say yes to.
@@ -70,7 +70,7 @@ Link: Get the free snapshot
 H2: Three ways we help life science companies
 
 - **AI visibility.** We ask ChatGPT, Gemini, Perplexity, and Claude the questions your buyers ask, and we show how often they name you. The snapshot is free. Link: Get the free snapshot
-- **A website written from your science.** Up to 15 pages for $4,995, checked by a molecular biologist. Most sites go live three to four weeks after the first call. Link: See what $4,995 includes
+- **A website written from your science.** Up to 15 pages for $4,999, checked by a molecular biologist. Most sites go live three to four weeks after the first call. Link: See what $4,999 includes
 - **AI automation.** We build software that takes repetitive work off your team, such as tracking publications and answering quote requests. A scientist checks the output. Link: What we automate
 
 ## How we write
@@ -96,7 +96,7 @@ Not if you plan to raise money or sign a partner in the next year. Investors sea
 At 101 College Street on December 3, around the ePosters during the breaks, and at the BioCT Holiday Party from 5 to 7 pm. Look for George and Kristen, or book a call after the event.
 
 **What does it cost?**
-The website is $4,995 for up to 15 pages. The AI visibility snapshot is free. Automation starts with a free audit and a fixed written quote.
+The website is $4,999 for up to 15 pages. The AI visibility snapshot is free. Automation starts with a free audit and a fixed written quote.
 
 ## Call to action
 

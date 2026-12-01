@@ -1,6 +1,6 @@
 // Navigation and review notices for the rewritten site. Paths match the URL lines in content/site-copy.
 export const primaryNav = [
-  { href: "/", label: "$4,995 website" },
+  { href: "/", label: "$4,999 website" },
   { href: "/life-science-ai-automation", label: "Automation" },
   { href: "/ai-visibility-audit", label: "AI visibility" },
   { href: "/ai-training-for-small-business", label: "AI training" },
@@ -15,7 +15,7 @@ export const footerCols = [
   {
     h: "Services",
     items: [
-      ["The $4,995 website", "/life-science-website-design"],
+      ["The $4,999 website", "/life-science-website-design"],
       ["AI automation", "/life-science-ai-automation"],
       ["AI training for small businesses", "/ai-training-for-small-business"],
       ["PaperBrief, free", "/paperbrief"],
@@ -67,12 +67,13 @@ export const contactForm = {
 // so a price is never stated one way on a page and another way to a crawler.
 export const publishedOffers: readonly { name: string; price: number; unit?: string }[] = [
   { name: "AI visibility snapshot", price: 0 },
-  { name: "Life science website, up to 15 pages", price: 4995 },
-  { name: "Full AI visibility audit", price: 2500 },
-  { name: "Website hosting and care", price: 50, unit: "a month and up" },
-  { name: "AI visibility monitoring", price: 500, unit: "a month and up" },
-  { name: "Search and publishing", price: 1000, unit: "a month" },
-  { name: "Google Ads management", price: 750, unit: "a month plus 10% of ad spend" },
+  { name: "Life science website, up to 15 pages", price: 4999 },
+  { name: "Catalog site, built from your product data", price: 9999, unit: "and up" },
+  { name: "Full AI visibility audit", price: 2499 },
+  { name: "Website hosting and care", price: 49, unit: "a month and up" },
+  { name: "AI visibility monitoring", price: 499, unit: "a month and up" },
+  { name: "Search and publishing", price: 999, unit: "a month" },
+  { name: "Google Ads management", price: 749, unit: "a month plus 10% of ad spend" },
 ];
 
 // The row of links near the foot of each page. Crawlers and readers both use it to reach sibling pages.
@@ -82,7 +83,7 @@ export const related = { label: "Related", heading: "Related pages" } as const;
 export const llms = {
   name: "Isovertic",
   summary:
-    "Isovertic is a two person marketing agency for life science companies. It builds complete websites for a fixed price of $4,995. It also helps life science companies show up on Google and in AI assistants such as ChatGPT. That includes contract research organizations, research model providers, reagent and antibody suppliers, lab equipment makers, diagnostics companies, medical device companies, and biotech startups.",
+    "Isovertic is a two person marketing agency for life science companies. It builds complete websites for a fixed price of $4,999. It also helps life science companies show up on Google and in AI assistants such as ChatGPT. That includes contract research organizations, research model providers, reagent and antibody suppliers, lab equipment makers, diagnostics companies, medical device companies, and biotech startups.",
   knowsAbout: [
     "Life science website design",
     "Biotech website design",
@@ -101,7 +102,8 @@ export const llms = {
   facts: [
     "People: George Stoff, Founder and Lead Engineer, has built software for more than 30 years. Kristen Coughlin, Chief Operating Officer, is a trained molecular biologist.",
     "Location: Long Island, New York. Isovertic works with life science companies across the United States and meets clients in Connecticut, New York, and Boston.",
-    "The website price is fixed at $4,995 for up to 15 pages. Monthly services run month to month. Clients can stop them with 30 days notice. There is no 12 month contract.",
+    "The website price is fixed at $4,999 for up to 15 pages. Monthly services run month to month. Clients can stop them with 30 days notice. There is no 12 month contract.",
+    "There are three ways to buy: the $4,999 website, a catalog site from $9,999 with a page for each product built from the client's data, and Enterprise for larger companies and several brands, which is scoped with the client and has no published price. Monthly services are added one by one.",
     "Software runs the free AI visibility snapshot. It asks ChatGPT, Gemini, Perplexity, and Claude ten buyer questions, three times each. The report arrives within 24 hours.",
     "AI helps build the first draft from the client's materials. Kristen reviews the technical wording, and the client's team approves the copy before anything launches.",
   ],

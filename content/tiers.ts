@@ -20,7 +20,7 @@ export type Tier = {
   quarterlyOnly?: boolean; // paid quarterly is the only billing (Amplification, Quantum Leap)
 };
 
-export const WEBSITE_BUILD = 15000;
+export const WEBSITE_BUILD = 14999;
 export const TERM_MONTHS = 12;
 export const UPFRONT_MONTHS = 11;
 export const QUARTERLY_DISCOUNT = 0.04; // off the 12 month term total, split into four payments
@@ -31,9 +31,9 @@ export const tiers: Tier[] = [
   {
     slug: "ground-state",
     name: "Ground State",
-    term: 3000,
+    term: 2999,
     spend: "",
-    price: "$3,000",
+    price: "$2,999",
     per: "per month on a 12 month term",
     for: "The compounding layer. One published article, one newsletter, eight social posts, and a monthly report, running without a meetings program.",
     includes: [
@@ -47,9 +47,9 @@ export const tiers: Tier[] = [
   {
     slug: "excitation",
     name: "Excitation",
-    term: 5000,
+    term: 4999,
     spend: "plus ad spend",
-    price: "$5,000",
+    price: "$4,999",
     per: "per month on a 12 month term, plus ad spend",
     for: "Content plus paid demand, with a human on the account.",
     includes: [
@@ -64,9 +64,9 @@ export const tiers: Tier[] = [
   {
     slug: "amplification",
     name: "Amplification",
-    term: 10000,
+    term: 9999,
     spend: "plus ad spend",
-    price: "$10,000",
+    price: "$9,999",
     per: "per month on a 12 month term, plus ad spend",
     for: "The full pipeline: publishing, paid search, outbound, weekly review, and the option to add the compliance stack for regulated buyers.",
     includes: [
@@ -83,10 +83,10 @@ export const tiers: Tier[] = [
   {
     slug: "quantum-leap",
     name: "Quantum Leap",
-    term: 25000,
+    term: 24999,
     from: true,
     spend: "plus media",
-    price: "From $25,000",
+    price: "From $24,999",
     per: "per month on a 12 month term, plus media",
     for: "For later-stage healthcare, pharma, biotech, medical device, and life sciences companies. One brand or several, run by one accountable team.",
     includes: [
@@ -167,8 +167,8 @@ export const tierGrid: { step: string; cells: string[] }[] = [
   { step: "02 Rank", cells: ["Newsletter, blog, social", "Doubled social", "Full content system plus YouTube", "Per brand"] },
   { step: "03 Run", cells: ["", "One Google Ads campaign", "Multiple campaigns, A/B tested", "Per brand"] },
   { step: "04 Buy", cells: ["", "", "", "Streaming and broadcast TV"] },
-  { step: "05 Book", cells: ["", "Add on seat $4,500", "One seat, meetings verified against the quality standard", "Two seats"] },
-  { step: "06 Educate", cells: ["Protocol, $3,500 client add on", "Protocol, $3,500 client add on", "Protocol, $3,500 client add on", "Protocol, $3,500 client add on"] },
+  { step: "05 Book", cells: ["", "Add on seat $4,499", "One seat, meetings verified against the quality standard", "Two seats"] },
+  { step: "06 Educate", cells: ["Protocol, $3,499 client add on", "Protocol, $3,499 client add on", "Protocol, $3,499 client add on", "Protocol, $3,499 client add on"] },
 ];
 
 export const multiBrand = {
@@ -178,23 +178,23 @@ export const multiBrand = {
 };
 
 export const addOns: { name: string; price: string }[] = [
-  { name: "Medical, legal, and regulatory review gate: named reviewer workflow, sign off log, claim library", price: "Ground State $500 per month plus $750 setup. Excitation $750 per month plus $1,000 setup. Amplification $1,200 per month plus $1,500 setup. Quantum Leap quoted" },
-  { name: "HIPAA form and call stack: BAA covered forms, call tracking, consent language", price: "$750 per month" },
+  { name: "Medical, legal, and regulatory review gate: named reviewer workflow, sign off log, claim library", price: "Ground State $499 per month plus $749 setup. Excitation $749 per month plus $999 setup. Amplification $1,199 per month plus $1,499 setup. Quantum Leap quoted" },
+  { name: "HIPAA form and call stack: BAA covered forms, call tracking, consent language", price: "$749 per month" },
   { name: "Compliance paperwork: business associate agreement signed, security questionnaire completed, subprocessor list and data map for your SOC 2 review", price: "Quoted per request" },
-  { name: "One more person calling and emailing your prospects, added to Excitation", price: "$4,500 per month" },
-  { name: "Second product line in Google Ads: separate campaigns, landing page, reporting", price: "$1,000 per month per line" },
-  { name: "LinkedIn outbound and paid: sequences plus sponsored content", price: "$3,000 per month" },
-  { name: "Conference sprint: meetings booked before and at one trade show", price: "$7,500 per event" },
-  { name: "Production day: video and photography, edited assets delivered", price: "$4,500 per day" },
-  { name: "Programmatic page expansion: 50 additional pages published", price: "$3,000 per month per 50 pages" },
-  { name: "CRM build: HubSpot or Pipedrive configured to the runbook", price: "$4,000 one time" },
-  { name: "Protocol, one day, for current clients", price: "$3,500 one time" },
+  { name: "One more person calling and emailing your prospects, added to Excitation", price: "$4,499 per month" },
+  { name: "Second product line in Google Ads: separate campaigns, landing page, reporting", price: "$999 per month per line" },
+  { name: "LinkedIn outbound and paid: sequences plus sponsored content", price: "$2,999 per month" },
+  { name: "Conference sprint: meetings booked before and at one trade show", price: "$7,499 per event" },
+  { name: "Production day: video and photography, edited assets delivered", price: "$4,499 per day" },
+  { name: "Programmatic page expansion: 50 additional pages published", price: "$2,999 per month per 50 pages" },
+  { name: "CRM build: HubSpot or Pipedrive configured to the runbook", price: "$3,999 one time" },
+  { name: "Protocol, one day, for current clients", price: "$3,499 one time" },
 ];
 
 export const protocolTiers = [
   {
     name: "Protocol",
-    price: "$5,000",
+    price: "$4,999",
     per: "one time",
     for: "For one department, up to 15 people in the room.",
     includes: [
@@ -206,7 +206,7 @@ export const protocolTiers = [
   },
   {
     name: "Protocol, full team",
-    price: "$20,000",
+    price: "$19,999",
     per: "one time",
     for: "For marketing, sales, and development together, up to 40 people.",
     includes: [
@@ -230,7 +230,7 @@ export const pricingHero = {
 export const tierNotes: { slug: Tier["slug"]; h2: string; body: string[] }[] = [
   {
     slug: "ground-state",
-    h2: "Ground State, $3,000 per month",
+    h2: "Ground State, $2,999 per month",
     body: [
       "Ground State is the compounding layer. It is for a company that needs to show up in front of buyers every week but is not ready to spend on advertising or outbound.",
       "Each month you get one published article on your site, one newsletter sent to your list, eight social posts across your active channels, and one short monthly report: what was published, how it performed, and what to publish next. Included across the year: a full website rebuild, valued at $15,000, and hosting.",
@@ -239,16 +239,16 @@ export const tierNotes: { slug: Tier["slug"]; h2: string; body: string[] }[] = [
   },
   {
     slug: "excitation",
-    h2: "Excitation, $5,000 per month plus advertising spend",
+    h2: "Excitation, $4,999 per month plus advertising spend",
     body: [
       "Excitation is the pipeline starter. It is for a company with settled pricing, someone on staff who answers inbound inquiries, and $1,000 to $5,000 a month available for Google Ads.",
       "You get everything in Ground State, plus one Google Ads campaign, built and managed; one landing page for that campaign, refreshed as needed; automated lead follow-up within 30 seconds; a total of 16 social posts a month; and one 60-minute strategy call each month with the account lead.",
-      "The $5,000 monthly fee does not include advertising spend. We report cost per booked meeting, not merely traffic or clicks. Below about $1,000 a month in Google Ads spend, the platform does not have enough activity to produce reliable results. If that is your budget, Ground State is the more sensible place to start.",
+      "The $4,999 monthly fee does not include advertising spend. We report cost per booked meeting, not merely traffic or clicks. Below about $1,000 a month in Google Ads spend, the platform does not have enough activity to produce reliable results. If that is your budget, Ground State is the more sensible place to start.",
     ],
   },
   {
     slug: "amplification",
-    h2: "Amplification, $10,000 per month plus advertising spend",
+    h2: "Amplification, $9,999 per month plus advertising spend",
     body: [
       "Amplification is the full pipeline program. It is for a company with a defined ideal client, at least $5,000 a month for advertising, and a designated person on the client side, often a VP of commercial or a practice administrator, who owns the calendar.",
       "You get everything in Excitation, plus the full monthly content system at higher volume, a YouTube channel, one dedicated person calling and emailing your prospects, and weekly account review. We agree what counts as a qualified meeting, we check that it was held, and we report what it cost. We do not promise how many. The compliance stack for regulated buyers is priced separately as an add on when needed.",
@@ -257,11 +257,11 @@ export const tierNotes: { slug: Tier["slug"]; h2: string; body: string[] }[] = [
   },
   {
     slug: "quantum-leap",
-    h2: "Quantum Leap, from $25,000 per month plus advertising spend",
+    h2: "Quantum Leap, from $24,999 per month plus advertising spend",
     body: [
       "Quantum Leap is the full program. It is for later-stage healthcare, pharma, biotech, medical device, and life sciences tools and diagnostics companies, one brand or several, often reporting to a chief operating officer or a chief financial officer.",
       "You get everything in Amplification, plus a second dedicated person calling and emailing your prospects, in-house creative production, media buying across streaming television, broadcast, and radio when it fits the sale, and a quarterly operations audit. It also adds the work that puts your executive in front of the market: their social posts written and published, conference and panel pitches submitted on their behalf, press releases written and pitched to the trade press, and a managed YouTube channel that answers buyer questions before the sale, walks customers through the product after it, and trains your own team inside the company. When you run more than one brand, the system runs per brand.",
-      "Quantum Leap is billed quarterly: four payments of $75,000, one each quarter, at the starting rate. Advertising spend is separate. This is not a larger version of a basic website project. It is an operating commitment across several commercial programs, with one team responsible for keeping the parts connected.",
+      "Quantum Leap is billed quarterly: four payments of $74,997, one each quarter, at the starting rate. Advertising spend is separate. This is not a larger version of a basic website project. It is an operating commitment across several commercial programs, with one team responsible for keeping the parts connected.",
     ],
   },
 ];
@@ -283,7 +283,7 @@ export const pricingFaqs = [
   { q: "Why publish pricing when nobody else does?", a: "Because our buyer is a founder who hates wasted discovery calls as much as we do, and because the page you are reading ranks for the question everyone types and nobody answers." },
   { q: "Why is the minimum a year?", a: "Because sales cycles in this work are often long. Pipeline and revenue measured before a year are not a fair read of the work. We still report leading indicators every 30 days, and we review pipeline and revenue at months six and 12. The full standard, with sources, is published." },
   { q: "How do I start without a call?", a: "Every tier checks out on the start page: pick the tier and how you want to bill the year, pay by card or ACH bank debit on Stripe, and land on a ten minute intake form. The first content calendar arrives inside five business days. A 15 minute call is optional, and Amplification and above get a weekly call anyway." },
-  { q: "How is the term billed?", a: "Amplification and Quantum Leap are paid quarterly: four payments of three months at the term rate, $30,000 a quarter for Amplification, with the website and hosting included. Ground State and Excitation can bill the term monthly, quarterly at 4 percent off, or up front at eleven months for twelve." },
+  { q: "How is the term billed?", a: "Amplification and Quantum Leap are paid quarterly: four payments of three months at the term rate, $29,997 a quarter for Amplification, with the website and hosting included. Ground State and Excitation can bill the term monthly, quarterly at 4 percent off, or up front at eleven months for twelve." },
   { q: "Can we pay by bank instead of card?", a: "Yes. Every checkout offers ACH Direct Debit next to card, Apple Pay, and Google Pay. Above $10,000 we recommend the bank: 0.8 percent capped at $5 per payment, no issuer limit. Bank debits clear in up to four business days and the engagement starts when the first one settles." },
   { q: "What is in ad spend versus fees?", a: "Fees pay the team. Spend goes to the platforms in your own accounts, which you own." },
   { q: "Are there setup costs?", a: "No. Landing pages and campaign builds inside the ramp are included in tier pricing, and the $15,000 website build is included at every tier. Unusual scope is quoted before signature, never after." },

@@ -66,7 +66,7 @@ const LINKS: [RegExp, string][] = [
   [/how the build goes/i, "/life-science-website-design#how-it-goes"],
   [/how we handle your science/i, "/life-science-website-design#how-we-handle-your-science"],
   [/price|pricing|hipaa/i, "/pricing"],
-  [/4,995|website includes|what is included/i, "/life-science-website-design"],
+  [/4,999|website includes|what is included/i, "/life-science-website-design"],
   [/^search and publishing$/i, "/life-science-seo"],
   [/^ai search optimization$/i, "/ai-search-optimization-life-sciences"],
   [/editorial standard/i, "/field-notes/editorial-standard"],

@@ -38,8 +38,8 @@ export const services: Page[] = [
         "The HIPAA form-and-call stack at $750 per month when the outreach touches protected health information.",
       ]},
       { h2: "Which package includes outbound", body: [
-        "Amplification, $10,000 per month plus ad spend, includes one dedicated person calling and emailing your prospects alongside the website rebuild, higher-volume publishing, Google Ads, a YouTube channel, and weekly account review. The seat lands the meeting inside a company that can already defend the pitch when a prospect checks the site. That order is deliberate.",
-        "Quantum Leap, from $25,000 per month plus ad spend, includes two dedicated people calling and emailing your prospects and runs on one brand or several with in-house creative and media buying.",
+        "Amplification, $9,999 per month plus ad spend, includes one dedicated person calling and emailing your prospects alongside the website rebuild, higher-volume publishing, Google Ads, a YouTube channel, and weekly account review. The seat lands the meeting inside a company that can already defend the pitch when a prospect checks the site. That order is deliberate.",
+        "Quantum Leap, from $24,999 per month plus ad spend, includes two dedicated people calling and emailing your prospects and runs on one brand or several with in-house creative and media buying.",
         "You can add a dedicated person calling and emailing your prospects to any package for $4,500 per month. That includes the person running the work and the meeting briefs.",
         "Ground State is often the right place to begin if the website cannot yet defend the claim an email will make. Build first, then start the outreach. Excitation can add a seat once the site is ready. We would rather start later with a credible destination than start early and waste a buyer's time. See the [pricing page](/pricing).",
       ]},
@@ -76,7 +76,7 @@ export const services: Page[] = [
     lead: "Isovertic is the growth agency for healthcare, pharma, biotech, medical devices, and life sciences tools and diagnostics. We build and run Google Ads campaigns that put qualified meetings on your sales team's calendar and tell you exactly what each meeting cost. CEOs, presidents, VPs of commercial, VPs of marketing, chief operating officers, and chief financial officers hire us when their advertising is producing activity that will not convert into real conversations with a chief medical officer, a director of billing, a principal investigator, or a practice administrator.",
     callout: {
       label: "Where this lives",
-      body: "Google Ads begins at Excitation: $5,000 per month plus ad spend, one managed campaign, one landing page, automated follow-up within 30 seconds, and a monthly strategy call. Amplification adds more campaigns. A second product line is $1,000 per month per line. Pricing is published.",
+      body: "Google Ads begins at Excitation: $4,999 per month plus ad spend, one managed campaign, one landing page, automated follow-up within 30 seconds, and a monthly strategy call. Amplification adds more campaigns. A second product line is $1,000 per month per line. Pricing is published.",
     },
     sections: [
       { h2: "What this actually is", body: [
@@ -97,9 +97,9 @@ export const services: Page[] = [
         "The HIPAA form-and-call stack at $750 per month when the campaign runs against protected health information rules, built against the [HHS OCR online tracking guidance](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/hipaa-online-tracking/index.html).",
       ]},
       { h2: "Which package includes Google Ads", body: [
-        "Google Ads begins at Excitation, $5,000 per month plus ad spend. It includes the Ground State publishing program, one managed Google Ads campaign, one campaign landing page, 16 social posts a month, a monthly strategy call, automated follow-up for inbound leads within 30 seconds, and the $15,000 website rebuild spread across the 12-month engagement.",
-        "Amplification, $10,000 per month plus ad spend, adds a larger publishing program, a YouTube channel, weekly account review, and one dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard.",
-        "Quantum Leap, from $25,000 per month plus ad spend, runs the program on one brand or several with two dedicated people calling and emailing your prospects, in-house creative, and media buying across streaming and broadcast when the math supports it.",
+        "Google Ads begins at Excitation, $4,999 per month plus ad spend. It includes the Ground State publishing program, one managed Google Ads campaign, one campaign landing page, 16 social posts a month, a monthly strategy call, automated follow-up for inbound leads within 30 seconds, and the $15,000 website rebuild spread across the 12-month engagement.",
+        "Amplification, $9,999 per month plus ad spend, adds a larger publishing program, a YouTube channel, weekly account review, and one dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard.",
+        "Quantum Leap, from $24,999 per month plus ad spend, runs the program on one brand or several with two dedicated people calling and emailing your prospects, in-house creative, and media buying across streaming and broadcast when the math supports it.",
         "Ground State does not include Google Ads. If your budget is not ready for paid advertising, the more honest first move is to publish the material that lets buyers find and assess you over time, then add ads when the site can carry the sales argument. See the full package terms on the [pricing page](/pricing).",
       ]},
       { h2: "The honest limit", body: [
@@ -156,10 +156,10 @@ export const services: Page[] = [
         "Every piece we publish also makes the rest of the program stronger. A Google Ads landing page needs a real article to link to. An outbound message needs a useful follow-up link. A salesperson needs a credible written answer when a buyer asks for evidence. The website turns into a working library your company owns, rather than a set of claims that vanish when a campaign ends.",
       ]},
       { h2: "Which package includes publishing", body: [
-        "Ground State, $3,000 per month. One published article, one newsletter, eight social posts a month, one monthly report, and the $15,000 website rebuild and hosting spread across the 12-month engagement. The right first step for a company that needs to appear regularly before it adds paid advertising or outbound.",
-        "Excitation, $5,000 per month plus ad spend. Doubles social to 16 posts a month, adds a managed Google Ads campaign, a landing page, automated inbound follow-up within 30 seconds, and a monthly strategy call.",
-        "Amplification, $10,000 per month plus ad spend. Higher-volume articles and social, a YouTube channel, weekly account review, one dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard, and the option to add the HIPAA form-and-call stack at $750 per month or the MLR review gate at $500 to $1,200 per month.",
-        "Quantum Leap, from $25,000 per month plus ad spend. The publishing program run on one brand or several, in-house video and photography, two dedicated people calling and emailing your prospects, media buying across streaming and broadcast, and a quarterly operations audit.",
+        "Ground State, $2,999 per month. One published article, one newsletter, eight social posts a month, one monthly report, and the $15,000 website rebuild and hosting spread across the 12-month engagement. The right first step for a company that needs to appear regularly before it adds paid advertising or outbound.",
+        "Excitation, $4,999 per month plus ad spend. Doubles social to 16 posts a month, adds a managed Google Ads campaign, a landing page, automated inbound follow-up within 30 seconds, and a monthly strategy call.",
+        "Amplification, $9,999 per month plus ad spend. Higher-volume articles and social, a YouTube channel, weekly account review, one dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard, and the option to add the HIPAA form-and-call stack at $750 per month or the MLR review gate at $500 to $1,200 per month.",
+        "Quantum Leap, from $24,999 per month plus ad spend. The publishing program run on one brand or several, in-house video and photography, two dedicated people calling and emailing your prospects, media buying across streaming and broadcast, and a quarterly operations audit.",
         "Every package is a 12-month engagement. Every package includes the website rebuild and hosting. See the full breakdown on the [pricing page](/pricing).",
       ]},
       { h2: "The honest limit", body: [
@@ -215,10 +215,10 @@ export const services: Page[] = [
       ]},
       { h2: "Which package includes the rebuild", body: [
         "Every package. The $15,000 website rebuild is included in Ground State, Excitation, Amplification, and Quantum Leap and spread across the 12-month engagement. Hosting is included.",
-        "Ground State, $3,000 per month. Rebuild plus one published article, one newsletter, eight social posts, and one monthly report.",
-        "Excitation, $5,000 per month plus ad spend. Ground State plus one Google Ads campaign, a campaign landing page, 16 social posts, a monthly strategy call, and automated inbound follow-up within 30 seconds.",
-        "Amplification, $10,000 per month plus ad spend. Higher-volume publishing, a YouTube channel, weekly account review, one dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard, and the option to add the HIPAA or MLR compliance stacks.",
-        "Quantum Leap, from $25,000 per month plus ad spend. One brand or several, in-house creative, two dedicated people calling and emailing your prospects, media buying across streaming and broadcast, and a quarterly operations audit.",
+        "Ground State, $2,999 per month. Rebuild plus one published article, one newsletter, eight social posts, and one monthly report.",
+        "Excitation, $4,999 per month plus ad spend. Ground State plus one Google Ads campaign, a campaign landing page, 16 social posts, a monthly strategy call, and automated inbound follow-up within 30 seconds.",
+        "Amplification, $9,999 per month plus ad spend. Higher-volume publishing, a YouTube channel, weekly account review, one dedicated person calling and emailing your prospects with meetings verified against the meeting quality standard, and the option to add the HIPAA or MLR compliance stacks.",
+        "Quantum Leap, from $24,999 per month plus ad spend. One brand or several, in-house creative, two dedicated people calling and emailing your prospects, media buying across streaming and broadcast, and a quarterly operations audit.",
         "If the engagement ends early, the unbilled balance of the $15,000 rebuild is due on the final invoice, prorated to the months served. Nothing else is added. Your code and domain stay with you. See the [pricing page](/pricing).",
       ]},
       { h2: "The honest limit", body: [
@@ -276,8 +276,8 @@ export const services: Page[] = [
         "In-house video, photography, and design production in Quantum Leap for larger and multi-brand programs.",
       ]},
       { h2: "Which package includes media", body: [
-        "Media is available in Amplification, $10,000 per month plus ad spend, which also includes the higher-volume publishing program, Google Ads, a YouTube channel, weekly account review, and one dedicated person calling and emailing your prospects. Amplification fits a company that already has the basics in place and wants media to support a defined sales effort.",
-        "Quantum Leap, from $25,000 per month plus ad spend, runs the system on one brand or several with two dedicated people calling and emailing your prospects, in-house creative production, and media buying across streaming television, broadcast, and radio when it fits. It is built for later-stage healthcare, pharma, biotech, medical device, and life sciences companies that want one accountable team on all of it.",
+        "Media is available in Amplification, $9,999 per month plus ad spend, which also includes the higher-volume publishing program, Google Ads, a YouTube channel, weekly account review, and one dedicated person calling and emailing your prospects. Amplification fits a company that already has the basics in place and wants media to support a defined sales effort.",
+        "Quantum Leap, from $24,999 per month plus ad spend, runs the system on one brand or several with two dedicated people calling and emailing your prospects, in-house creative production, and media buying across streaming television, broadcast, and radio when it fits. It is built for later-stage healthcare, pharma, biotech, medical device, and life sciences companies that want one accountable team on all of it.",
         "Ground State and Excitation do not include media buying. That is intentional. First build the website that can answer a buyer's questions, publish the material, run paid search where buyers already look, and make sure the sales team can carry the meetings. Media becomes useful after those pieces are already doing their jobs. See the full package terms on the [pricing page](/pricing).",
       ]},
       { h2: "The honest limit", body: [
@@ -337,8 +337,8 @@ export const services: Page[] = [
       ]},
       { h2: "Which package includes it", body: [
         "Design and brand is a supporting layer across Build, Rank, Run, Buy, Book, and Educate. It shows up wherever the work needs an identity, a page, a deck, a one-pager, or a visual asset.",
-        "Amplification, $10,000 per month plus ad spend, combines higher-volume publishing, Google Ads, a YouTube channel, weekly account review, and one dedicated person calling and emailing your prospects. Design keeps those materials coherent across the channels a buyer sees.",
-        "Quantum Leap, from $25,000 per month plus ad spend, is the two-brand program with in-house video, photography, and design, two dedicated people calling and emailing your prospects, and media buying across streaming and broadcast.",
+        "Amplification, $9,999 per month plus ad spend, combines higher-volume publishing, Google Ads, a YouTube channel, weekly account review, and one dedicated person calling and emailing your prospects. Design keeps those materials coherent across the channels a buyer sees.",
+        "Quantum Leap, from $24,999 per month plus ad spend, is the two-brand program with in-house video, photography, and design, two dedicated people calling and emailing your prospects, and media buying across streaming and broadcast.",
         "Ground State and Excitation can add defined production work when it supports the engagement. A video and photography production day is $4,500.",
         "A stand-alone identity project is rare. It can be appropriate when the company has a real commercial problem a clear identity and message system will address. More often the identity work belongs inside the broader engagement, where we can make sure it survives contact with the actual material buyers see. See the [pricing page](/pricing).",
       ]},
@@ -393,12 +393,12 @@ export const servicesOverview = {
     ]},
     { h2: "02 Rank. Published answers your buyers can find", body: [
       "Rank produces the articles, newsletters, and social posts that help buyers answer real questions before they contact you. The goal is a cited, useful page a buyer can send to a colleague, a supervisor, or a compliance officer.",
-      "Ground State includes one published article, one newsletter, eight social posts, and the monthly report for $3,000 per month. It is the correct place to start if you need a regular presence but are not ready to buy advertising.",
+      "Ground State includes one published article, one newsletter, eight social posts, and the monthly report for $2,999 per month. It is the correct place to start if you need a regular presence but are not ready to buy advertising.",
       "Honest limit. Search results build over time. You should see early movement from month three, more useful momentum from month six. If the calendar needs meetings sooner, pair Rank with Run.",
     ]},
     { h2: "03 Run. Google Ads measured in meetings", body: [
       "Run manages Google Ads around the searches your buyers make when they need an answer now. We build and adjust the campaign, keep the landing page current, and report what a qualified meeting cost.",
-      "Excitation is $5,000 per month plus advertising spend. It includes the Ground State work, one Google Ads campaign, one campaign landing page, automated lead follow-up within 30 seconds, a total of 16 social posts, and a 60-minute strategy call each month.",
+      "Excitation is $4,999 per month plus advertising spend. It includes the Ground State work, one Google Ads campaign, one campaign landing page, automated lead follow-up within 30 seconds, a total of 16 social posts, and a 60-minute strategy call each month.",
       "Honest limit. Below about $1,000 a month in Google Ads spend, the platform cannot collect enough activity to produce reliable results. If that is your budget, Ground State plus organic work is the better recommendation.",
     ]},
     { h2: "04 Buy. Media when recognition helps the sale", body: [
@@ -408,7 +408,7 @@ export const servicesOverview = {
     ]},
     { h2: "05 Book. Qualified meetings with a written brief", body: [
       "Book runs outbound through phone, email, and LinkedIn. We qualify the person and the conversation, then put a qualified meeting on your calendar with a written brief for your salesperson.",
-      "Amplification is $10,000 per month plus advertising spend. It adds higher-volume publishing, a YouTube channel, one dedicated person calling and emailing your prospects, and weekly account review. A designated person on your side must own the calendar.",
+      "Amplification is $9,999 per month plus advertising spend. It adds higher-volume publishing, a YouTube channel, one dedicated person calling and emailing your prospects, and weekly account review. A designated person on your side must own the calendar.",
       "Honest limit. Calling and emailing before the website can back up the message wastes the buyer's time. If the site does not say what the email says, we finish the website before outreach starts.",
     ]},
     { h2: "06 Educate. Runbooks for your team", body: [

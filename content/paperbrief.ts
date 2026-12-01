@@ -38,8 +38,8 @@ export const paperbrief = {
   service: {
     label: "Who built it",
     h2: "PaperBrief is free. The website is what we sell.",
-    text: "Isovertic builds complete life science websites for $4,995. They are made to be found on Google and named by AI assistants. PaperBrief is one of the tools we built along the way.",
-    button: "See the $4,995 website",
+    text: "Isovertic builds complete life science websites for $4,999. They are made to be found on Google and named by AI assistants. PaperBrief is one of the tools we built along the way.",
+    button: "See the $4,999 website",
     href: "/life-science-website-design",
   },
   gate: {

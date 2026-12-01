@@ -18,7 +18,7 @@ export const method = {
         title: "Build. The website that answers buyer questions",
         body: [
           "What it does. Build gives you a website that answers the questions your buyers actually type. It is your best salesperson working alone at 3 a.m., presenting the proof, the price, and the next step before your team enters the conversation. Whether the buyer is a chief medical officer weighing a new device, a principal investigator sourcing an antibody, a VP of regulatory checking a claim, or a director of billing pricing a revenue-cycle vendor, the site has to answer in language they trust.",
-          "What shows up. A full website rebuild, included in every package, valued at $15,000 across the year. Hosting included. You own your code and your domain. A site that loads fast and can be found by search engines and AI answer engines. Proof, pricing, and the next step visible on every page.",
+          "What shows up. A full website rebuild, included in every package, valued at $14,999 across the year. Hosting included. You own your code and your domain. A site that loads fast and can be found by search engines and AI answer engines. Proof, pricing, and the next step visible on every page.",
           "Honest limit. We build on our own stack. If you must stay on Wix or Squarespace, we are not the right shop and we will say so on the first call.",
         ],
       },
@@ -63,7 +63,7 @@ export const method = {
         title: "Educate, an add-on. Runbooks for the team you already have",
         body: [
           "What it does. Educate hands the operating instructions to your team. We spend one or two days at your office, write the instructions for the steps that team will run, and hold a follow-up call at 30 days. The people who do the work teach it, including outside specialists when the subject needs them.",
-          "What shows up. One department, one day, $5,000: up to 15 people and one step taught in depth. Full team, two days, $20,000: up to 40 people, all five steps, and a developer track. A Protocol day for current clients, $3,500.",
+          "What shows up. One department, one day, $4,999: up to 15 people and one step taught in depth. Full team, two days, two days, 9,999: up to 40 people, all five steps, and a developer track. A Protocol day for current clients, $3,499.",
           "Honest limit. Training works when your team can commit one focused day. If they cannot, do not buy it.",
         ],
       },

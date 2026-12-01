@@ -15,7 +15,7 @@ export const priceDiagram = {
   max: 40000,
   rows: [
     { name: "Life science specialist agencies", from: 15000, to: 40000, value: "$15,000 to $40,000" },
-    { name: "Isovertic", from: 0, to: 4995, value: "$4,995", ours: true },
+    { name: "Isovertic", from: 0, to: 4999, value: "$4,999", ours: true },
   ],
 } as const;
 

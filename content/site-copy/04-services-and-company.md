@@ -7,18 +7,18 @@ Draft, November 17, 2026. Not published. Prices are proposed until George and Kr
 # LIFE SCIENCE SEO AND CONTENT
 
 URL: /life-science-seo
-Title tag: Life Science SEO and Content Agency, $1,000 a Month | Isovertic
-Meta description: Life science SEO and biotech SEO for $1,000 a month. You get one article, one newsletter, and eight social posts. A scientist checks every piece.
+Title tag: Life Science SEO and Content Agency, $999 a Month | Isovertic
+Meta description: Life science SEO and biotech SEO for $999 a month. You get one article, one newsletter, and eight social posts. A scientist checks every piece.
 Primary query: life science SEO agency. Secondary: biotech seo, biotech seo services, life science content marketing, scientific content writing, life science copywriter.
 
 ## Hero
 
 Eyebrow: Life science SEO and content
 
-H1: Life science SEO and scientific content for $1,000 a month
+H1: Life science SEO and scientific content for $999 a month
 
 Subhead:
-Search engines influence 87% of scientific purchases ([AZoNetwork, 2026](https://www.azonetwork.com/marketing-science/blog/state-of-scientific-purchasing-2026)). Search engine optimization (SEO) is the work of getting your pages to show up on Google. It takes accurate articles, published on a regular schedule. Most small teams cannot keep that up. We are a two person agency, and we do it for $1,000 a month. We write from your science. Kristen, a molecular biologist, checks every piece before your expert sees it.
+Search engines influence 87% of scientific purchases ([AZoNetwork, 2026](https://www.azonetwork.com/marketing-science/blog/state-of-scientific-purchasing-2026)). Search engine optimization (SEO) is the work of getting your pages to show up on Google. It takes accurate articles, published on a regular schedule. Most small teams cannot keep that up. We are a two person agency, and we do it for $999 a month. We write from your science. Kristen, a molecular biologist, checks every piece before your expert sees it.
 
 Primary button: Get your free AI visibility snapshot
 Secondary button: See what is included
@@ -27,7 +27,7 @@ Secondary button: See what is included
 
 Image: /images/people/b11-seo.jpg | A scientist reading an article on a laptop, coffee in hand.
 
-H2: What you get for $1,000 a month
+H2: What you get for $999 a month
 
 - **One article** on your site. It answers a question your buyers type into Google.
 - **One newsletter** sent to your email list
@@ -62,7 +62,7 @@ Image: /images/examples/article-corrections.webp | Example: A draft with the sci
 ## Questions
 
 **How much does a life science SEO agency cost?**
-Ours costs $1,000 a month. Other life science agencies publish monthly fees of $3,000 to $5,500 ([Percepture](https://percepture.com/pricing/seo-pricing-packages/)).
+Ours costs $999 a month. Other life science agencies publish monthly fees of $3,000 to $5,500 ([Percepture](https://percepture.com/pricing/seo-pricing-packages/)).
 
 **How long does SEO take to work?**
 Technical fixes show results within weeks. New pages take two to four months to settle into their place in Google's results. We send a report every month, so you can see which way things are moving.
@@ -85,7 +85,7 @@ Buttons: Get the free snapshot · Start search and publishing
 
 URL: /life-science-google-ads
 Title tag: Google Ads Agency for Life Science and Biotech Companies | Isovertic
-Meta description: Google Ads for biotech and life science companies, built on the exact words buyers type. $750 a month plus 10% of ad spend. No long contract.
+Meta description: Google Ads for biotech and life science companies, built on the exact words buyers type. $749 a month plus 10% of ad spend. No long contract.
 Primary query: Google Ads agency for life science companies. Secondary: biotech PPC agency, life science PPC, Google Ads for medical device companies, Google Ads b2b lead generation.
 
 ## Hero
@@ -95,7 +95,7 @@ Eyebrow: Google Ads for life science companies
 H1: Google Ads for life science companies, aimed at buyers who are ready to order
 
 Subhead:
-Few people search for life science products, and a click from the wrong person costs you money. We build your ads around the exact words a buyer types, such as a model, an assay, or a service. We tell Google not to show your ads to students searching for coursework. Our fee is $750 a month plus 10% of what you spend with Google.
+Few people search for life science products, and a click from the wrong person costs you money. We build your ads around the exact words a buyer types, such as a model, an assay, or a service. We tell Google not to show your ads to students searching for coursework. Our fee is $749 a month plus 10% of what you spend with Google.
 
 Primary button: Get a free ads review
 Secondary button: See every price
@@ -112,7 +112,7 @@ H2: What the fee covers
 - **A monthly report** that shows cost per qualified inquiry in place of a click count
 - **Changes as often as the account needs them.** Some months we change things every week. Some months the account needs no changes, and we will tell you so.
 
-Setup is a one time fee of $750. You pay Google directly for the ads.
+Setup is a one time fee of $749. You pay Google directly for the ads.
 
 Image: /images/examples/ads-search-terms.webp | Sample: The searches buyers typed, and the searches told not to show the ad.
 Image: /images/examples/ads-monthly-report.webp | Sample: The ads report leads with cost per qualified inquiry.
@@ -236,13 +236,13 @@ H2: What each one costs and what you get
 
 | | In house marketer | Full service life science agency | Isovertic |
 |---|---|---|---|
-| Cost | Salary and benefits, all year | Published monthly fees of $9,500 to $16,000 ([Altitude Marketing](https://altitudemarketing.com/pricing/)) | Website $4,995, paid once. Monthly services from $50 to $1,500 each |
-| Website | Usually hired out to someone else anyway | $15,000 to $40,000 | Included in the $4,995 |
+| Cost | Salary and benefits, all year | Published monthly fees of $9,500 to $16,000 ([Altitude Marketing](https://altitudemarketing.com/pricing/)) | Website $4,999, paid once. Monthly services from $49 to $1,499 each |
+| Website | Usually hired out to someone else anyway | $15,000 to $40,000 | Included in the $4,999 |
 | Commitment | A new employee | Often 6 to 12 months | Month to month |
 | Knows your science | Depends on the person | Depends on who is put on your account | A molecular biologist reads everything |
 | Best when | There is daily work | You have a launch and a budget | You need a website and a steady way for buyers to find you, at fixed prices |
 
-Image: /images/figures/agency-vs-isovertic.svg | A full service agency at $9,500 to $16,000 a month beside Isovertic: a $4,995 website paid once and monthly services from $50 to $1,500 each.
+Image: /images/figures/agency-vs-isovertic.svg | A full service agency at $9,500 to $16,000 a month beside Isovertic: a $4,999 website paid once and monthly services from $49 to $1,499 each.
 Image: /images/proof/isovertic-pricing.jpg | The Isovertic pricing page with its prices listed, recorded November 2026.
 
 ## When we are the wrong choice
@@ -278,7 +278,7 @@ Rewritten November 17, 2026 so Connecticut has its own page. This is where a Con
 
 URL: /connecticut-life-science-marketing-agency
 Title tag: Life Science Marketing Agency Serving Connecticut | Isovertic
-Meta description: A life science marketing agency for Connecticut, from New Haven to Stamford. Based on Long Island. Websites at a fixed $4,995. Free AI visibility snapshot.
+Meta description: A life science marketing agency for Connecticut, from New Haven to Stamford. Based on Long Island. Websites at a fixed $4,999. Free AI visibility snapshot.
 Primary query: life science marketing agency Connecticut. Secondary: biotech marketing agency Connecticut, biotech web design New Haven, medical device marketing Connecticut, biotech website design Connecticut.
 
 ## Hero
@@ -288,7 +288,7 @@ Eyebrow: For Connecticut life science companies
 H1: A life science marketing agency for Connecticut, a ferry ride away on Long Island
 
 Subhead:
-We are on Long Island, across the Sound from Connecticut. We build life science websites. We also do AI visibility work, which is about whether your company shows up when a buyer asks ChatGPT or another AI assistant. We will meet you at your office or on a call. The price is the same wherever you are. A website costs $4,995, and you can start with a free AI visibility snapshot.
+We are on Long Island, across the Sound from Connecticut. We build life science websites. We also do AI visibility work, which is about whether your company shows up when a buyer asks ChatGPT or another AI assistant. We will meet you at your office or on a call. The price is the same wherever you are. A website costs $4,999, and you can start with a free AI visibility snapshot.
 
 Primary button: Get your free AI visibility snapshot
 Secondary button: Meet us in person
@@ -310,7 +310,7 @@ Image: /images/examples/map-connecticut-long-island.webp | Map: Connecticut is a
 
 H2: Three situations we can help with
 
-1. **"Our site has not been touched in years."** A redesign costs $4,995 for up to 15 pages. You keep the places you already hold in Google's results. Link: Life science website redesign
+1. **"Our site has not been touched in years."** A redesign costs $4,999 for up to 15 pages. You keep the places you already hold in Google's results. Link: Life science website redesign
 2. **"We are launching, or we just got cleared."** We show you what to have online before and after. Link: Medical device launch marketing
 3. **"We have new capacity to fill."** Start by finding out whether buyers and AI assistants can find the service you just added. Link: AI visibility audit
 
@@ -318,7 +318,7 @@ H2: Three situations we can help with
 
 H2: We also meet clients in New York and Boston
 
-We are based in Bohemia, New York. We can meet in person on Long Island, in New York City, and in Boston and Cambridge. Boston area agencies publish website prices of $15,000 to $200,000 ([Ladybugz](https://www.ladybugz.com/how-much-does-a-biotech-website-cost)). Ours is $4,995, and the two people you meet do the work.
+We are based in Bohemia, New York. We can meet in person on Long Island, in New York City, and in Boston and Cambridge. Boston area agencies publish website prices of $15,000 to $200,000 ([Ladybugz](https://www.ladybugz.com/how-much-does-a-biotech-website-cost)). Ours is $4,999, and the two people you meet do the work.
 
 Image: Photo of the two people at Isovertic who meet you and do the work, together at a table with a laptop open.
 
@@ -335,7 +335,7 @@ Yes. We do the hands on work at fixed prices, and your marketer keeps deciding t
 
 ## Call to action
 
-Buttons: Get the free snapshot · See the $4,995 website
+Buttons: Get the free snapshot · See the $4,999 website
 
 ---
 
@@ -462,7 +462,7 @@ Link: Get your free AI visibility snapshot
 H2: What happens next
 
 - **Snapshot:** the free AI visibility snapshot has its own page. You get the report by email within 24 hours.
-- **Website price:** within one business day you get a fixed price in writing. If anything you need is not covered by the $4,995, we add a note saying so.
+- **Website price:** within one business day you get a fixed price in writing. If anything you need is not covered by the $4,999, we add a note saying so.
 - **Ads review:** we send instructions for giving us read access. Then we book ten minutes to show you what we find.
 
 ## Other ways to reach us

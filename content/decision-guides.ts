@@ -9,7 +9,7 @@ export const cfoGuide = {
   description: "Compare the fully loaded cost of an in house marketing hire, an agency, or a hybrid model using your salary, benefits, tools, ramp time, deal value, and close rate.",
   eyebrow: "CFO decision guide",
   h1: "Agency versus in house. The model, with your numbers in it.",
-  lead: "The question every CFO asks is whether $10,000 a month is worth it against hiring. The honest answer depends on the numbers you already have: the salary you would pay, your benefits and payroll load, the tools the hire would need, the time to hire and onboard them, and the revenue a qualified meeting is worth to your business. Put them in below. The model is a planning tool. Change every field to match your situation before the call.",
+  lead: "The question every CFO asks is whether $9,999 a month is worth it against hiring. The honest answer depends on the numbers you already have: the salary you would pay, your benefits and payroll load, the tools the hire would need, the time to hire and onboard them, and the revenue a qualified meeting is worth to your business. Put them in below. The model is a planning tool. Change every field to match your situation before the call.",
   datePublished: "2026-09-07",
   dateModified: "2026-10-07",
   options: {
@@ -40,7 +40,7 @@ export const cfoGuide = {
   },
   breakEven: {
     h2: "Break even against the tiers.",
-    body: "Each ISOVERTIC tier over 24 months at the 12 month term rate, beside the in house figure from your inputs. The term includes the $15,000 website, so the tier column is the whole operating scope in the agreement. Tier figures exclude ad spend and media. Quantum Leap starts at $25,000 and is scoped by brand. The comparison assumes equivalent work. Confirm the channels, deliverables, seniority, implementation work, tool costs, and internal management time included in each option before you use it as a decision.",
+    body: "Each ISOVERTIC tier over 24 months at the 12 month term rate, beside the in house figure from your inputs. The term includes the $15,000 website, so the tier column is the whole operating scope in the agreement. Tier figures exclude ad spend and media. Quantum Leap starts at $24,999 and is scoped by brand. The comparison assumes equivalent work. Confirm the channels, deliverables, seniority, implementation work, tool costs, and internal management time included in each option before you use it as a decision.",
   },
   whoWins: {
     h2: "When each option wins.",

@@ -17,7 +17,7 @@ export const industries: Page[] = [
     ],
     callout: {
       label: "Typical starting point",
-      body: "Start with Excitation at $5,000 per month plus advertising spend, then add the HIPAA form and call stack at $750 per month where protected health information or sensitive health data is in scope. If no one owns the calendar, several service lines need support, or paid demand must coordinate with referral work, Amplification is the right conversation. Pricing is published.",
+      body: "Start with Excitation at $4,999 per month plus advertising spend, then add the HIPAA form and call stack at $749 per month where protected health information or sensitive health data is in scope. If no one owns the calendar, several service lines need support, or paid demand must coordinate with referral work, Amplification is the right conversation. Pricing is published.",
     },
     sections: [
       { h2: "What you'll take away", body: [], list: [
@@ -43,7 +43,7 @@ export const industries: Page[] = [
       ]},
       { h2: "What we do differently for healthcare", body: [], subs: [
         { h3: "A BAA-covered form and call stack", body: [
-          "For healthcare accounts where protected health information or sensitive health data is in scope, we recommend the HIPAA form and call stack at $750 per month. It covers the intake path: forms, email, CRM handling, call tracking, consent, and tracker exclusions. We map fields with your compliance lead, keep protected health information out of systems that have not been approved for it, and document who can access each step. Where HIPAA applies, we require an appropriate business associate agreement before a vendor receives protected health information. The legal baseline is [45 CFR Parts 160 and 164](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C), not a vendor's reassuring sales page.",
+          "For healthcare accounts where protected health information or sensitive health data is in scope, we recommend the HIPAA form and call stack at $749 per month. It covers the intake path: forms, email, CRM handling, call tracking, consent, and tracker exclusions. We map fields with your compliance lead, keep protected health information out of systems that have not been approved for it, and document who can access each step. Where HIPAA applies, we require an appropriate business associate agreement before a vendor receives protected health information. The legal baseline is [45 CFR Parts 160 and 164](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C), not a vendor's reassuring sales page.",
         ]},
         { h3: "A tracking boundary, written down", body: [
           "We inventory the tags and tools already firing, then set boundaries for patient-facing pages. We do not promise that a button color solves a privacy issue. We make a written decision about what can run, what cannot, and what needs counsel. The Federal Trade Commission action against [GoodRx](https://www.ftc.gov/legal-library/browse/cases-proceedings/2023130-goodrx-holdings-inc) is a useful reminder that HIPAA status is not the only privacy question a director of billing or a revenue-cycle director will hear about.",
@@ -59,7 +59,7 @@ export const industries: Page[] = [
         ]},
       ]},
       { h2: "What actually shows up each month", body: [
-        "Every package includes named deliverables, not strategy. On Excitation at $5,000 per month plus advertising spend, for a healthcare account, each month you get one published article on your site, one newsletter to your list, 16 social posts across your active channels, one managed Google Ads campaign built around the searches a patient or referring physician actually types, one landing page for that campaign refreshed as needed, automated inbound response within 30 seconds, and a monthly strategy call with the account lead. The website rebuild and hosting are included across the year. See every package and add-on on the [pricing page](/pricing).",
+        "Every package includes named deliverables, not strategy. On Excitation at $4,999 per month plus advertising spend, for a healthcare account, each month you get one published article on your site, one newsletter to your list, 16 social posts across your active channels, one managed Google Ads campaign built around the searches a patient or referring physician actually types, one landing page for that campaign refreshed as needed, automated inbound response within 30 seconds, and a monthly strategy call with the account lead. The website rebuild and hosting are included across the year. See every package and add-on on the [pricing page](/pricing).",
       ]},
       { h2: "What this looks like on an account like yours", body: [
         "Here is a hypothetical account. A multisite specialty practice with a practice administrator, a director of billing, a revenue-cycle director, and a compliance officer. The group wants more new-patient consults for one service line, but the existing form sends detailed messages to a general inbox and the confirmation page has third-party tracking.",
@@ -70,7 +70,7 @@ export const industries: Page[] = [
         "Sydra Health, a revenue-cycle company serving healthcare billing directors, went from no online presence in mid-June 2026 to roughly one qualified meeting a week on about $1,000 in monthly advertising spend and the entry package of site work. Internal, September 2026. It is unusual for the category and it is not a promise for yours. It is an example of what happens when the site can carry the sales argument. We agree what counts as a qualified meeting, we check that it was held, and we report the cost.",
       ]},
       { h2: "The package you'd probably start on", body: [
-        "Start with Excitation at $5,000 per month plus advertising spend, then add the HIPAA form and call stack at $750 per month where protected health information or sensitive health data is in scope. Excitation includes a website rebuild across the year, one published article, a newsletter, social posts, one managed Google Ads campaign, a campaign landing page, and an automated inbound response within 30 seconds. It is a 12 month engagement.",
+        "Start with Excitation at $4,999 per month plus advertising spend, then add the HIPAA form and call stack at $749 per month where protected health information or sensitive health data is in scope. Excitation includes a website rebuild across the year, one published article, a newsletter, social posts, one managed Google Ads campaign, a campaign landing page, and an automated inbound response within 30 seconds. It is a 12 month engagement.",
         "Meaningful improvement in organic visibility, intake operations, scheduling, follow up, and referral handling takes time. A practice group may need time to improve the path between interest and completed care before increased demand becomes measurable revenue. We report early operating signals every 30 days, then review pipeline and revenue at months six and 12 against your actual sales cycle.",
       ]},
       { h2: "The honest limits", body: [
@@ -86,7 +86,7 @@ export const industries: Page[] = [
       body: "If you would rather talk it through, [book a pipeline call](/contact) and send us your best-converting landing page. In about ten minutes we will tell you what is firing, whether the fix is a form-and-call stack or a smaller correction, and what a rebuild would cost, or whether you need one at all. Sometimes the honest answer is you are already fine, and we are happy to say so and hand you back your afternoon.",
     },
     faqs: [
-      { q: "Are you HIPAA compliant in how you handle leads?", a: "Intake flows are designed so PHI is handled by compliant infrastructure, with BAAs where required. The HIPAA form-and-call stack is a flat $750 per month add-on to any package." },
+      { q: "Are you HIPAA compliant in how you handle leads?", a: "Intake flows are designed so PHI is handled by compliant infrastructure, with BAAs where required. The HIPAA form-and-call stack is a flat $749 per month add-on to any package." },
       { q: "Can you run ads for restricted healthcare categories?", a: "We have managed certification including LegitScript and policy constrained accounts. Category rules are scoped before we commit to numbers." },
       { q: "Do you work with multi provider groups?", a: "Yes. One page for each real service and location combination the practice can serve, with accepted plans, referral requirements, and clinician credentials." },
       { q: "What results should a practice expect?", a: "Booked consults, appointments, and qualified referrals measured where the data design permits, with leading indicators every 30 days and revenue reviewed against the actual sales cycle." },
@@ -113,7 +113,7 @@ export const industries: Page[] = [
     ],
     callout: {
       label: "Typical starting point",
-      body: "Start with Ground State at $3,000 per month and add the MLR review gate. If your approved claim library already exists and you have $1,000 to $5,000 a month available for Google Ads, Excitation is the next sensible step. Pricing is published.",
+      body: "Start with Ground State at $2,999 per month and add the MLR review gate. If your approved claim library already exists and you have $1,000 to $5,000 a month available for Google Ads, Excitation is the next sensible step. Pricing is published.",
     },
     sections: [
       { h2: "What you'll take away", body: [], list: [
@@ -142,7 +142,7 @@ export const industries: Page[] = [
       ]},
       { h2: "What we do differently for pharma", body: [], subs: [
         { h3: "An MLR review gate with a named owner", body: [
-          "The usual add-on for pharma is the MLR review gate, $500 to $1,200 per month plus setup. We route each asset to the medical, legal, and regulatory reviewers you name, keep a sign-off log per asset, and maintain an approved claim library your team reuses instead of rewriting. The goal is not to shortcut review. It is to make the review record inspectable.",
+          "The usual add-on for pharma is the MLR review gate, $499 to $1,199 per month plus setup. We route each asset to the medical, legal, and regulatory reviewers you name, keep a sign-off log per asset, and maintain an approved claim library your team reuses instead of rewriting. The goal is not to shortcut review. It is to make the review record inspectable.",
         ]},
         { h3: "Claim to source, before the copy moves", body: [
           "Every promotional claim carries its approved source, the population it applies to, its limitation, and its intended audience, recorded at the moment it is written. A brand lead can still write plainly. Plain language does not require dropping the qualification that makes the claim true.",
@@ -158,15 +158,15 @@ export const industries: Page[] = [
         ]},
       ]},
       { h2: "What actually shows up each month", body: [
-        "Every package includes named deliverables, not strategy. On Ground State at $3,000 per month, each month you get one article published on your site, one newsletter sent to your list, eight social posts, one short monthly report, and the website rebuild and hosting spread across the year. On Excitation at $5,000 per month plus advertising spend, you also get one managed Google Ads campaign, one campaign landing page refreshed as needed, an additional eight social posts, automated inbound follow-up, and a monthly strategy call with the account lead. The MLR review gate and the full add-on list are on the [pricing page](/pricing).",
+        "Every package includes named deliverables, not strategy. On Ground State at $2,999 per month, each month you get one article published on your site, one newsletter sent to your list, eight social posts, one short monthly report, and the website rebuild and hosting spread across the year. On Excitation at $4,999 per month plus advertising spend, you also get one managed Google Ads campaign, one campaign landing page refreshed as needed, an additional eight social posts, automated inbound follow-up, and a monthly strategy call with the account lead. The MLR review gate and the full add-on list are on the [pricing page](/pricing).",
       ]},
       { h2: "Proof, before the pitch", body: [
         "We do not have a published pharma case study yet, and we are not going to borrow one. What we can show you is the closest adjacent work. Ingenious Targeting Laboratory, a mouse model company selling to research scientists and principal investigators, moved from 13 monthly form submissions to about 64 in its first eight months with Isovertic, and its organic search traffic rose 3.7 times in that period. Internal, September 2026. Those are internal operating results for one account, not a controlled study, and not a promise for a pharma brand with a review gate and a different buyer.",
         "What transfers from that account is the operating shape: attach the claim to its source, publish on a real cadence, make the review record usable, and connect the published work to the conversation it produced. What does not transfer is the timeline. A regulated brand with an MLR gate moves slower in the first quarter than a research-tools company, and we would rather say that now than explain it at month three.",
       ]},
       { h2: "The package you'd probably start on", body: [
-        "Start with Ground State at $3,000 per month and add the MLR review gate. That combination gives your reviewer and your brand team a quarter to build the approved claim library and settle the approval rhythm before paid work adds another moving part. It is a 12-month engagement and it includes the website rebuild across the year.",
-        "If the claim library already exists, the intake path is approved, and you have $1,000 to $5,000 a month available for Google Ads, Excitation at $5,000 per month plus advertising spend is the next step. We will not recommend paid promotion before the review path can keep up with it.",
+        "Start with Ground State at $2,999 per month and add the MLR review gate. That combination gives your reviewer and your brand team a quarter to build the approved claim library and settle the approval rhythm before paid work adds another moving part. It is a 12-month engagement and it includes the website rebuild across the year.",
+        "If the claim library already exists, the intake path is approved, and you have $1,000 to $5,000 a month available for Google Ads, Excitation at $4,999 per month plus advertising spend is the next step. We will not recommend paid promotion before the review path can keep up with it.",
       ]},
       { h2: "The honest limits", body: [
         "We cannot speed up an FDA decision, write around your approved labeling, or make a claim your reviewer will not sign. We cannot replace your regulatory, medical, or legal judgment, and we do not offer an opinion on whether a specific piece complies. We can give the people who own those calls a process that is faster to run and easier to inspect.",
@@ -183,7 +183,7 @@ export const industries: Page[] = [
       body: "If you would rather talk it through, [book a pipeline call](/contact) and send us the page your reviewer argued about last, or your best-converting landing page. In about ten minutes we will tell you whether the problem is the claim, the risk presentation, or the process that produced it, and what a rebuild would cost, or whether you need one at all. Sometimes the honest answer is you are already fine, and we are happy to say so and hand you back your afternoon.",
     },
     faqs: [
-      { q: "Can you work inside our existing MLR process?", a: "Yes. We route to the reviewers you name and keep the sign-off log in the format your team already uses. The MLR review gate add-on is $500 to $1,200 per month plus setup, on any package." },
+      { q: "Can you work inside our existing MLR process?", a: "Yes. We route to the reviewers you name and keep the sign-off log in the format your team already uses. The MLR review gate add-on is $499 to $1,199 per month plus setup, on any package." },
       { q: "Do you give regulatory advice on whether a piece complies?", a: "No. Your medical, legal, and regulatory reviewers own that call, and so does your regulatory counsel. We own the process that gets them a clean draft with the source attached." },
       { q: "Who writes the technical content?", a: "Content writers on staff, working to a claim library and terminology controls set by a molecular biologist on staff, before anything reaches your MLR reviewer. Those controls catch the terminology errors that would otherwise waste a reviewer's cycle." },
       { q: "Can you clear our vendor security review?", a: "Yes. We complete your security questionnaire, hand your auditor our subprocessor list and a map of where your data sits for a SOC 2 review, and sign a business associate agreement wherever protected health information is in scope. Quoted per request." },
@@ -205,7 +205,7 @@ export const industries: Page[] = [
     h1: "The biotech marketing agency for meetings that hold up in review.",
     serviceName: "Biotech marketing",
     lead: [
-      "Isovertic is the growth agency for biotech, and the biotech marketing agency for this work. We do marketing for therapeutics companies from preclinical through commercial, research service providers, and companies that sell to scientists. We build the website, run Google Ads, write the content, and book meetings with the people who make the buying decision. Our COO is a trained molecular biologist who sold research products for more than ten years, and she set the rules our writers follow for scientific terms. If your claims need MLR approval, we can add a step that sends each one to the reviewer you choose. One client, a mouse model company that sells to research scientists, went from 13 website inquiries a month to about 64 in eight months. Prices start at $3,000 a month, and every price is on the site.",
+      "Isovertic is the growth agency for biotech, and the biotech marketing agency for this work. We do marketing for therapeutics companies from preclinical through commercial, research service providers, and companies that sell to scientists. We build the website, run Google Ads, write the content, and book meetings with the people who make the buying decision. Our COO is a trained molecular biologist who sold research products for more than ten years, and she set the rules our writers follow for scientific terms. If your claims need MLR approval, we can add a step that sends each one to the reviewer you choose. One client, a mouse model company that sells to research scientists, went from 13 website inquiries a month to about 64 in eight months. Prices start at $2,999 a month, and every price is on the site.",
       "Founders, chief executive officers, chief scientific officers, VP of research, VP of regulatory, VP of communications, VP of commercial, medical and legal and regulatory reviewers, principal investigators running startups, and directors of translational research are not allergic to marketing. You are allergic to someone sanding off the scientific conditions until a result means something it did not mean. Fair.",
       "The honest big thing is that a biotech page can be technically literate and still be commercially unsafe. A claim has an audience, a qualification, a source, and sometimes a regulatory boundary. FDA's guidance on [communications about unapproved uses of approved or cleared medical products](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/communications-firms-health-care-providers-regarding-scientific-information-unapproved-uses) is not a suggestion to let promotional work wander into medical affairs.",
       "We help your team publish work that a researcher can read without wincing and a reviewer can trace without detective work. You get a production process that respects translational research, commercial deadlines, and the person who has to approve the final asset.",
@@ -213,7 +213,7 @@ export const industries: Page[] = [
     ],
     callout: {
       label: "Typical starting point",
-      body: "Start with Ground State at $3,000 per month and add the MLR review gate. If you already have a clear offer, an approved intake path, and $1,000 to $5,000 a month available for Google Ads, Excitation is the next sensible choice. Pricing is published.",
+      body: "Start with Ground State at $2,999 per month and add the MLR review gate. If you already have a clear offer, an approved intake path, and $1,000 to $5,000 a month available for Google Ads, Excitation is the next sensible choice. Pricing is published.",
     },
     sections: [
       { h2: "What you'll take away", body: [], list: [
@@ -239,7 +239,7 @@ export const industries: Page[] = [
       ]},
       { h2: "What we do differently for biotech", body: [], subs: [
         { h3: "An MLR review gate with a named owner", body: [
-          "For biotech, the usual add-on is the MLR review gate, $500 to $1,200 per month plus setup. We maintain a sign-off log, route each asset to the medical, legal, and regulatory reviewer you name, and keep an approved claim library your team can reuse. The goal is not to bypass review. It is to make the review record usable. A VP of regulatory should be able to see the source, the reviewer, the version, and the release date without opening five folders.",
+          "For biotech, the usual add-on is the MLR review gate, $499 to $1,199 per month plus setup. We maintain a sign-off log, route each asset to the medical, legal, and regulatory reviewer you name, and keep an approved claim library your team can reuse. The goal is not to bypass review. It is to make the review record usable. A VP of regulatory should be able to see the source, the reviewer, the version, and the release date without opening five folders.",
         ]},
         { h3: "Evidence discipline for scientific claims", body: [
           "We attach a source to the claim before the copy moves forward. That source might be a peer-reviewed paper, protocol, prescribing information, investigator brochure, validation dataset, or an internally approved summary. We record the population, model, endpoint, limitation, and intended audience. A founder or chief scientific officer can still speak plainly. Plain language does not require pretending that a mouse model is a patient.",
@@ -255,7 +255,7 @@ export const industries: Page[] = [
         ]},
       ]},
       { h2: "What actually shows up each month", body: [
-        "Every package includes named deliverables, not strategy. On Ground State at $3,000 per month, each month you get one article published on your site, one newsletter sent to your list, eight social posts, one short monthly report, and the website rebuild and hosting spread across the year. On Excitation at $5,000 per month plus advertising spend, you also get one managed Google Ads campaign, one campaign landing page refreshed as needed, 16 social posts, an automated inbound response within 30 seconds, and a monthly strategy call with the account lead. The full list of add-ons, including the MLR review gate, lives on the [pricing page](/pricing).",
+        "Every package includes named deliverables, not strategy. On Ground State at $2,999 per month, each month you get one article published on your site, one newsletter sent to your list, eight social posts, one short monthly report, and the website rebuild and hosting spread across the year. On Excitation at $4,999 per month plus advertising spend, you also get one managed Google Ads campaign, one campaign landing page refreshed as needed, 16 social posts, an automated inbound response within 30 seconds, and a monthly strategy call with the account lead. The full list of add-ons, including the MLR review gate, lives on the [pricing page](/pricing).",
       ]},
       { h2: "Proof, before the pitch", body: [
         "Ingenious Targeting Laboratory, a mouse model company selling to research scientists and principal investigators, moved from 13 monthly form submissions to about 64 in its first eight months with Isovertic. Its organic search traffic rose 3.7 times in that period. Internal, September 2026. Those are internal operating results for one account, not a controlled study, and they should be read as one account's operating record.",
@@ -263,8 +263,8 @@ export const industries: Page[] = [
         "For a company developing a therapeutic, the same operating shape changes with the evidence and regulatory stage. For a research-services company, it changes with the assay, cell line, animal model, gene knockout, or humanized mouse in question. The production process stays disciplined. The approved substance does the changing.",
       ]},
       { h2: "The package you'd probably start on", body: [
-        "Start with Ground State at $3,000 per month and add the MLR review gate. Ground State includes a website rebuild across the year, one published article each month, one newsletter, eight social posts, hosting, and a short monthly report. It is a 12-month engagement. It gives a chief scientific officer, a VP of regulatory, and the reviewer enough room to establish the claim library and approval rhythm before paid work adds another moving part.",
-        "If you already have a clear offer, an approved intake path, and $1,000 to $5,000 a month available for Google Ads, Excitation at $5,000 per month plus advertising spend is the next sensible choice. It adds one managed campaign, a landing page, an automated inbound response within 30 seconds, and a monthly strategy call. We will not advise paid work before the evidence and review path can support it.",
+        "Start with Ground State at $2,999 per month and add the MLR review gate. Ground State includes a website rebuild across the year, one published article each month, one newsletter, eight social posts, hosting, and a short monthly report. It is a 12-month engagement. It gives a chief scientific officer, a VP of regulatory, and the reviewer enough room to establish the claim library and approval rhythm before paid work adds another moving part.",
+        "If you already have a clear offer, an approved intake path, and $1,000 to $5,000 a month available for Google Ads, Excitation at $4,999 per month plus advertising spend is the next sensible choice. It adds one managed campaign, a landing page, an automated inbound response within 30 seconds, and a monthly strategy call. We will not advise paid work before the evidence and review path can support it.",
       ]},
       { h2: "The honest limits", body: [
         "We cannot manufacture clinical data, accelerate an FDA decision, or make an early research signal into proof of patient benefit. We cannot make an investigator answer inquiries faster. And we cannot replace your medical, legal, regulatory, or scientific judgment. We can give those people a process that is easier to inspect and run.",
@@ -280,13 +280,13 @@ export const industries: Page[] = [
           "Yes. Our COO is a trained molecular biologist who sold research products for more than ten years and ran operations for a medical school department. Our writers follow the rules she set for scientific terms.",
         ]},
         { h3: "Who checks our claims before anything goes live?", body: [
-          "Someone on your side. For $500 to $1,200 a month plus a setup fee, we send every piece to the medical, legal, and regulatory reviewer you choose, keep a record of who approved what, and keep a library of approved claims your team can reuse. We don't supply the reviewer. That person should work for you, not for us.",
+          "Someone on your side. For $499 to $1,199 a month plus a setup fee, we send every piece to the medical, legal, and regulatory reviewer you choose, keep a record of who approved what, and keep a library of approved claims your team can reuse. We don't supply the reviewer. That person should work for you, not for us.",
         ]},
         { h3: "How will we know it's working?", body: [
           "We count meetings with qualified buyers that actually happened, and we tell you what each one cost. Before we start, we agree on what counts as qualified. We don't promise a number of meetings. Here's [how we define a qualified meeting](/resources/meeting-quality-standard).",
         ]},
         { h3: "What will it cost, and how long do we sign for?", body: [
-          "Every price is on our [pricing page](/pricing). Plans start at $3,000 a month with a 12 month agreement, and we rebuild your website as part of it, a $15,000 project.",
+          "Every price is on our [pricing page](/pricing). Plans start at $2,999 a month with a 12 month agreement, and we rebuild your website as part of it, a $14,999 project.",
         ]},
         { h3: "Who will actually do the work?", body: [
           "One senior team does every part of it, from getting you found in search to booking the meeting. You won't be passed between vendors.",
@@ -331,7 +331,7 @@ export const industries: Page[] = [
     ],
     callout: {
       label: "Typical starting point",
-      body: "Start with Excitation at $5,000 per month plus advertising spend, and add the MLR review gate. Pricing is published.",
+      body: "Start with Excitation at $4,999 per month plus advertising spend, and add the MLR review gate. Pricing is published.",
     },
     sections: [
       { h2: "What you'll take away", body: [], list: [
@@ -360,7 +360,7 @@ export const industries: Page[] = [
           "We begin with the device classification, current regulatory status, indication for use, and approved source material. For a 510(k) device, the language reflects clearance rather than approval. For a PMA device, it reflects the approved indication and evidence. We do not make regulatory status do more work than it can. FDA's [device approvals and clearances materials](https://www.fda.gov/medical-devices/products-and-medical-procedures/device-approvals-and-clearances) support the distinction.",
         ]},
         { h3: "An MLR review gate", body: [
-          "The MLR review gate, $500 to $1,200 per month plus setup, gives your VP of regulatory and director of clinical affairs a named reviewer, a sign-off log, and a reusable claim library. We route pages, advertisements, emails, and sales-support materials through the reviewer your company designates. The record supports the next approval rather than forcing your quality director to reconstruct the last one.",
+          "The MLR review gate, $499 to $1,199 per month plus setup, gives your VP of regulatory and director of clinical affairs a named reviewer, a sign-off log, and a reusable claim library. We route pages, advertisements, emails, and sales-support materials through the reviewer your company designates. The record supports the next approval rather than forcing your quality director to reconstruct the last one.",
         ]},
         { h3: "Evidence matched to the device category", body: [
           "For implants, we distinguish bench, clinical, and post-market evidence. For diagnostics and in vitro diagnostics, we keep performance claims tied to the appropriate validation and intended use. For surgical instruments, we examine training, workflow, and procedural statements. For capital equipment, we account for installation, service, throughput, and purchasing review. For wearables, we separate wellness language from clinical claims. Specificity is not decoration. It is how the page earns trust.",
@@ -376,7 +376,7 @@ export const industries: Page[] = [
         ]},
       ]},
       { h2: "What actually shows up each month", body: [
-        "Every package includes named deliverables, not strategy. On Excitation at $5,000 per month plus advertising spend, each month you get one published article on your site, one newsletter to your list, 16 social posts, one managed Google Ads campaign built around the searches a surgeon, laboratory director, or hospital service-line lead actually types, one campaign landing page refreshed as needed, automated inbound response within 30 seconds, and a 60-minute monthly strategy call with the account lead. The website rebuild and hosting are included across the year. Add the MLR review gate on top. See every package and add-on on the [pricing page](/pricing).",
+        "Every package includes named deliverables, not strategy. On Excitation at $4,999 per month plus advertising spend, each month you get one published article on your site, one newsletter to your list, 16 social posts, one managed Google Ads campaign built around the searches a surgeon, laboratory director, or hospital service-line lead actually types, one campaign landing page refreshed as needed, automated inbound response within 30 seconds, and a 60-minute monthly strategy call with the account lead. The website rebuild and hosting are included across the year. Add the MLR review gate on top. See every package and add-on on the [pricing page](/pricing).",
       ]},
       { h2: "What this looks like on an account like yours", body: [
         "Here is a hypothetical account. A Class II surgical instrument company preparing its first regional commercial push. The president wants meetings with health-system service-line leaders. The VP of regulatory has an approved indication and supporting evidence, but the current site mixes cleared language with broad claims about outcomes. The director of clinical affairs is fielding the same evidence question repeatedly.",
@@ -384,7 +384,7 @@ export const industries: Page[] = [
         "The first report may show that the obstacle is not interest. It may be training capacity, purchasing timing, a missing economic case, or the lack of a local reference site. That is useful news. A page cannot repair a missing clinical program, but it can stop inventing confidence around one.",
       ]},
       { h2: "The package you'd probably start on", body: [
-        "Start with Excitation at $5,000 per month plus advertising spend, and add the MLR review gate. Excitation includes a website rebuild across the year, one published article, a newsletter, 16 social posts, one managed Google Ads campaign, a campaign page, automated inbound response within 30 seconds, and a monthly strategy call. It is a 12-month engagement.",
+        "Start with Excitation at $4,999 per month plus advertising spend, and add the MLR review gate. Excitation includes a website rebuild across the year, one published article, a newsletter, 16 social posts, one managed Google Ads campaign, a campaign page, automated inbound response within 30 seconds, and a monthly strategy call. It is a 12-month engagement.",
         "The 12-month term is deliberate. FDA and clinical affairs review cycles do not become shorter because a launch date is close. Google also says search changes can take [four months to a year](https://developers.google.com/search/docs/appearance/site-names). We report early operating signals every 30 days and review pipeline and revenue at months six and 12, matched to the actual commercial cycle.",
       ]},
       { h2: "The honest limits", body: [
@@ -427,7 +427,7 @@ export const industries: Page[] = [
     ],
     callout: {
       label: "Typical starting point",
-      body: "Start with Ground State at $3,000 per month. Move to Excitation at $5,000 per month plus advertising spend when the product page, offer, and response owner are ready. Pricing is published.",
+      body: "Start with Ground State at $2,999 per month. Move to Excitation at $4,999 per month plus advertising spend when the product page, offer, and response owner are ready. Pricing is published.",
     },
     sections: [
       { h2: "What you'll take away", body: [], list: [
@@ -469,7 +469,7 @@ export const industries: Page[] = [
         ]},
       ]},
       { h2: "What actually shows up each month", body: [
-        "Every package includes named deliverables, not strategy. On Ground State at $3,000 per month, each month you get one published article on your site, one newsletter to your list, eight social posts, one short monthly report, and the website rebuild and hosting spread across the year. On Excitation at $5,000 per month plus advertising spend, you also get one managed Google Ads campaign, one campaign landing page refreshed as needed, 16 social posts, an automated inbound response within 30 seconds, and a monthly strategy call with the account lead. See every package and add-on on the [pricing page](/pricing).",
+        "Every package includes named deliverables, not strategy. On Ground State at $2,999 per month, each month you get one published article on your site, one newsletter to your list, eight social posts, one short monthly report, and the website rebuild and hosting spread across the year. On Excitation at $4,999 per month plus advertising spend, you also get one managed Google Ads campaign, one campaign landing page refreshed as needed, 16 social posts, an automated inbound response within 30 seconds, and a monthly strategy call with the account lead. See every package and add-on on the [pricing page](/pricing).",
       ]},
       { h2: "Proof, before the pitch", body: [
         "Ingenious Targeting Laboratory, a mouse model company selling to research scientists and principal investigators, moved from 13 monthly form submissions to about 64 in its first eight months with Isovertic. Its organic search traffic rose 3.7 times in that period. Internal, September 2026. Those figures are internal operating results for one account. They are not a guarantee and they do not tell us which other company will see the same pattern.",
@@ -477,8 +477,8 @@ export const industries: Page[] = [
         "For a reagents company, the relevant questions may be assay compatibility and validation. For a lab automation company, they may be throughput and integration. For an in vitro diagnostic company, the commercial language requires a more formal review path. The operating approach remains the same: useful scientific material, a clear handoff, timely response, and an account record that distinguishes real opportunity from general interest.",
       ]},
       { h2: "The package you'd probably start on", body: [
-        "Start with Ground State at $3,000 per month. It includes a website rebuild across the year, one published article per month, one newsletter, eight social posts, hosting, and a short monthly report. It is a 12-month engagement. For a founder-scientist or early commercial team, Ground State creates the evidence library and publishing rhythm before adding more activity.",
-        "Move to Excitation at $5,000 per month plus advertising spend when the product page, offer, and response owner are ready. It adds one managed Google Ads campaign, a campaign page, 16 social posts, a monthly strategy call, and an automated inbound response within 30 seconds. Google says search improvements may take [four months to a year](https://developers.google.com/search/docs/appearance/site-names). That is why we report early operating signals every 30 days and review pipeline and revenue at months six and 12.",
+        "Start with Ground State at $2,999 per month. It includes a website rebuild across the year, one published article per month, one newsletter, eight social posts, hosting, and a short monthly report. It is a 12-month engagement. For a founder-scientist or early commercial team, Ground State creates the evidence library and publishing rhythm before adding more activity.",
+        "Move to Excitation at $4,999 per month plus advertising spend when the product page, offer, and response owner are ready. It adds one managed Google Ads campaign, a campaign page, 16 social posts, a monthly strategy call, and an automated inbound response within 30 seconds. Google says search improvements may take [four months to a year](https://developers.google.com/search/docs/appearance/site-names). That is why we report early operating signals every 30 days and review pipeline and revenue at months six and 12.",
       ]},
       { h2: "The honest limits", body: [
         "We cannot manufacture a validation study, make a product fit an experiment it does not fit, or fix an unreliable supply chain. We cannot replace a thoughtful applications scientist in a technical conversation. We can make the evidence easier to find, the inquiry easier to route, and the commercial follow-up easier to run.",
