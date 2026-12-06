@@ -35,37 +35,10 @@ export const footerCols = [
     ],
   },
   {
-    h: "Services",
+    h: "More",
     items: [
-      ["Life science website design", "/life-science-website-design"],
       ["AI automation", "/life-science-ai-automation"],
       ["AI training for small businesses", "/ai-training-for-small-business"],
-      ["PaperBrief, free", "/paperbrief"],
-      ["Website redesign", "/life-science-website-redesign"],
-      ["Free AI visibility snapshot", "/ai-visibility-snapshot"],
-      ["AI visibility audit", "/ai-visibility-audit"],
-      ["AI search optimization", "/ai-search-optimization-life-sciences"],
-      ["SEO and content", "/life-science-seo"],
-      ["Google Ads", "/life-science-google-ads"],
-      ["Lead generation", "/life-science-lead-generation"],
-      ["What a biotech website costs", "/biotech-website-cost"],
-      ["Agency or in house", "/agency-vs-in-house"],
-      ["Connecticut", "/connecticut-life-science-marketing-agency"],
-    ],
-  },
-  {
-    h: "Who we work with",
-    items: [
-      ["CROs", "/cro-marketing"],
-      ["Research models", "/research-model-marketing"],
-      ["Reagents and antibodies", "/reagent-antibody-marketing"],
-      ["Lab equipment", "/lab-equipment-marketing"],
-      ["Diagnostics", "/diagnostics-marketing"],
-      ["Medical devices", "/medical-device-marketing"],
-      ["Medical device launch", "/medical-device-launch-marketing"],
-      ["Biotech", "/biotech-marketing"],
-      ["CDMOs", "/cdmo-marketing"],
-      ["Consulting firms", "/life-science-consulting-marketing"],
     ],
   },
 ] as const;
@@ -96,6 +69,9 @@ export const llms = {
   summary:
     "Isovertic gets life science researchers, spinouts and product teams found. When an investor, a collaborator or a buyer looks up a researcher, a lab, a project or a product, Isovertic makes sure they find the work, understand it, and reach the right person. Scientists shape the words and engineers build the site. It charges one fee instead of a monthly retainer: $4,995 for a Findability Build or $8,995 in two payments for a Full Build, with care plans from $50 a month. Its campaign line is: your money belongs in the lab.",
   knowsAbout: [
+    "Helping life science researchers, spinouts and product teams get found",
+    "Scientific writing for business and scientific readers",
+    "Biotech, spinout and life science product websites",
     "AI visibility",
     "AI search optimization",
     "Life science website design",

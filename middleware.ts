@@ -7,26 +7,45 @@ import { footerCols, primaryNav } from "@/content/site-nav";
 // The contact form and the two tools (PaperBrief and the AI visibility snapshot) have to post, so their paths accept form submissions.
 const livePaths = new Set<string>([
   "/",
-  // Printed on the conference cards as a QR code, so it is open without a nav link.
-  "/what-is-isovertic",
   // Where Stripe returns a buyer after paying.
   "/thanks",
   ...primaryNav.map((l) => l.href),
   ...footerCols.flatMap((c) => c.items.map(([, href]) => href)),
 ]);
 
+// Retired 2026-12-06 with the new site: each old page goes to the live page that answers the same need.
 const MOVED: [string, string][] = [
-  ["/answers", "/what-is-isovertic"],
-  ["/results", "/what-is-isovertic"],
-  ["/compare", "/agency-vs-in-house"],
-  ["/audit", "/ai-visibility-audit"],
+  // Printed on the conference cards as a QR code, so it must keep landing somewhere useful.
+  ["/what-is-isovertic", "/about"],
+  ["/ai-visibility-audit", "/pricing"],
+  ["/ai-search-optimization-life-sciences", "/pricing"],
+  ["/life-science-website-design", "/pricing"],
+  ["/life-science-website-redesign", "/pricing"],
+  ["/biotech-website-cost", "/pricing"],
+  ["/life-science-seo", "/pricing"],
+  ["/agency-vs-in-house", "/pricing"],
+  ["/cro-marketing", "/stages/selling-a-real-product"],
+  ["/research-model-marketing", "/stages/selling-a-real-product"],
+  ["/reagent-antibody-marketing", "/stages/selling-a-real-product"],
+  ["/lab-equipment-marketing", "/stages/selling-a-real-product"],
+  ["/diagnostics-marketing", "/stages/selling-a-real-product"],
+  ["/medical-device-marketing", "/stages/selling-a-real-product"],
+  ["/medical-device-launch-marketing", "/stages/selling-a-real-product"],
+  ["/cdmo-marketing", "/stages/selling-a-real-product"],
+  ["/biotech-marketing", "/stages"],
+  ["/life-science-consulting-marketing", "/stages"],
+  ["/answers", "/about"],
+  ["/results", "/about"],
+  ["/compare", "/pricing"],
+  ["/audit", "/pricing"],
   ["/start", "/contact"],
   ["/services", "/pricing"],
   ["/people", "/about"],
   ["/system", "/about"],
   ["/protocol", "/about"],
 ];
-const GONE = ["/field-notes", "/resources", "/glossary", "/problems", "/industries", "/welcome"];
+// Services no longer offered on the site, retired 2026-12-06.
+const GONE = ["/field-notes", "/resources", "/glossary", "/problems", "/industries", "/welcome", "/life-science-google-ads", "/life-science-lead-generation", "/connecticut-life-science-marketing-agency"];
 const under = (path: string, base: string) => path === base || path.startsWith(`${base}/`);
 const gonePage = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>This page was removed | Isovertic</title></head><body style="font-family:system-ui,sans-serif;background:#F5F4F0;color:#14181B;margin:0;padding:12vh 24px;text-align:center"><h1 style="font-size:28px">This page was removed</h1><p>We rebuilt the site and this page did not come with it.</p><p><a href="/" style="color:#0F2C3F">Go to the Isovertic home page</a></p></body></html>`;
 

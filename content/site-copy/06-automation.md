@@ -1,6 +1,6 @@
 # Second main landing page: AI automation
 
-Note for George and Kristen: this page comes from the November 19 call. The site now has two main landing pages. Home sells the $4,999 website with AI visibility. This page sells automation. The prices were added November 20, 2026 from market research and are proposed, the free review is a proposed offer, and the publication watch is described as a pilot because it is one. Kristen has not checked the wording.
+Note for George and Kristen: rewritten December 6, 2026 to fit the new campaign (get found; your money belongs in the lab; scientists on the words, engineers on the build). The automation prices are unchanged because they feed the automation price builder and Stripe. The publication watch is described as a pilot because it is one.
 
 ---
 
@@ -8,21 +8,21 @@ Note for George and Kristen: this page comes from the November 19 call. The site
 
 URL: /life-science-ai-automation
 Title tag: AI Automation Agency for Life Science Companies | Isovertic
-Meta description: AI automation for life science companies. We track publications, answer quote requests, and build catalog pages. A scientist checks it. Fixed quote first.
+Meta description: AI automation for life science teams. We track publications, answer quote requests and build catalog pages. Engineers build it, a person approves what matters. Fixed quote first.
 Primary query: AI automation for life science companies. Secondary: workflow automation biotech, AI automation agency life science, automate publication tracking, automate quote requests.
 
 ## Hero
 
-Eyebrow: AI automation agency for life science
+Eyebrow: AI automation for life science teams
 
-H1: AI automation for life science companies that takes repetitive work off your scientists
+H1: Your scientists belong in the lab, not in the inbox
 
 Subhead:
-Maybe someone on your team tracks new publications that cite your products by hand. Maybe someone answers the same quote request for the fortieth time, or copies catalog data into web pages. We build software and AI that do that work. Where a wrong answer would cost you, a person still checks it.
+Maybe someone on your team tracks new publications that cite your products by hand. Maybe someone answers the same quote request for the fortieth time, or copies catalog data into web pages. AI can do that work. Our engineers build it so it runs on your real data, and where a wrong answer would cost you, a person on your team still approves it. One fee to build, a small monthly fee to run, no retainer.
 
 Primary button: Tell us the task you would hand off
 
-Trust line: Free workflow review · Fixed quote first · A reviewer checks what matters · You own what we build
+Trust line: Free workflow review · Fixed quote first · A person approves what matters · You own what we build
 
 ## The problem
 
@@ -39,7 +39,7 @@ Most of that repetitive work follows a pattern, and software and AI are good at 
 H2: Four jobs we have built or are building now
 
 ### Publication watch
-We find new papers that use your products soon after they come out. You get the citation and a link to the PubMed record. You also get a short plain summary of how your product was used, and a draft social post. Before anything is published, a scientist confirms that the paper used your product and that the summary is correct. The version with the scientist's check is in pilot. The search part is live and free.
+We find new papers that use your products soon after they come out. You get the citation and a link to the PubMed record. You also get a short plain summary of how your product was used, and a draft social post. Every summary links to the paper it came from, and nothing is published until a person on your team approves it. The version with that approval step is in pilot. The search part is live and free.
 
 Image: /images/examples/publication-watch.webp | Example: A publication watch result: the citation, the record, the summary, the draft post.
 
@@ -78,7 +78,7 @@ AI does the repetitive work fast. It is sometimes wrong, and it sounds just as s
 
 Image: /images/examples/run-record.webp | Sample: The record of what ran: what it made, its source, and who approved it.
 
-Kristen Coughlin trained as a molecular biologist. She reviews the scientific drafts before they reach you. George Stoff has built software for more than 30 years. He builds the system and sets it up securely.
+Scientists on the words. Engineers on the build. Kristen Coughlin and her team of scientists shape the wording of anything scientific, and your team approves it. George Stoff and his team of engineers build the system and set it up securely.
 
 ## How it goes
 
@@ -138,17 +138,17 @@ Tick the jobs you want handed off. You see the one time price to build each one 
 
 Diagram: automation-builder
 
-You own what we build. It runs in your accounts and keeps working if you stop paying us. You pay your own software costs, and we tell you what they are before we start. A reviewer checks the outputs that matter before anything is published, and nothing goes out without your team's approval.
+You own what we build. It runs in your accounts and keeps working if you stop paying us. You pay your own software costs, and we tell you what they are before we start. A person approves the outputs that matter before anything is published, and nothing goes out without your team's approval.
 
 Automation is priced apart from our website and marketing services. The two are not added together.
 
-## The website comes first for most companies
+## Get found first
 
-H2: If buyers cannot find you yet, start with the website
+H2: If people cannot find you yet, start with getting found
 
-Automation saves hours once inquiries are coming in. If buyers and AI assistants cannot find you yet, start with the website and the free AI visibility snapshot.
+Automation saves hours once inquiries are coming in. If investors, partners and buyers cannot find you yet, start with a Findability Build: $4,995, one time, not a monthly retainer. Your money belongs in the lab.
 
-Buttons: See the $4,999 website · Get your free AI visibility snapshot
+Buttons: Start with a search · See every price
 
 ## Questions
 
@@ -178,6 +178,6 @@ H2: Tell us one repetitive task you want to hand off
 
 Send us the task and how often your team does it. We will reply and tell you whether it can be automated and what a person still needs to check. The reply includes a fixed quote.
 
-Buttons: Tell us the task you would hand off · See the $4,999 website
+Buttons: Tell us the task you would hand off · See every price
 
-Closing line: You do the science, and software does the repetitive work.
+Closing line: Your scientists belong in the lab. Software does the repetitive work.

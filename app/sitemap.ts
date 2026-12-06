@@ -1,10 +1,9 @@
 import type { MetadataRoute } from "next";
-import { paperbrief } from "@/content/paperbrief";
-import { visibility } from "@/content/visibility";
 import { site } from "@/lib/site";
 import { copyPages } from "@/lib/sitecopy";
 
-// The rewrite's sitemap: every page drafted in content/site-copy, plus the two free tools.
+// The sitemap: every page drafted in content/site-copy. PaperBrief and the snapshot keep working for existing
+// users but are no longer promoted, so they are not listed (2026-12-06).
 // Older routes are held back by middleware on this branch, so they are not listed. When a legacy
 // section is brought back at launch, add its collection here again (git history has the old list).
 // lastmod is the date the copy last changed, not the build time. Google ignores a lastmod that moves on
@@ -16,7 +15,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date(site.copyUpdated);
   return [
     ...copyPages().map((p) => ({ url: `${site.url}${p.path === "/" ? "" : p.path}`, lastModified })),
-    { url: `${site.url}${visibility.path}`, lastModified },
-    { url: `${site.url}${paperbrief.path}`, lastModified },
   ];
 }

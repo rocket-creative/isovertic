@@ -1,6 +1,6 @@
 # Education page: AI training for local small businesses
 
-Note for George and Kristen: this page was added November 27, 2026 at George's request, so that Isovertic shows a real education offer for local businesses. It supports the OpenAI OpenWorks nomination and partner sign up. OpenWorks is not named on the page and no tie to OpenAI is claimed, because there is none yet. Three things on this page are proposed and need George's yes before it is published: the free first session, the free monthly workshop, and the towns we travel to. No prices are printed. No past workshops, client counts, or results are claimed, because none have been checked. Kristen has not read the wording.
+Note for George and Kristen: rewritten December 6, 2026 to fit the new campaign. First added November 27, 2026 at George's request, so that Isovertic shows a real education offer for local businesses. It supports the OpenAI OpenWorks nomination and partner sign up. OpenWorks is not named on the page and no tie to OpenAI is claimed, because there is none yet. Three things on this page are proposed and need George's yes before it is published: the free first session, the free monthly workshop, and the towns we travel to. No prices are printed. No past workshops, client counts, or results are claimed, because none have been checked. Kristen has not read the wording.
 
 ---
 
@@ -15,7 +15,7 @@ Primary query: AI training for small business Long Island. Secondary: ChatGPT tr
 
 Eyebrow: AI training for local small businesses
 
-H1: AI training for small businesses, taught in person on your own work
+H1: AI can write the email. AI can draft the quote. We teach your team to use it.
 
 Subhead:
 You have heard that AI can save your business time. Nobody has shown you how, on the work you do every day. We sit down with you and your staff and teach you to use ChatGPT and tools like it on your own emails, quotes, schedules, and paperwork. You need no technical background.
@@ -68,11 +68,11 @@ Link: Book a free first session
 
 ## Who teaches
 
-H2: Taught by people who use these tools on client work every week
+H2: Scientists and engineers who use these tools on client work every week
 
-George Stoff has built software for more than 30 years. He builds AI tools for our clients and uses them in his own work every day. He teaches what works in a real business and says so when a tool does not earn its keep.
+George Stoff has built software for more than 30 years, and he and his team of engineers build AI tools for our clients and use them every day. He teaches what works in a real business and says so when a tool does not earn its keep.
 
-Kristen Coughlin trained as a molecular biologist. She checks facts for a living. She teaches the part most courses skip, which is how to tell when the AI is wrong.
+Kristen Coughlin trained as a molecular biologist, and she and her team of scientists teach the part most courses skip: how to tell when the AI is wrong, and what to check before you send it.
 
 Isovertic is based on Long Island, New York. You will learn from us directly, not from a contractor reading slides.
 
@@ -102,7 +102,7 @@ H2: The first session is free
 
 The first one on one session is free. The monthly community workshop is free too. For a team session at your business, we quote a fixed price in writing before we come.
 
-We do not sell software in these sessions. Most of what we teach works on the free version of ChatGPT. If a paid plan would help you, we tell you which one and what it costs. You buy it yourself.
+Your money belongs in your business, so we do not sell software in these sessions. Most of what we teach works on the free version of ChatGPT. If a paid plan would help you, we tell you which one and what it costs. You buy it yourself.
 
 Button: Book a free first session
 
