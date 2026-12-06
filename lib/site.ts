@@ -2,10 +2,10 @@ export const site = {
   name: "Isovertic",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://isovertic.com",
   description:
-    "Isovertic is the AI visibility agency for life science companies. We get you found on Google and recommended by AI. A website is $4,999, a catalog site starts at $9,999, and every price is published.",
+    "Isovertic gets life science researchers, spinouts and product teams found when investors, collaborators and buyers look them up. Scientists on the words, engineers on the build. One fee from $4,995, not a monthly retainer.",
   locality: "Long Island, New York",
   // The date the page copy last changed. Used by the sitemap and by each page's structured data.
-  copyUpdated: "2026-12-01",
+  copyUpdated: "2026-12-06",
   founder: "George Stoff",
   linkedin: "https://www.linkedin.com/in/george-stoff-b1826971",
   entity: "ISOVERTIC is an assumed name of Rocket Creative LLC.",

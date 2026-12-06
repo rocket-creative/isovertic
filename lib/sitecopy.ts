@@ -70,7 +70,7 @@ const LINKS: [RegExp, string][] = [
   [/^search and publishing$/i, "/life-science-seo"],
   [/^ai search optimization$/i, "/ai-search-optimization-life-sciences"],
   [/editorial standard/i, "/field-notes/editorial-standard"],
-  [/more about (kristen|george)/i, "/about"],
+  [/more about (kristen|george)|^meet the team$/i, "/about"],
   [/^see ai training/i, "/ai-training-for-small-business"],
 ];
 

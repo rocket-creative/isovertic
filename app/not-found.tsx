@@ -10,7 +10,7 @@ export default function NotFound() {
       <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.55] text-ink-soft sm:text-[17px]">The address does not exist, or it moved when we rebuilt. Everything worth finding is one level up.</p>
       <div className="mt-8 flex flex-wrap gap-8">
         <Link href="/" className="btn btn-solid">Back to the start</Link>
-        <Link href="/ai-visibility-snapshot" className="cta-link">Get the free snapshot <Arrow /></Link>
+        <Link href="/contact" className="cta-link">Start with a search <Arrow /></Link>
       </div>
       <div className="iso-mark mt-8 max-w-[420px]" aria-hidden="true" />
     </HeroFrame>
