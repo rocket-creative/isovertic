@@ -35,6 +35,23 @@ export const footerCols = [
     ],
   },
   {
+    h: "Guides",
+    items: [
+      ["All guides", "/guides"],
+      ["Biotech startup website", "/guides/biotech-startup-website"],
+      ["Stealth biotech website", "/guides/stealth-biotech-website"],
+      ["Explain your science to investors", "/guides/explain-your-science-to-investors"],
+      ["Medical device startup website", "/guides/medical-device-startup-website"],
+      ["Lab website or company website", "/guides/lab-website"],
+      ["PitchBook and Crunchbase profile", "/guides/pitchbook-crunchbase-profile"],
+      ["What investors find on Google", "/guides/what-investors-find-when-they-google-your-startup"],
+      ["Found in ChatGPT", "/guides/biotech-found-in-chatgpt"],
+      ["SBIR and STTR website funds", "/guides/sbir-sttr-website"],
+      ["Check a biotech startup", "/guides/check-a-biotech-startup-before-investing"],
+      ["For tech transfer offices", "/guides/university-spinout-support"],
+    ],
+  },
+  {
     h: "More",
     items: [
       ["AI automation", "/life-science-ai-automation"],
