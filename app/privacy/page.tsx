@@ -1,4 +1,5 @@
 import { PageHero, Section } from "@/components/sections/Shell";
+import { CTABand } from "@/components/sections/CTABand";
 import { RevealBlock } from "@/components/ui/RevealBlock";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbLd } from "@/lib/schema";
@@ -26,6 +27,7 @@ export default function Privacy() {
           ))}
         </div>
       </Section>
+      <CTABand />
     </>
   );
 }
