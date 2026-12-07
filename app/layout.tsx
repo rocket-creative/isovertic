@@ -5,6 +5,7 @@ import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
 import { MobileCTABar } from "@/components/sections/MobileCTABar";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { SceneMotion } from "@/components/ui/SceneMotion";
 import { agencyLd, personLd, websiteLd } from "@/lib/schema";
 import { people } from "@/content/people";
 import { llms, publishedOffers } from "@/content/site-nav";
@@ -46,7 +47,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main id="main">{children}</main>
         <Footer />
-        
+        <MobileCTABar />
+        <SceneMotion />
       </body>
     </html>
   );

@@ -320,6 +320,28 @@ textarea.field { min-height: 96px; resize: vertical; }
     @keyframes hero-drift { from { transform: translateY(0); } to { transform: translateY(90px); } }
   }
 }
+/* Explainer motion (components/ui/SceneMotion.tsx). Each beat arrives in reading order, one step apart:
+   headlines wipe in from the left, text rises, list items and table rows slide in, media settles into
+   place, and bold phrases get a navy underline sweep once their line has landed. The classes are only
+   added in the browser with motion allowed, so nothing is ever hidden from crawlers or reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .beat { opacity: 0; transform: translateY(22px); transition: opacity 650ms var(--ease-out-soft) var(--beat-delay, 0ms), transform 650ms var(--ease-out-soft) var(--beat-delay, 0ms); }
+  .beat-in { opacity: 1; transform: none; }
+  /* Headlines slide in from the left and draw a short navy rule under themselves. (Not a clip-path wipe:
+     a fully clipped element never registers as on screen, so it would never play.) */
+  :is(h2, h3).beat { transform: translateX(-28px); }
+  :is(h2, h3).beat-in { transform: none; }
+  h2.beat { background: linear-gradient(var(--color-navy), var(--color-navy)) left bottom / 0 3px no-repeat; padding-bottom: 10px; transition: opacity 650ms var(--ease-out-soft) var(--beat-delay, 0ms), transform 650ms var(--ease-out-soft) var(--beat-delay, 0ms), background-size 800ms var(--ease-out-soft) calc(var(--beat-delay, 0ms) + 300ms); }
+  h2.beat-in { background-size: 56px 3px; }
+  :is(li, tr).beat { transform: translateX(-18px); }
+  :is(li, tr).beat-in { transform: none; }
+  :is(figure, .copy-card, .link-card, details).beat { transform: translateY(18px) scale(0.97); }
+  :is(figure, .copy-card, .link-card, details).beat-in { transform: none; }
+  /* A soft highlighter band, not an underline, so bold phrases never read as links. */
+  .beat strong { background: linear-gradient(color-mix(in srgb, var(--color-signal) 22%, transparent), color-mix(in srgb, var(--color-signal) 22%, transparent)) left 85% / 0% 0.45em no-repeat; transition: background-size 700ms var(--ease-out-soft) calc(var(--beat-delay, 0ms) + 450ms); }
+  .beat-in strong { background-size: 100% 0.45em; }
+}
+
 .hero-emphasis { font-weight: 760; font-stretch: 125%; font-size: 1.5em; color: var(--color-ink-soft); }
 .hero-ch { font-weight: inherit; }
 .hero-glow-spot {

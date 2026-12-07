@@ -8,7 +8,7 @@ export function FAQ({ faqs }: { faqs: { q: string; a: string }[] }) {
       {faqs.map((f, i) => {
         const isOpen = open === i;
         return (
-          <div key={i} className={`border-b border-rule ${isOpen ? "faq-open" : ""}`}>
+          <div key={i} className={`faq-item border-b border-rule ${isOpen ? "faq-open" : ""}`}>
             <button
               className="flex min-h-[56px] w-full items-center justify-between gap-5 py-4 text-left"
               aria-expanded={isOpen}

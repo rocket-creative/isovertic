@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { ImageSlot } from "@/components/ui/ImageSlot";
 import { RevealBlock } from "@/components/ui/RevealBlock";
+import { AutoVideo } from "@/components/ui/AutoVideo";
 
 // A screen recording or a talk from content/site-copy. Plays the file in public/ when it exists;
 // until then it holds the place with the caption as its brief, like an image slot.
@@ -18,20 +19,24 @@ const captionsFor = (src: string) => {
   return src.startsWith("/") && exists(p) ? p : undefined;
 };
 
+// Silent videos (every stage video, for now) play on their own while on screen, muted and looping, like a
+// moving illustration. A video with sound waits for the reader to press play.
 function Player({ src, caption, tall, sound, className }: { src: string; caption: string; tall?: boolean; sound?: boolean; className?: string }) {
+  const Tag = sound ? "video" : AutoVideo;
   return (
-    <video
+    <Tag
       src={src}
       poster={posterFor(src)}
       controls
       playsInline
       muted={!sound}
-      preload="metadata"
+      loop={!sound}
+      preload={sound ? "metadata" : "none"}
       className={`block w-full rounded-[2px] border border-rule bg-ink object-contain ${tall ? "aspect-[9/16] max-w-[420px]" : "aspect-video"} ${className ?? ""}`}
       aria-label={caption}
     >
       {captionsFor(src) && <track kind="captions" src={captionsFor(src)} srcLang="en" label="English" default={!!sound} />}
-    </video>
+    </Tag>
   );
 }
 

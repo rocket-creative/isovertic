@@ -364,7 +364,7 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
         );
         const section = (
           <Section key={s.id + i} label={navy ? undefined : sectionLabel(s.title)} tone={navy ? "navy" : i % 2 ? "bright" : "paper"} deferred={false}>
-            <div id={s.id} className="scroll-mt-32 [&>*:first-child]:mt-0">
+            <div id={s.id} data-scene className="scroll-mt-32 [&>*:first-child]:mt-0">
               {s.h2 && (
                 <RevealBlock>
                   <h2 className="font-display text-h2 font-medium">{s.h2}</h2>
@@ -392,7 +392,7 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
         return (
           <React.Fragment key={s.id + i}>
             <Section label={related.label} tone={i % 2 ? "bright" : "paper"} deferred={false}>
-              <nav aria-label={related.heading}>
+              <nav aria-label={related.heading} data-scene>
                 <h2 className="font-display text-h3 font-medium">{related.heading}</h2>
                 <ul className="mt-6 grid gap-x-10 gap-y-1 sm:grid-cols-2 lg:grid-cols-3">
                   {links.map(([label, href]) => (
