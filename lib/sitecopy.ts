@@ -39,6 +39,8 @@ export type CopyPage = {
   lead: string[];
   buttons: CopyLink[];
   trust?: string;
+  // The day the page was first published, from a "Published:" line under the URL.
+  published?: string;
   sections: CopySection[];
   // Shown in place of the form once it has been sent.
   thanks?: { h1?: string; blocks: CopyBlock[] };
@@ -72,6 +74,9 @@ const LINKS: [RegExp, string][] = [
   [/editorial standard/i, "/field-notes/editorial-standard"],
   [/more about (kristen|george)|^meet the team$/i, "/about"],
   [/^see ai training/i, "/ai-training-for-small-business"],
+  [/^read the study$|startup website study/i, "/biotech-startup-website-study"],
+  [/ingenious case study/i, "/ingenious-case-study"],
+  [/website check/i, "/website-check"],
 ];
 
 type Raw = { name: string; body: string; file: string };
@@ -281,7 +286,8 @@ function build(): CopyPage[] {
     if (!url) continue;
     const title = r.body.match(/^Title tag:\s*(.+)$/m)?.[1].trim() ?? r.name;
     const description = r.body.match(/^Meta description:\s*(.+)$/m)?.[1].trim() ?? "";
-    const page: CopyPage = { name: r.name, path: url, title, description, h1: r.name, lead: [], buttons: [], sections: [] };
+    const published = r.body.match(/^Published:\s*(\d{4}-\d{2}-\d{2})/m)?.[1];
+    const page: CopyPage = { name: r.name, path: url, title, description, h1: r.name, lead: [], buttons: [], sections: [], published };
     for (const s of splitSections(r.body)) {
       if (SKIP_SECTIONS.test(s.title)) {
         page.thanks = { h1: s.text.match(/^H1:\s*(.+)$/m)?.[1].trim(), blocks: parseBlocks(s.text.replace(/^H1:.*$/m, "")).blocks };
@@ -323,6 +329,9 @@ function build(): CopyPage[] {
 }
 
 /** Title, description, canonical, and share card for a page, all from its copy. Every route uses this. */
+// The per page share image built by app/og/[file]/route.tsx.
+export const ogFile = (path: string) => `${path === "/" ? "home" : path.slice(1).replace(/\//g, "__")}.png`;
+
 export function copyMetadata(p: string): Metadata {
   const page = copyPage(p);
   const share = { title: page.title.split(" | ")[0], description: page.description };
@@ -330,8 +339,8 @@ export function copyMetadata(p: string): Metadata {
     title: { absolute: page.title },
     description: page.description,
     alternates: { canonical: page.path },
-    openGraph: { ...share, url: page.path, type: "website", siteName: site.name, images: [site.images.og] },
-    twitter: { card: "summary_large_image", ...share, images: [site.images.og.url] },
+    openGraph: { ...share, url: page.path, type: "website", siteName: site.name, images: [{ url: `/og/${ogFile(page.path)}`, width: 1200, height: 630, alt: page.h1 }] },
+    twitter: { card: "summary_large_image", ...share, images: [`/og/${ogFile(page.path)}`] },
   };
 }
 

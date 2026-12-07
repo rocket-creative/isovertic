@@ -39,6 +39,16 @@ H2: For diagnostics, research tools, contract research and digital health teams
 - **What a research tools company website needs.** Product pages scientists find by target, species and application. Link: Research tools company website
 - **What a contract research organization website needs.** What a sponsor looks for before the shortlist. Link: Contract research organization website
 - **What a digital health startup website needs.** Who you help, the evidence, the data and the status. Link: Digital health startup website
+- **What a CDMO website needs.** Capabilities, scale, quality systems and a person. Link: CDMO website
+- **What a lab equipment company website needs.** Specs, proof and a fast route to a quote. Link: Lab equipment company website
+
+## Comparisons
+
+H2: Before you hire anyone
+
+- **Agency retainer or one fee?** What $36,000 a year buys, and when a retainer is worth it. Link: Retainer or one fee
+- **Agency, freelancer or do it yourself?** Who writes the science, and what investors and AI assistants see. Link: Agency freelancer or DIY
+- **Free website check.** Seventeen checks on your own site, in about ten seconds. Link: Website check
 
 ## How people find you
 

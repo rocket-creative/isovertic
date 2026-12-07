@@ -109,6 +109,18 @@ In searches we recorded in November 2026, ingenious targeting laboratory was the
 Image: /images/proof/genetargeting-home.jpg | The ingenious targeting laboratory home page at genetargeting.com, recorded November 2026.
 Image: /images/proof/il6-knockout-google-ai-listed-first.jpg | Google AI Mode answering where to buy an IL6 conditional knockout mouse, recorded November 2026. ingenious targeting laboratory is listed first under commercial suppliers.
 
+Link: Read the ingenious case study
+
+## The study
+
+H2: We checked 100 biotech startup websites
+
+In December 2026 we ran seventeen checks on the home pages of 100 US biotech startups that raised money in 2025 and 2026. 57% gave search engines no organization data. 32% had a page title that was only the company name. Only 8 of the 98 sites that answered passed every check.
+
+Run the same seventeen checks on your own site, free, in about ten seconds.
+
+Button: Free website check · Read the study
+
 ## How it works
 
 H2: Find. Verify. Reach out.
@@ -892,8 +904,10 @@ Button: Start with a search
 
 URL: /about
 Title tag: Our Team: Scientists and Engineers | Isovertic
-Meta description: Isovertic is led by Kristen Coughlin and her team of scientists and George Stoff and his team of engineers. Scientists on the words, engineers on the build.
-Primary query: Isovertic. Secondary: life science marketing team, science marketing agency.
+Meta description: Isovertic is a new life science agency led by Kristen Coughlin, a molecular biologist, and George Stoff, an engineer and designer. Scientists on the words.
+Primary query: Isovertic. Secondary: life science marketing team, science marketing agency, Isovertic founders.
+
+Note for George and Kristen: the stories below use only facts already on the site. Add a date, a number or a moment to each and they get stronger: the year Kristen moved from the bench to sales, the first product George built and sold, a portrait of Kristen.
 
 ## Hero
 
@@ -902,28 +916,45 @@ Eyebrow: Team
 H1: Scientists on the words. Engineers on the build.
 
 Subhead:
-Kristen Coughlin leads our team of scientists. George Stoff leads our team of engineers. They lead every engagement themselves, and you talk to them, not to an account manager.
+Isovertic is new, and we say so. Kristen Coughlin leads our team of scientists. George Stoff leads our team of engineers. They lead every engagement themselves, and you talk to them, not to an account manager.
 
 Primary button: See what people find about your work
 Secondary button: See every price
 
 ## The scientists
 
-H2: Kristen Coughlin and our scientists
+H2: Kristen Coughlin: from the bench to the buyer
 
 Image: Portrait photo of Kristen Coughlin, head and shoulders, plain background.
 
-Kristen trained as a molecular biologist and spent ten years in translational research sales. She knows how a scientist reads a page and how a buyer reads the same page.
+Kristen trained as a molecular biologist, with graduate laboratory work at Stony Brook University. Then she moved to the other side of the table. For more than ten years she sold translational research products, including years at ingenious targeting laboratory, which builds custom mouse models for researchers. Her job was to understand what a scientist needed before the scientist finished explaining it, and to say it back in words a purchasing office would approve.
 
-Kristen and her team shape the language so a business reader and another scientist both understand it, and oversee the final wording so it matches what you publish. Your own team approves every word before anything goes public.
+After that she ran institutional operations at the Yale School of Medicine, where she saw how a research institution decides who to work with: by looking you up.
+
+That is the job she does here. Kristen and her team of scientists shape the language so an investor and another scientist can both follow it, and oversee the final wording so it matches what you publish. Your own team approves every word before anything goes public.
+
+Small print: Kristen previously worked at ingenious targeting laboratory, now an Isovertic client. She steps out of account decisions where a conflict is possible.
 
 ## The engineers
 
-H2: George Stoff and our engineers
+H2: George Stoff: entrepreneur, designer, coder, engineer
 
 Image: /images/people/george-stoff.webp | Portrait of George Stoff.
 
-George has built software for more than 30 years. He and his team build the pages, the structure and the automation that carry the work, keep the site secure, and make sure the next step works on the device people are holding.
+George has built software for more than 30 years, and for most of them he has also run his own company. He is the person who designs the page, writes the code that runs it, and then answers for whether it brought in business, because it was his business. He founded Rocket Creative, the company behind Isovertic, and has run go to market work for healthcare, pharma, biotech, medical device and life science companies.
+
+Most agencies split those jobs between a designer, a developer and an account manager who never meet. George does all three on the same page, and his team of engineers builds to the standard he set: fast, readable by Google and AI assistants, secure, and working on the phone in your visitor's hand.
+
+## Why a new agency
+
+H2: New, small, and built to be faster and cheaper
+
+We are a startup, and that is the point. We are not paying for a building full of account managers, so we charge one fee instead of a retainer. We use AI for the production work, so most of our builds go live in a few weeks. And we publish our prices, which most agencies in this field do not.
+
+What we do not have yet is a long list of clients. So we show our work instead: our lead client, ingenious targeting laboratory, and a study of 100 biotech startup websites anyone can read.
+
+Link: Read the ingenious case study
+Link: Read the study
 
 ## Why both
 

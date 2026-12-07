@@ -178,6 +178,7 @@ Button: Start with a search
 # BIOTECH WEBSITE COST
 
 URL: /guides/biotech-website-cost
+Published: 2026-12-07
 Title tag: How Much Does a Biotech Website Cost? | Isovertic
 Meta description: A biotech website from Isovertic costs $4,995 once for up to 15 pages, or $8,995 for up to 40. What drives the price, and what a retainer costs over a year.
 Primary query: how much does a biotech website cost. Secondary: biotech website cost, life science website cost, medical device website cost, biotech website price.
@@ -256,6 +257,7 @@ Button: Start with a search
 # DIAGNOSTICS STARTUP WEBSITE
 
 URL: /guides/diagnostics-startup-website
+Published: 2026-12-07
 Title tag: Diagnostics Startup Website: What to Say and When | Isovertic
 Meta description: A diagnostics startup website has to say what the test measures, for whom, and under which status, and nothing beyond it. Built for $4,995 once.
 Primary query: diagnostics startup website. Secondary: diagnostics company website, in vitro diagnostics website, research use only website wording, diagnostic test company marketing.
@@ -324,6 +326,7 @@ Button: Start with a search
 # RESEARCH TOOLS COMPANY WEBSITE
 
 URL: /guides/research-tools-company-website
+Published: 2026-12-07
 Title tag: Research Tools and Reagent Company Website Guide | Isovertic
 Meta description: Scientists search reagents by target, species, application and citation. A research tools website needs a page for each, built from your catalog data.
 Primary query: research tools company website. Secondary: reagent company website, antibody company website, research model company website, life science product pages.
@@ -392,6 +395,7 @@ Button: Start with a search
 # CONTRACT RESEARCH ORGANIZATION WEBSITE
 
 URL: /guides/contract-research-organization-website
+Published: 2026-12-07
 Title tag: Contract Research Organization (CRO) Website Guide | Isovertic
 Meta description: Sponsors search a contract research organization by service, model and therapeutic area. What a CRO website needs to win the shortlist, and what it costs.
 Primary query: contract research organization website. Secondary: CRO website design, preclinical CRO website, CRO marketing, contract research organization marketing.
@@ -460,6 +464,7 @@ Button: Start with a search
 # DIGITAL HEALTH STARTUP WEBSITE
 
 URL: /guides/digital-health-startup-website
+Published: 2026-12-07
 Title tag: Digital Health Startup Website: What to Publish | Isovertic
 Meta description: A digital health startup website has to say who it helps, what the evidence shows, how patient data is handled and its regulatory status. Built for $4,995 once.
 Primary query: digital health startup website. Secondary: digital health website design, health tech startup website, software as a medical device website, digital health marketing.
@@ -528,6 +533,7 @@ Button: Start with a search
 # GOOGLE AI OVERVIEWS
 
 URL: /guides/google-ai-overviews
+Published: 2026-12-07
 Title tag: How to Show Up in Google AI Overviews: Biotech Guide | Isovertic
 Meta description: Google says pages that show up in AI Overviews follow the same rules as Search. No special file or markup. What that means for a biotech or life science site.
 Primary query: how to show up in Google AI Overviews. Secondary: AI Overviews biotech, Google AI Mode, AI search optimization life science, get cited in AI Overviews.
@@ -602,6 +608,7 @@ Button: Start with a search
 # GOOGLE KNOWLEDGE PANEL
 
 URL: /guides/google-knowledge-panel-for-a-company
+Published: 2026-12-07
 Title tag: How to Get a Google Knowledge Panel for Your Company | Isovertic
 Meta description: Google decides who gets a knowledge panel. You can make your company easier to recognize, claim the panel when it appears and suggest changes.
 Primary query: how to get a Google knowledge panel for a company. Secondary: knowledge panel biotech, claim Google knowledge panel, company knowledge panel, Google Business Profile for a startup.
@@ -669,6 +676,7 @@ Button: Start with a search
 # RESEARCHER ONLINE PROFILE
 
 URL: /guides/researcher-online-profile
+Published: 2026-12-07
 Title tag: Google Scholar, ORCID and Lab Pages: Get Found | Isovertic
 Meta description: When someone looks up a scientist, they find Google Scholar, ORCID and the lab page. How to set up each one so they agree and lead to the right person.
 Primary query: researcher online profile. Secondary: Google Scholar profile, ORCID profile, how to make a researcher profile, scientist online presence.

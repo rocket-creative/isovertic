@@ -1,0 +1,26 @@
+{
+ "path": "/biotech-startup-website-study",
+ "checkedAt": "2026-12-07",
+ "checked": 98,
+ "medianScore": 14.5,
+ "perfect": 8,
+ "pass": {
+  "loads": 100,
+  "https": 100,
+  "title": 68,
+  "description": 72,
+  "h1": 81,
+  "text": 89,
+  "org": 43,
+  "profiles": 74,
+  "team": 90,
+  "contact": 80,
+  "dated": 82,
+  "aiCrawlers": 98,
+  "sitemap": 83,
+  "mobile": 85,
+  "canonical": 78,
+  "share": 71,
+  "fast": 100
+ }
+}

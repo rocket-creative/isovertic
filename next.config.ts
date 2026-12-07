@@ -29,6 +29,21 @@ const nextConfig: NextConfig = {
   // URL (contact) stream them into <body> after the content, where crawlers that do not run JavaScript,
   // including most AI search crawlers, first meet the logo's SVG <title> instead.
   htmlLimitedBots: /.*/,
+  // Standard protections every page sends. No Content Security Policy yet: the pages use inline JSON-LD and
+  // Next's inline bootstrap scripts, so a policy needs nonces first.
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), interest-cohort=()" },
+        ],
+      },
+    ];
+  },
   async redirects() {
     return [
       // Staging and www hosts redirect to the canonical apex so every URL Google sees matches its canonical tag.

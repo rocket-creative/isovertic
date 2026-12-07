@@ -253,10 +253,13 @@ function sectionLabel(title: string): string | undefined {
 }
 
 // Pages that describe the company or take a message. Every other page describes a service.
-const NOT_A_SERVICE = new Set(["/", "/about", "/contact", "/pricing", "/guides"]);
+const NOT_A_SERVICE = new Set(["/", "/about", "/contact", "/pricing", "/guides", "/website-check", "/how-we-use-ai"]);
 // A guide is an article people read to answer a question, not a service we sell, so it carries Article
 // structured data with an author, a publisher and dates instead of Service.
-const isGuide = (p: string) => p.startsWith("/guides/");
+// Original research pages read like a guide: an article with a byline and dates, not a service.
+const STUDIES = new Set(["/biotech-startup-website-study", "/ingenious-case-study"]);
+const isGuide = (p: string) => p.startsWith("/guides/") || STUDIES.has(p);
+const longDate = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 const GUIDES_PUBLISHED = "2026-12-06";
 // Services sold in person on Long Island, not nationally.
 const LOCAL_SERVICES = new Set(["/ai-training-for-small-business"]);
@@ -286,7 +289,7 @@ function relatedLinks(path: string): (readonly [string, string])[] {
   return [...siblings, ...always].filter(([, href]) => (seen.has(href) ? false : (seen.add(href), true)));
 }
 
-export function CopyPageView({ path, sent, problem }: { path: string; sent?: boolean; problem?: "error" | "failed" }) {
+export function CopyPageView({ path, sent, problem, tool }: { path: string; sent?: boolean; problem?: "error" | "failed"; tool?: React.ReactNode }) {
   const page = copyPage(path);
   const notice = problem ? contactForm[problem] : "";
   if (sent && page.thanks) {
@@ -323,7 +326,7 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
       {faqs.length > 0 && <JsonLd data={faqLd(faqs)} />}
       {path !== "/" && <JsonLd data={breadcrumbLd(crumbs(path, page.h1))} />}
       {isGuide(path) ? (
-        <JsonLd data={resourceLd({ headline: page.h1, description: page.description, path, datePublished: GUIDES_PUBLISHED, dateModified: site.copyUpdated, section: "Guides" })} />
+        <JsonLd data={resourceLd({ headline: page.h1, description: page.description, path, datePublished: page.published ?? GUIDES_PUBLISHED, dateModified: site.copyUpdated, section: path.includes("case-study") ? "Case studies" : STUDIES.has(path) ? "Research" : "Guides" })} />
       ) : (
         !NOT_A_SERVICE.has(path) && <JsonLd data={serviceLd(name, page.description, path, LOCAL_SERVICES.has(path) ? LONG_ISLAND : undefined)} />
       )}
@@ -338,6 +341,18 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
         aside={design ? <HeroExplainer cards={design.cards} /> : undefined}
         cta={page.buttons.length > 0 ? <Buttons links={page.buttons} /> : undefined}
       />
+      {tool}
+      {isGuide(path) && (
+        <div className="border-b border-rule bg-paper">
+          <p className="mx-auto max-w-[1440px] gutter py-4 text-[13px] leading-relaxed text-ink-soft">
+            By <Link href="/about" className="underline underline-offset-4 hover:text-navy">George Stoff</Link>, founder. Words shaped by Kristen Coughlin&apos;s team of scientists.
+            {" "}Published <time dateTime={page.published ?? GUIDES_PUBLISHED}>{longDate(page.published ?? GUIDES_PUBLISHED)}</time>
+            {(page.published ?? GUIDES_PUBLISHED) !== site.copyUpdated && (
+              <>. Updated <time dateTime={site.copyUpdated}>{longDate(site.copyUpdated)}</time></>
+            )}.
+          </p>
+        </div>
+      )}
       {introRest.length > 0 && (
         <section className="border-b border-rule bg-bright">
           <div className="mx-auto max-w-[1440px] gutter py-10 lg:py-12">
