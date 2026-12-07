@@ -6,7 +6,7 @@ import { PageHero, Section } from "@/components/sections/Shell";
 import { FAQ } from "@/components/ui/FAQ";
 import { Arrow } from "@/components/ui/Arrow";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { breadcrumbLd, faqLd, offersLd, serviceLd, webPageLd } from "@/lib/schema";
+import { breadcrumbLd, faqLd, offersLd, resourceLd, serviceLd, webPageLd } from "@/lib/schema";
 import { site } from "@/lib/site";
 import { copyPage, fieldId, type CopyBlock, type CopyLink } from "@/lib/sitecopy";
 import { sendContact } from "@/app/contact/actions";
@@ -253,7 +253,11 @@ function sectionLabel(title: string): string | undefined {
 }
 
 // Pages that describe the company or take a message. Every other page describes a service.
-const NOT_A_SERVICE = new Set(["/", "/about", "/contact", "/pricing"]);
+const NOT_A_SERVICE = new Set(["/", "/about", "/contact", "/pricing", "/guides"]);
+// A guide is an article people read to answer a question, not a service we sell, so it carries Article
+// structured data with an author, a publisher and dates instead of Service.
+const isGuide = (p: string) => p.startsWith("/guides/");
+const GUIDES_PUBLISHED = "2026-12-06";
 
 // Sibling pages from the same footer column, then the two pages every visitor may want next.
 function relatedLinks(path: string): (readonly [string, string])[] {
@@ -302,9 +306,13 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
       <JsonLd data={webPageLd({ name, description: page.description, path, dateModified: site.copyUpdated })} />
       {faqs.length > 0 && <JsonLd data={faqLd(faqs)} />}
       {path !== "/" && <JsonLd data={breadcrumbLd([{ name: "Home", path: "/" }, { name, path }])} />}
-      {!NOT_A_SERVICE.has(path) && <JsonLd data={serviceLd(name, page.description, path)} />}
+      {isGuide(path) ? (
+        <JsonLd data={resourceLd({ headline: page.h1, description: page.description, path, datePublished: GUIDES_PUBLISHED, dateModified: site.copyUpdated, section: "Guides" })} />
+      ) : (
+        !NOT_A_SERVICE.has(path) && <JsonLd data={serviceLd(name, page.description, path)} />
+      )}
       {(path === "/" || path === "/pricing") && (
-        <JsonLd data={offersLd(name, publishedOffers.map((o) => ({ name: o.name, price: o.price })), path)} />
+        <JsonLd data={offersLd(name, [...publishedOffers], path)} />
       )}
       <PageHero
         eyebrow={page.eyebrow}

@@ -8,7 +8,7 @@ Note for George and Kristen: rewritten December 6, 2026 to fit the new campaign 
 
 URL: /life-science-ai-automation
 Title tag: AI Automation Agency for Life Science Companies | Isovertic
-Meta description: AI automation for life science teams. We track publications, answer quote requests and build catalog pages. Engineers build it, a person approves what matters. Fixed quote first.
+Meta description: AI automation for life science teams. We track publications, answer quote requests and build catalog pages. A person approves what matters. Fixed quote first.
 Primary query: AI automation for life science companies. Secondary: workflow automation biotech, AI automation agency life science, automate publication tracking, automate quote requests.
 
 ## Hero

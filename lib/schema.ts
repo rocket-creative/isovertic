@@ -3,7 +3,8 @@ import { people, type Person } from "@/content/people";
 
 const orgId = `${site.url}/#org`;
 const personId = `${site.url}/#george`;
-const PRICE_CURRENT = "2026-09-14";
+// The date the current prices took effect ($4,995 and $8,995 one time, care plans from $50 a month).
+const PRICE_CURRENT = "2026-12-06";
 
 function imageLd(which: "og" | "logo") {
   const img = site.images[which];
@@ -161,7 +162,9 @@ export function breadcrumbLd(items: { name: string; path: string }[]) {
   };
 }
 
-export function offersLd(name: string, offers: { name: string; price: number }[], path: string) {
+// Only an offer with a unit (the care plans) is priced per month. The builds are one time fees, and
+// marking them monthly would tell search engines and AI tools the opposite of what the page says.
+export function offersLd(name: string, offers: { name: string; price: number; unit?: string }[], path: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -175,14 +178,19 @@ export function offersLd(name: string, offers: { name: string; price: number }[]
       priceCurrency: "USD",
       url: `${site.url}${path}`,
       validFrom: PRICE_CURRENT,
-      priceSpecification: {
-        "@type": "UnitPriceSpecification",
-        price: o.price,
-        priceCurrency: "USD",
-        unitCode: "MON",
-        unitText: "month",
-        validFrom: PRICE_CURRENT,
-      },
+      ...(o.unit
+        ? {
+            description: `$${o.price.toLocaleString("en-US")} ${o.unit}`,
+            priceSpecification: {
+              "@type": "UnitPriceSpecification",
+              price: o.price,
+              priceCurrency: "USD",
+              unitCode: "MON",
+              unitText: "month",
+              validFrom: PRICE_CURRENT,
+            },
+          }
+        : {}),
     })),
   };
 }

@@ -6,7 +6,7 @@
 
 URL: /
 Title tag: Get Found by Investors, Partners and Buyers | Isovertic
-Meta description: When an investor, a collaborator or a buyer looks up your research, Isovertic makes sure they find it, understand it and reach you. One fee from $4,995, not a retainer.
+Meta description: When an investor, a collaborator or a buyer looks up your research, they find it, understand it and reach you. One fee from $4,995, not a retainer.
 Primary query: get found by investors life science. Secondary: life science research visibility, biotech startup website, spinout website, life science marketing agency.
 
 ## Hero
@@ -198,8 +198,8 @@ Button: Start with a search
 # STAGES
 
 URL: /stages
-Title tag: Seven Stages of a Life Science Project, and Who Checks | Isovertic
-Meta description: From the first question to selling a product, what people check about your research changes at each stage. See what a stranger finds at yours, and what we connect.
+Title tag: The Seven Stages of a Life Science Project | Isovertic
+Meta description: From the first question to selling a product, what people look for about your research changes. See what a stranger finds at yours.
 Primary query: life science startup stages. Secondary: biotech spinout stages, research to company, academic spinout.
 
 ## Hero
@@ -256,7 +256,7 @@ Button: Start with a search
 
 URL: /stages/the-question
 Title tag: Early Research Stage: Tell Why the Work Matters | Isovertic
-Meta description: Stage 01. When someone looks up a researcher with a new idea, they find a title and an email. We put the question in your words, approved by you, and connect it to your lab.
+Meta description: Stage 01. When someone looks up a researcher with a new idea, they find a title and an email. We put the question in your words and connect it to your lab.
 Primary query: share early stage research. Secondary: researcher profile, lab website, research story.
 
 ## Hero
@@ -406,7 +406,7 @@ Link: The first finding
 
 URL: /stages/the-first-finding
 Title tag: First Research Finding: Explain It Accurately | Isovertic
-Meta description: Stage 03. The version of your result going around is a headline. We explain the finding for specialists and for everyone else, with the source and the limits beside it.
+Meta description: Stage 03. The version of your result going around is a headline. We explain it for specialists and everyone else, with the source and limits beside it.
 Primary query: explain research findings. Secondary: communicate research results, research summary, publication summary.
 
 ## Hero
@@ -481,7 +481,7 @@ Link: Outside validation
 
 URL: /stages/outside-validation
 Title tag: Find a Research Partner to Validate Your Work | Isovertic
-Meta description: Stage 04. A lab that could help finds your paper but not what you are trying to prove. We make the open question and the ask clear enough to decide in thirty seconds.
+Meta description: Stage 04. A lab that could help finds your paper but not what you are trying to prove. We make the open question and the ask clear in thirty seconds.
 Primary query: find research collaborators. Secondary: research partnership, validation partner, industry collaboration.
 
 ## Hero
@@ -554,8 +554,8 @@ Link: Funding
 # FUNDING
 
 URL: /stages/funding
-Title tag: Funding Stage: Help Investors Find and Understand You | Isovertic
-Meta description: Stage 05. An investor hears about your work, then searches you in a second tab. We connect the lab to the venture, with a dated, approved status and a route to a person.
+Title tag: Funding Stage: Help Investors Find You | Isovertic
+Meta description: Stage 05. An investor hears about your work, then searches you in a second tab. We connect the lab to the venture, with a dated status and a route to a person.
 Primary query: help investors find my startup. Secondary: biotech startup investors, angel investors life science, investor ready website.
 
 ## Hero
@@ -634,8 +634,8 @@ Link: Becoming a company
 # BECOMING A COMPANY
 
 URL: /stages/becoming-a-company
-Title tag: Spinout Stage: Connect the Lab to Your New Company | Isovertic
-Meta description: Stage 06. People who know the lab cannot find the company, and people who find the company cannot see the science. We connect the lab, the evidence and the company.
+Title tag: Spinout Stage: Connect Your Lab and Company | Isovertic
+Meta description: Stage 06. People who know the lab cannot find the company. People who find the company cannot see the science. We connect the lab, the evidence and the company.
 Primary query: university spinout website. Secondary: spinout company, lab to company, startup from university research.
 
 ## Hero
@@ -707,8 +707,8 @@ Link: Selling a real product
 # SELLING A REAL PRODUCT
 
 URL: /stages/selling-a-real-product
-Title tag: Selling a Life Science Product: After the Rep Leaves | Isovertic
-Meta description: Stage 07. The clinician searches your product name and finds a category page. We put the product, approved specifications and proof within reach of the buying team.
+Title tag: Selling a Life Science Product Online | Isovertic
+Meta description: Stage 07. The clinician searches your product name and finds a category page. We put the product, specifications and proof in front of the buying team.
 Primary query: medical device product page. Secondary: life science product website, sales enablement website, procurement information.
 
 ## Hero
@@ -782,7 +782,7 @@ Link: Stages
 
 URL: /pricing
 Title tag: Pricing: One Fee From $4,995, No Retainer | Isovertic
-Meta description: Two prices, both one time: $4,995 for a Findability Build or $8,995 in two payments for a Full Build. Care plans from $50 a month. No retainer, no long contract.
+Meta description: Two prices, both one time: $4,995 for a Findability Build or $8,995 in two payments for a Full Build. Care plans from $50 a month. No retainer.
 Primary query: life science marketing pricing. Secondary: biotech website cost, life science website price.
 
 ## Hero

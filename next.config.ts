@@ -25,6 +25,10 @@ const retiredFieldNotes = [
 
 const nextConfig: NextConfig = {
   images: { formats: ["image/avif", "image/webp"] },
+  // Put the title, description and canonical in <head> for every visitor. Without this, pages that read the
+  // URL (contact) stream them into <body> after the content, where crawlers that do not run JavaScript,
+  // including most AI search crawlers, first meet the logo's SVG <title> instead.
+  htmlLimitedBots: /.*/,
   async redirects() {
     return [
       // Staging and www hosts redirect to the canonical apex so every URL Google sees matches its canonical tag.
