@@ -62,7 +62,7 @@ export function Header() {
       >
         <div className="gutter mx-auto max-w-[1440px]">
           <div className="flex h-16 items-center justify-between lg:h-[4.75rem]">
-            <Link href="/" className="-ml-1 flex items-center px-1 select-none" aria-label={`${site.name} home`}>
+            <Link href="/" className="-ml-1 flex min-h-11 items-center px-1 select-none" aria-label={`${site.name} home`}>
               <BrandLogo priority className="h-9 w-auto sm:h-11 lg:h-12" />
             </Link>
             <nav className="ml-auto mr-8 hidden items-center gap-7 text-[13px] uppercase tracking-[0.1em] lg:flex" aria-label="Primary">

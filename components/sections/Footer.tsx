@@ -9,7 +9,7 @@ export function Footer() {
       <div className="mx-auto max-w-[1440px] gutter py-16">
         <div className="grid gap-10 sm:grid-cols-2 sm:gap-12 lg:grid-cols-[1.3fr_repeat(3,1fr)]">
           <div className="sm:col-span-2 lg:col-span-1">
-            <Link href="/" className="inline-flex select-none" aria-label={`${site.name} home`}>
+            <Link href="/" className="inline-flex min-h-11 items-center select-none" aria-label={`${site.name} home`}>
               <BrandLogo inverted />
             </Link>
             <p className="mt-6 max-w-[42ch] text-[14px] leading-relaxed text-paper/70">{footerLine}</p>
