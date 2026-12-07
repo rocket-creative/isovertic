@@ -21,7 +21,7 @@ function imageLd(which: "og" | "logo") {
   };
 }
 
-export function serviceLd(name: string, description: string, path: string) {
+export function serviceLd(name: string, description: string, path: string, areaServed?: { "@type": string; name: string }) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -29,7 +29,7 @@ export function serviceLd(name: string, description: string, path: string) {
     description,
     url: `${site.url}${path}`,
     provider: { "@id": orgId },
-    areaServed: "United States",
+    areaServed: areaServed ?? { "@type": "Country", name: "United States" },
   };
 }
 

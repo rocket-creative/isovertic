@@ -258,6 +258,22 @@ const NOT_A_SERVICE = new Set(["/", "/about", "/contact", "/pricing", "/guides"]
 // structured data with an author, a publisher and dates instead of Service.
 const isGuide = (p: string) => p.startsWith("/guides/");
 const GUIDES_PUBLISHED = "2026-12-06";
+// Services sold in person on Long Island, not nationally.
+const LOCAL_SERVICES = new Set(["/ai-training-for-small-business"]);
+const LONG_ISLAND = { "@type": "AdministrativeArea", name: "Long Island, New York" };
+
+// Breadcrumbs use the short names people see in the menus, with the hub page between home and a guide or stage.
+function crumbs(path: string, h1: string) {
+  const label = new Map<string, string>();
+  for (const c of footerCols) for (const [l, href] of c.items) label.set(href, l.replace(/^\d\d\s+/, ""));
+  label.set("/stages", "Stages");
+  label.set("/guides", "Guides");
+  const out = [{ name: "Home", path: "/" }];
+  const hub = path.match(/^\/(stages|guides)\//)?.[1];
+  if (hub) out.push({ name: label.get(`/${hub}`)!, path: `/${hub}` });
+  out.push({ name: label.get(path) ?? h1, path });
+  return out;
+}
 
 // Sibling pages from the same footer column, then the two pages every visitor may want next.
 function relatedLinks(path: string): (readonly [string, string])[] {
@@ -305,14 +321,14 @@ export function CopyPageView({ path, sent, problem }: { path: string; sent?: boo
     <>
       <JsonLd data={webPageLd({ name, description: page.description, path, dateModified: site.copyUpdated })} />
       {faqs.length > 0 && <JsonLd data={faqLd(faqs)} />}
-      {path !== "/" && <JsonLd data={breadcrumbLd([{ name: "Home", path: "/" }, { name, path }])} />}
+      {path !== "/" && <JsonLd data={breadcrumbLd(crumbs(path, page.h1))} />}
       {isGuide(path) ? (
         <JsonLd data={resourceLd({ headline: page.h1, description: page.description, path, datePublished: GUIDES_PUBLISHED, dateModified: site.copyUpdated, section: "Guides" })} />
       ) : (
-        !NOT_A_SERVICE.has(path) && <JsonLd data={serviceLd(name, page.description, path)} />
+        !NOT_A_SERVICE.has(path) && <JsonLd data={serviceLd(name, page.description, path, LOCAL_SERVICES.has(path) ? LONG_ISLAND : undefined)} />
       )}
       {(path === "/" || path === "/pricing") && (
-        <JsonLd data={offersLd(name, [...publishedOffers], path)} />
+        <JsonLd data={offersLd("Isovertic website builds and care plans", [...publishedOffers], path)} />
       )}
       <PageHero
         eyebrow={page.eyebrow}
