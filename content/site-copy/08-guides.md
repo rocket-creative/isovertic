@@ -29,6 +29,16 @@ H2: For scientist and physician founders: the website
 - **Should a stealth biotech have a website?** What to publish and what to hold back until the patent is filed. Link: Stealth biotech website
 - **What a medical device startup website needs.** For physician founders, before and after clearance. Link: Medical device startup website
 - **Lab website or company website?** When the university template is enough, and when it stops being enough. Link: Lab website
+- **How much does a biotech website cost?** The four things that decide the price, and a retainer against one fee. Link: Biotech website cost
+
+## By type of company
+
+H2: For diagnostics, research tools, contract research and digital health teams
+
+- **What a diagnostics startup website needs to say.** What the test measures, for whom, and under which status. Link: Diagnostics startup website
+- **What a research tools company website needs.** Product pages scientists find by target, species and application. Link: Research tools company website
+- **What a contract research organization website needs.** What a sponsor looks for before the shortlist. Link: Contract research organization website
+- **What a digital health startup website needs.** Who you help, the evidence, the data and the status. Link: Digital health startup website
 
 ## How people find you
 
@@ -38,6 +48,9 @@ H2: For founders: what people find when they look you up
 - **How to update your PitchBook and Crunchbase profile.** The route each database offers, and what they decide for themselves. Link: PitchBook and Crunchbase profile
 - **What investors find when they google your startup.** The five results that usually come back, and which ones you control. Link: What investors find
 - **How a biotech gets found in ChatGPT.** What AI assistants read, and the parts that are in your hands. Link: Found in ChatGPT
+- **How to show up in Google AI Overviews.** What Google says it uses, and what it ignores. Link: Google AI Overviews
+- **How to get a Google knowledge panel for your company.** What is in your hands, and how to claim one. Link: Google knowledge panel
+- **Google Scholar, ORCID and the lab page.** Three profiles that should agree when someone looks up a scientist. Link: Researcher online profile
 
 ## The people around the work
 
