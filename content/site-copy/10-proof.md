@@ -537,7 +537,7 @@ Primary query: ingenious targeting laboratory case study. Secondary: mouse model
 
 ## Hero
 
-Eyebrow: Case study · Published with the client's permission
+Eyebrow: Case study · Published with permission
 
 H1: 62 searches a researcher would type. Here is what came back.
 
