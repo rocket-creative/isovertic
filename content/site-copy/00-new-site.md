@@ -19,18 +19,18 @@ Subhead:
 When an investor, a collaborator or a buyer looks you up, we make sure they find your work, understand it, and reach the right person. For one fee, not a monthly retainer, so more of your money stays in the lab.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995 · No retainer
 
 ## What you get
 
-H2: Four things a stranger needs when they look you up
+H2: What investors, partners and buyers need to find
 
-- **Get found.** When someone searches your name, your lab, your project or your company, your work is what they find. In Google, by name, on a phone.
-- **Get understood.** Written so a business reader and another scientist take the same meaning from it.
-- **Get verified.** What is published matches what your science says, with dates a stranger can see.
-- **Get reached.** The next step goes to a person who answers, not a form on a page nobody has updated in two years.
+- **Easy to find.** Your own pages are set up so Google and AI assistants can find and read them. In Google and in the sources AI assistants read.
+- **Easy to understand.** Your work is explained clearly for both scientists and business readers.
+- **Easy to check.** Claims match your published evidence, with sources and dates.
+- **Easy to contact.** Visitors can see who to contact and how.
 
 ## The moment
 
@@ -40,13 +40,13 @@ It starts somewhere you do not control. An investor is scanning PitchBook or Cru
 
 Then every one of them does the same thing next. They open a second tab and search your name, your lab, your project or your company, and if they are serious they open PubMed. What they find in the next ninety seconds decides whether there is a conversation.
 
-"We do not control the first tab. We work on the second one."
+"Before they contact you, people check Google, AI assistants, your website and your papers. We help make that information clear and consistent."
 
 They are asking three questions, in this order:
 
-1. **Is this the same work?** The paper, the lab, the project and the company name have to resolve to each other, or a stranger assumes they have the wrong thing.
-2. **What has actually been shown?** Preliminary, peer reviewed and independently replicated are three different things. A reader who cannot tell them apart will either discount you or overstate you.
-3. **Who do I talk to?** A contact that goes to a general inbox, on a page last updated two years ago, reads as a project that stopped.
+1. **Are the lab, the research and the company connected?** The paper, the lab, the project and the company name have to be clearly linked, or an investor assumes they have the wrong thing.
+2. **What does the evidence show so far?** Preliminary, peer reviewed and independently replicated are three different things. A reader who cannot tell them apart will either discount you or overstate you.
+3. **Who should I contact?** A contact that goes to a general inbox, on a page last updated two years ago, reads as a project that stopped.
 
 ## Watch
 
@@ -71,14 +71,14 @@ AI can write the page. AI can design the page. We use it for that too, and that 
 
 ### Get found first
 
-Advertising buys attention. If what people find when they look you up does not hold up, that attention is wasted. Get found first. Then decide what else is worth paying for.
+Before you pay for advertising, make sure your public information is accurate and up to date. Get found first. Then decide what else is worth paying for.
 
 | | The usual agency | Isovertic |
 |---|---|---|
 | How you pay | A monthly retainer | One fee |
 | Priced for | Marketing budgets | Research budgets |
 | Who does the work | An account team | Scientists and engineers |
-| What you get | Reports on visibility | A record a stranger can follow to you |
+| What you get | Reports on visibility | A record an investor can follow to you |
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -115,7 +115,7 @@ Link: Read the ingenious case study
 
 H2: We checked 100 biotech startup websites
 
-In December 2026 we ran seventeen checks on the home pages of 100 US biotech startups that raised money in 2025 and 2026. 57% gave search engines no organization data. 32% had a page title that was only the company name. Only 8 of the 98 sites that answered passed every check.
+In December 2026 we ran seventeen checks on the home pages of 100 US biotech startups that raised money in 2025 and 2026. 57% were missing the website code that tells search engines who the company is (organization data). 32% had a page title that was only the company name. Only 8 of the 98 sites that answered passed every check.
 
 Run the same seventeen checks on your own site, free, in about ten seconds.
 
@@ -123,11 +123,11 @@ Button: Free website check · Read the study
 
 ## How it works
 
-H2: Find. Verify. Reach out.
+H2: How it works: check, fix, check again
 
-1. **We look you up the way a stranger would.** Real searches, on a phone, as an investor, a collaborator and a buyer. We record what came back, on what date, and where it led.
+1. **We check what AI and Google say about you.** Real searches, on a phone, as an investor, a collaborator and a buyer. We record what came back, on what date, and where it led.
 2. **We fix what we found.** Writing, structure, status and the contact path. The final wording is reviewed against your own published material, so what goes out says what your science says, in language a business reader and another scientist both understand.
-3. **We check again, on a schedule.** Then we hand you the same report, dated, so you can see what changed. The point is whether a stranger can complete the path to you.
+3. **We check again, on a schedule.** Then we hand you the same report, dated, so you can see what changed and what still needs work.
 
 ## The team
 
@@ -147,11 +147,11 @@ Web, software and implementation. George and his team build the pages, the struc
 
 Link: Meet the team
 
-Closing line: Most firms give you one of these. You get both.
+Closing line: Scientific and technical expertise on one team
 
 ## Pricing
 
-H2: Two prices. Both one time.
+H2: Two website packages, each with a one time fee
 
 | | Findability Build | Full Build |
 |---|---|---|
@@ -163,7 +163,7 @@ H2: Two prices. Both one time.
 
 Then keep it running with a care plan from $50 a month. No retainer and no long contract.
 
-Button: See every price
+Button: See pricing
 
 ## What we will not promise
 
@@ -179,7 +179,7 @@ Closing line: If an agency promises you the first three, ask them to put it in w
 
 ## Questions
 
-H2: The ones people actually ask
+H2: Common questions
 
 **Can you guarantee ChatGPT will recommend us?**
 No. An AI answer is generated fresh for every question, on every platform, for every person, and partly from training that was frozen months ago. There is no position to buy. What we can do is make sure that when your work does come up, what is there is accurate, current and connected to a real next step. Then we check, and show you what we found.
@@ -188,10 +188,10 @@ No. An AI answer is generated fresh for every question, on every platform, for e
 Part of it looks like it. The difference is who checks the wording. The final language is reviewed against your own published science, so the page says what your work says, written for a business reader and a scientist at the same time.
 
 **Our communications office already handles this.**
-Most teams we talk to have one, and we are not here to review their work. A communications office owns the institution's pages. What we look at is the route between the lab, the venture and the product, which usually crosses several sites with nobody owning the connections between them. If a stranger can already walk that route, we will say so.
+Most teams we talk to have one, and we are not here to review their work. A communications office owns the institution's pages. What we look at is the route between the lab, the venture and the product, which usually crosses several sites with nobody owning the connections between them. If an investor can already walk that route, we will say so.
 
 **We already have a website.**
-Most of our clients do. The question is whether a stranger who starts at your name can get to your evidence, your current status and a person, without giving up.
+Most of our clients do. The question is whether an investor who starts at your name can get to your evidence, your current status and a person, without giving up.
 
 **What does it cost?**
 $4,995 for a Findability Build, or $8,995 in two payments for a Full Build. Both one time, for a scope we agree in writing before anything starts. Then a care plan from $50 a month. No retainer and no long contract.
@@ -203,7 +203,7 @@ We use AI for the production work, the same way anyone can, and we do not carry 
 
 H2: See what people find about your work
 
-Send us a name, a lab, a project or a product. We will look it up the way a stranger would and show you what came back. Your money belongs in the lab.
+Send us a name, a lab, a project or a product. We will check what AI and Google say about you and send you the results. Your money belongs in the lab.
 
 Button: Start with a search
 
@@ -211,7 +211,7 @@ Button: Start with a search
 
 URL: /stages
 Title tag: The Seven Stages of a Life Science Project | Isovertic
-Meta description: From the first question to selling a product, what people look for about your research changes. See what a stranger finds at yours.
+Meta description: From the first question to selling a product, what people look for about your research changes. See what AI and Google say about yours.
 Primary query: life science startup stages. Secondary: biotech spinout stages, research to company, academic spinout.
 
 ## Hero
@@ -224,7 +224,7 @@ Subhead:
 What people check about your work changes as the work moves. First they check the science. Then the team and the ask. Then the product. Pick the stage that sounds like this week.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 Trust line: Seven stages · One team · One fee from $4,995
 
@@ -260,7 +260,7 @@ Agencies sell you the stage you are standing in. A research team moves. Each mov
 
 H2: Your money belongs in the lab
 
-Tell us your stage and send us a name. We will look it up the way a stranger would and show you what came back.
+Tell us your stage and send us a name. We will check what AI and Google say about you and send you the results.
 
 Button: Start with a search
 
@@ -275,13 +275,13 @@ Primary query: share early stage research. Secondary: researcher profile, lab we
 
 Eyebrow: Stage 01 of 07 · Act one
 
-H1: What if you're right?
+H1: Help people understand your new research idea
 
 Subhead:
 Every project starts with a question you cannot stop thinking about. When someone looks you up today, they find a title and an email address. Not why you started.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
@@ -291,9 +291,9 @@ H2: Stage 01 in under forty seconds
 
 Video: /video/stages/isovertic-stage-01.mp4 /video/stages/isovertic-stage-01-vertical.mp4 | Stage 01, the question: what someone finds when they look up a researcher with a new idea, and what we connect.
 
-## What a stranger finds today
+## What people often find today
 
-H2: A title, an email, and nothing about the idea
+H2: Your job title and email, but little about your research
 
 - A staff page with your title and an email address.
 - Your publications, listed without the question that ties them together.
@@ -301,13 +301,13 @@ H2: A title, an email, and nothing about the idea
 
 The people who would follow early work, collaborators, early investors and students who want to join a lab, have nothing to follow.
 
-## What we connect
+## What we fix
 
-H2: Your question, in your words
+H2: A clear summary of your research question
 
 1. Your question, written in your own words.
 2. An approved project story, with a hypothesis still written as a hypothesis.
-3. Your lab, so the story and the people resolve to each other.
+3. Your lab, so the story and the people are clearly linked.
 4. A way to follow the work.
 
 Our scientists capture the question in your own words, approved by you, and our engineers connect it to your lab. Nothing goes public until you approve it.
@@ -318,13 +318,13 @@ H2: One fee. Your money belongs in the lab.
 
 A Findability Build is $4,995, one time, for up to 15 pages. At this stage, that is usually more than enough. The money you do not spend on a retainer stays in the research.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
 H2: Questions at this stage
 
-**Is it too early to bother?**
+**Is it too early to do this?**
 It is the cheapest moment to get it right. A clear question, in your words, on a page that resolves to your lab, is what every later stage builds on.
 
 **Will you make the idea sound bigger than it is?**
@@ -334,7 +334,7 @@ No. A hypothesis stays a hypothesis. You approve every word before it goes publi
 
 H2: See what people find about your work
 
-Send us your name and your lab. We will look it up the way a stranger would and show you what came back.
+Send us your name and your lab. We will check what AI and Google say about you and send you the results.
 
 Button: Start with a search
 Link: Work underway
@@ -343,20 +343,20 @@ Link: Work underway
 
 URL: /stages/work-underway
 Title tag: Research Underway: Show the Work Is Active | Isovertic
-Meta description: Stage 02. To a stranger, an old project page reads like the work stopped. We connect the project, the people and a dated update, so anyone can see it is active.
+Meta description: Stage 02. To an investor, an old project page reads like the work stopped. We connect the project, the people and a dated update, so anyone can see it is active.
 Primary query: show research progress online. Secondary: lab project page, research update, active research.
 
 ## Hero
 
 Eyebrow: Stage 02 of 07 · Act one
 
-H1: Can anyone tell you're still working on this?
+H1: Show that your research is active
 
 Subhead:
-Your project is moving. Your website has not moved in two years. To a stranger, an old page reads like the work stopped.
+Your research is progressing, but your website may look out of date. To an investor, an old page reads like the work stopped.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
@@ -366,19 +366,19 @@ H2: Stage 02 in under forty seconds
 
 Video: /video/stages/isovertic-stage-02.mp4 /video/stages/isovertic-stage-02-vertical.mp4 | Stage 02, work underway: what someone finds when they look up an active project, and what we connect.
 
-## What a stranger finds today
+## What people often find today
 
-H2: A page that reads like the work stopped
+H2: Old information that makes the project look inactive
 
 - A project page last updated two years ago.
 - No current status anywhere.
 - A team list with people who have moved on.
 
-An old page is not evidence that the work stopped. A stranger reads it that way anyway.
+An old page is not evidence that the work stopped. An investor may read it that way anyway.
 
-## What we connect
+## What we fix
 
-H2: The project, the people, and a date
+H2: A current project summary, team list and update date
 
 1. The project, by the name people use for it.
 2. A dated update, so the date itself shows the work is active.
@@ -393,7 +393,7 @@ H2: One fee. Your money belongs in the lab.
 
 A Findability Build is $4,995, one time. A care plan from $50 a month keeps the dates current, so the page never goes stale again.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -409,7 +409,7 @@ Often enough that the date stays recent. A care plan covers small updates each m
 
 H2: See what people find about your work
 
-Send us the project name and your lab. We will look it up the way a stranger would and show you what came back.
+Send us the project name and your lab. We will check what AI and Google say about you and send you the results.
 
 Button: Start with a search
 Link: The first finding
@@ -425,13 +425,13 @@ Primary query: explain research findings. Secondary: communicate research result
 
 Eyebrow: Stage 03 of 07 · Act one
 
-H1: Will they see what you actually found?
+H1: Help people understand your first result
 
 Subhead:
 You have a result, and the version going around is a headline. Readers cannot tell what is preliminary and what has been shown.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
@@ -441,9 +441,9 @@ H2: Stage 03 in under forty seconds
 
 Video: /video/stages/isovertic-stage-03.mp4 /video/stages/isovertic-stage-03-vertical.mp4 | Stage 03, the first finding: what someone finds when they look up a new result, and what we connect.
 
-## What a stranger finds today
+## What people often find today
 
-H2: The headline, without the limits
+H2: A short version of the result that leaves out its limits
 
 - A headline version of the result, with the limits left out.
 - The source, not linked.
@@ -451,9 +451,9 @@ H2: The headline, without the limits
 
 A reader who cannot tell those apart will either discount the result or overstate it. Both cost you.
 
-## What we connect
+## What we fix
 
-H2: The finding, the source, the limits, what comes next
+H2: The result, the publication, its limits and the next step
 
 1. The finding, explained for a specialist and again for everyone else.
 2. The source, linked.
@@ -468,13 +468,13 @@ H2: One fee. Your money belongs in the lab.
 
 A Findability Build is $4,995, one time, for up to 15 pages. The money you do not spend on a retainer stays in the research.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
 H2: Questions at this stage
 
-**Will you oversell the result?**
+**Will you overstate the result?**
 No. Preliminary stays preliminary. The wording is reviewed against your own publication, and you approve it before it goes public.
 
 **Do you write for the press?**
@@ -484,7 +484,7 @@ We write the pages people land on when they look you up. Press releases stay wit
 
 H2: See what people find about your work
 
-Send us the finding and the paper. We will look it up the way a stranger would and show you what came back.
+Send us the finding and the paper. We will check what AI and Google say about you and send you the results.
 
 Button: Start with a search
 Link: Outside validation
@@ -500,13 +500,13 @@ Primary query: find research collaborators. Secondary: research partnership, val
 
 Eyebrow: Stage 04 of 07 · Act two
 
-H1: Could another lab help you prove the next thing?
+H1: Help the right validation partner find you
 
 Subhead:
 The next step needs a partner you do not have yet. A lab that could help finds your paper, but not what you are trying to prove.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
@@ -516,9 +516,9 @@ H2: Stage 04 in under forty seconds
 
 Video: /video/stages/isovertic-stage-04.mp4 /video/stages/isovertic-stage-04-vertical.mp4 | Stage 04, outside validation: what a possible partner finds when they look you up, and what we connect.
 
-## What a stranger finds today
+## What people often find today
 
-H2: A paper, and no ask
+H2: Your paper, but no sign that you need a partner
 
 - Your paper, with no ask attached.
 - No statement of what you need next.
@@ -526,9 +526,9 @@ H2: A paper, and no ask
 
 A partner who cannot tell what you need in thirty seconds moves on.
 
-## What we connect
+## What we fix
 
-H2: The open question, what would help, who to contact
+H2: What you need to test, the help you need and who to contact
 
 1. The open question.
 2. What would help: a model, a method, samples, a site, a dataset.
@@ -542,7 +542,7 @@ H2: One fee. Your money belongs in the lab.
 
 A Findability Build is $4,995, one time. The money you do not spend on a retainer stays in the research.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -551,7 +551,7 @@ H2: Questions at this stage
 **Do you find the partners for us?**
 No. We make sure that when a possible partner looks you up, they can see what you need and reach you. We do not do outreach on your behalf.
 
-**What if the ask is confidential?**
+**What if our plans are confidential?**
 Then the public page says what kind of collaboration you welcome and who to contact, and the detail stays in the conversation.
 
 ## Call to action
@@ -580,7 +580,7 @@ Subhead:
 An investor hears about your work, or sees it in a funding database. Then they open a second tab, and find a profile nobody at your company wrote.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
@@ -590,7 +590,7 @@ H2: Stage 05 in under forty seconds
 
 Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-vertical.mp4 | Stage 05, funding: what an investor finds when they look you up today, and what we connect instead.
 
-## What a stranger finds today
+## What people often find today
 
 H2: A profile someone else wrote
 
@@ -599,13 +599,13 @@ H2: A profile someone else wrote
 - An old financing announcement that reads as current.
 - No way to tell where things stand right now, or who to call.
 
-## What we connect
+## What we fix
 
-H2: The lab, the venture, the status, the milestone, a person
+H2: The research, the company, its current status, the next milestone and a contact
 
 1. The lab.
 2. The venture.
-3. A dated, approved status.
+3. Your current status, with the date it was updated.
 4. The next milestone, in plain language.
 5. A named contact.
 
@@ -619,7 +619,7 @@ H2: One fee. Your money belongs in the lab.
 
 A Findability Build is $4,995, one time. A monthly retainer at published rates of about $3,000 a month is $36,000 a year, money that comes straight out of the raise you are working on.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -660,7 +660,7 @@ Subhead:
 The work has a new company name that almost nobody has heard. People who know the lab cannot find the company. People who find the company cannot see the science.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
@@ -670,17 +670,17 @@ H2: Stage 06 in under forty seconds
 
 Video: /video/stages/isovertic-stage-06.mp4 /video/stages/isovertic-stage-06-vertical.mp4 | Stage 06, becoming a company: what someone finds when the lab and the company carry different names, and what we connect.
 
-## What a stranger finds today
+## What people often find today
 
-H2: Two names, two worlds
+H2: The lab and the company are not linked online
 
 - The lab, under one name.
 - The company, under another, with nothing connecting them.
 - No way to tell what is a prototype, what is a pilot, and what is available.
 
-## What we connect
+## What we fix
 
-H2: The lab, the evidence, the company, what is ready
+H2: The research, the evidence, the company and the stage of development
 
 1. The lab.
 2. The evidence.
@@ -695,7 +695,7 @@ H2: One fee. Your money belongs in the lab.
 
 A Findability Build is $4,995, one time. If the company already needs product pages and proof pages, the Full Build is $8,995, in two payments.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -730,10 +730,10 @@ Eyebrow: Stage 07 of 07 · Act three
 H1: What does the buyer find after the rep leaves?
 
 Subhead:
-Your rep gave a great demo. Then they left the room. The clinician searches the product name and finds a category page instead of your product.
+After a demo, buyers look for specifications, evidence and pricing information. The clinician searches the product name and finds a category page instead of your product.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · Full Build $8,995 in two payments
 
@@ -743,18 +743,18 @@ H2: Stage 07 in under forty seconds
 
 Video: /video/stages/isovertic-stage-07.mp4 /video/stages/isovertic-stage-07-vertical.mp4 | Stage 07, selling a real product: what a buyer finds after the demo, and what we connect.
 
-## What a stranger finds today
+## What people often find today
 
-H2: A category page, not your product
+H2: A general category page, with no details about your product
 
-- A category page, not your product.
+- A general category page, with no details about your product.
 - Specifications, not found.
 - Nothing a clinician can forward to procurement.
 - No obvious way back to the rep.
 
-## What we connect
+## What we fix
 
-H2: The product, the proof, the packet, the rep
+H2: The product, the evidence, the purchasing documents and a sales contact
 
 1. The product, findable by name and by use case.
 2. Approved specifications and proof.
@@ -769,14 +769,14 @@ H2: One fee. Your money belongs in the lab.
 
 Product teams usually need the Full Build: $8,995, in two payments, half to start and half at launch, with proof pages, product and purchasing pages, and the searches rechecked at 90 days.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
 H2: Questions at this stage
 
 **Will you write regulatory claims?**
-Only exactly what you have been granted and approved, stated as such. We never upgrade a status.
+Only exactly what you have been granted and approved, stated as such. We never overstate your regulatory status.
 
 **Does this replace our sales team?**
 No. It makes sure the buyer can find what the rep showed them, and get back to the rep.
@@ -801,10 +801,10 @@ Primary query: life science marketing pricing. Secondary: biotech website cost, 
 
 Eyebrow: Pricing
 
-H1: Two prices. Both one time.
+H1: Two website packages, each with a one time fee
 
 Subhead:
-Pick by the size of the job. Keep it running with a care plan from $50 a month. No retainer and no long contract.
+Pick by the size of the job. Monthly website support with a care plan from $50 a month. No retainer and no long contract.
 
 Primary button: See what people find about your work
 
@@ -818,12 +818,12 @@ H2: Findability Build or Full Build
 
 One time. For a lab, a new venture, or a team heading into a raise.
 
-- A findability audit: we look you up the way an investor, a collaborator and a buyer would, and record what came back, dated.
+- A search audit: we check what investors, partners and buyers can find about you and send you a dated report.
 - Up to 15 pages, written and built.
 - Wording shaped for business readers and scientists, with the final wording reviewed against what you publish.
-- A check of what the funding databases say about you, and the updates prepared where they allow them.
+- A check of your PitchBook and Crunchbase profiles, with corrections prepared where those sites allow them.
 - Structured data, a sitemap and Google Search Console set up.
-- A contact path that reaches a person, on a phone.
+- Clear contact details that work well on a phone.
 
 ### Full Build, $8,995
 
@@ -831,8 +831,8 @@ For larger work. Two payments: half to start, half at launch. For a product team
 
 - Everything in the Findability Build.
 - Up to 40 pages.
-- Proof pages: your studies explained, each linked to the journal.
-- Product and purchasing pages: specifications, demo, quote and order paths.
+- Evidence pages: plain summaries of your studies, each linked to the publication.
+- Product pages with specifications and ways to request a demo, get a quote or order.
 - A recheck of the same searches at 90 days, with a dated before and after report.
 
 Button: Start with a search
@@ -852,7 +852,7 @@ Small print: Comparison based on publicly listed monthly plans for AI search opt
 
 ## Care plans
 
-H2: Keep it running
+H2: Monthly website support
 
 | Plan | Price | Includes |
 |---|---|---|
@@ -864,7 +864,7 @@ Every care plan runs month to month.
 
 ## Add ons
 
-H2: Add when you need them
+H2: Optional extras
 
 | Add on | Price |
 |---|---|
@@ -896,7 +896,7 @@ We use AI for the production work and we do not carry an account team that a ret
 
 H2: Start with a search
 
-Send us a name, a lab, a project or a product. We will look it up the way a stranger would and show you what came back, before you pay anything.
+Send us a name, a lab, a project or a product. We will check what AI and Google say about you and send you the results, before you pay anything.
 
 Button: Start with a search
 
@@ -919,15 +919,15 @@ Subhead:
 Isovertic is new, and we say so. Kristen Coughlin leads our team of scientists. George Stoff leads our team of engineers. They lead every engagement themselves, and you talk to them, not to an account manager.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The scientists
 
-H2: Kristen Coughlin: from the bench to the buyer
+H2: Kristen Coughlin: molecular biology and life science sales
 
 Image: Portrait photo of Kristen Coughlin, head and shoulders, plain background.
 
-Kristen trained as a molecular biologist, with graduate laboratory work at Stony Brook University. Then she moved to the other side of the table. For more than ten years she sold translational research products, including years at ingenious targeting laboratory, which builds custom mouse models for researchers. Her job was to understand what a scientist needed before the scientist finished explaining it, and to say it back in words a purchasing office would approve.
+Kristen trained as a molecular biologist, with graduate laboratory work at Stony Brook University. She then moved into life science sales. For more than ten years she sold translational research products, including years at ingenious targeting laboratory, which builds custom mouse models for researchers. Her job was to understand what a scientist needed before the scientist finished explaining it, and to say it back in words a purchasing office would approve.
 
 After that she ran institutional operations at the Yale School of Medicine, where she saw how a research institution decides who to work with: by looking you up.
 
@@ -947,9 +947,9 @@ Most agencies split those jobs between a designer, a developer and an account ma
 
 ## Why a new agency
 
-H2: New, small, and built to be faster and cheaper
+H2: Why we can charge less
 
-We are a startup, and that is the point. We are not paying for a building full of account managers, so we charge one fee instead of a retainer. We use AI for the production work, so most of our builds go live in a few weeks. And we publish our prices, which most agencies in this field do not.
+We are a startup, and that is the point. We do not have a large account team, so we charge one fee instead of a retainer. We use AI for the production work, so most of our builds go live in a few weeks. And we publish our prices, which most agencies in this field do not.
 
 We are new, so our client list is short, and most of it is work we are not free to name. Healthcare and life science clients protect unpublished findings and intellectual property, so almost everything we build sits behind a confidentiality agreement. ingenious targeting laboratory agreed to let us publish theirs, and our study of 100 biotech startup websites names no company at all, so anyone can read it.
 
@@ -958,7 +958,7 @@ Link: Read the study
 
 ## Why both
 
-H2: Most firms give you one of these. You get both.
+H2: Scientific and technical expertise on one team
 
 A writer who sounds scientific is easy to hire. So is a developer. What is rare is both on the same team, working on the same page, so the words hold up and the path to you works.
 
@@ -968,13 +968,13 @@ H2: Your money belongs in the lab
 
 AI can write the page. AI can design the page. We use it for that too, and that is why we cost a fraction of an agency. Early on, every dollar is a research dollar, so we charge one fee instead of a monthly retainer.
 
-Button: See every price
+Button: See pricing
 
 ## Call to action
 
 H2: See what people find about your work
 
-Send us a name, a lab, a project or a product. We will look it up the way a stranger would and show you what came back.
+Send us a name, a lab, a project or a product. We will check what AI and Google say about you and send you the results.
 
 Button: Start with a search
 
@@ -992,7 +992,7 @@ Eyebrow: Contact
 H1: Start with a search
 
 Subhead:
-Send us a name, a lab, a project or a product. We look it up the way a stranger would and show you what came back. A person reads every request, and nobody calls you unless you ask.
+Send us a name, a lab, a project or a product. We check what AI and Google say about you and send you the results. Our team reads every request. We will not call unless you ask us to.
 
 ## The form
 
@@ -1005,7 +1005,7 @@ Fields:
 - Your name
 - Work email
 - Company website
-- What should we look up? A name, a lab, a project or a product.
+- What should we search for? Enter a person, lab, company or product.
 - Which stage are you at? (optional)
 - Who needs to find you? (optional)
 - Anything else we should know (optional)
@@ -1020,7 +1020,7 @@ H2: What happens next
 
 - **Free search:** we look you up the way an investor, a collaborator and a buyer would, and send you what came back, dated.
 - **A price:** you get a fixed price in writing for the Findability Build or the Full Build, with anything outside the scope noted.
-- **Something else:** a person reads it and answers.
+- **Other questions:** our team will reply by email.
 
 ## Other ways to reach us
 
@@ -1034,6 +1034,6 @@ Image: /images/examples/map-office-bohemia.webp | Map: 600 Johnson Ave, Suite D5
 
 H1: Got it.
 
-Your request is with Kristen and George. You will hear from one of us soon. If a stranger can already find you, we will tell you that too.
+Your request is with Kristen and George. You will hear from one of us soon. If people can already find you, we will tell you that too.
 
 Link: While you wait, see every price

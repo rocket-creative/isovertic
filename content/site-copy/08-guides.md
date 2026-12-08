@@ -13,13 +13,13 @@ Primary query: biotech startup guide. Secondary: spinout founder guide, scientis
 
 Eyebrow: Guides
 
-H1: The questions people search before they look you up
+H1: Guides to getting found by investors, partners and buyers
 
 Subhead:
 Scientists starting companies, physicians with a device idea, the advisors who back them and the universities that spin them out all search the same handful of questions. Here are straight answers, with sources.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## Your website
 
@@ -72,7 +72,7 @@ H2: For grant funded founders, advisors and universities
 
 ## Call to action
 
-H2: See what a stranger finds about you
+H2: See what AI and Google say about you
 
 Send us a name: yours, your lab, your company or your product. We will look it up the way an investor, a collaborator or a buyer would and show you what came back. It is free.
 
@@ -97,7 +97,7 @@ Subhead:
 Five things: the problem you solve, the evidence so far, where you stand today, who is doing the work, and a person to contact. Investors often spend seconds on a site before deciding whether to read further, so those five need to be on the first screen, not buried.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The short answer
 
@@ -107,7 +107,7 @@ H2: Five things, in this order
 2. **The evidence.** What you have shown so far, linked to the paper or the data you have chosen to share.
 3. **Where you stand.** A dated status: preclinical, first data, a partnership, a raise. Undated news reads as stale.
 4. **The team.** Who does the science and who runs the company, with the lab and the university named.
-5. **A person.** A name and a way to reach them. A contact form with no name behind it reads as nobody home.
+5. **A named contact.** A name and a way to reach them, so people know who will receive their message.
 
 That is a small site. Investor guides from life science communications firms agree a seed stage site does not need to be complicated, and a typical startup biotech site runs between a few pages and about thirty. Ours start at up to 15 pages.
 
@@ -134,7 +134,7 @@ A Findability Build is $4,995, one time, for up to 15 pages. A Full Build is $8,
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -182,11 +182,11 @@ Subhead:
 Usually yes, a simple one. It names the company, states the problem in general terms, shows the founders and gives a way to reach a person. Technical detail waits until your patent attorney says it can be public.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## Why
 
-H2: No website does not read as secret
+H2: Why a company in stealth may still need a website
 
 An investor, a future hire or a partner who hears your company name will search it. With nothing there, they find a database profile somebody else wrote, or nothing at all, and nothing at all reads as confused rather than careful. Search engines also take weeks to find and index a new site, so a page published the week you announce is late.
 
@@ -213,7 +213,7 @@ H2: One fee. Your money belongs in the lab.
 
 A Findability Build is $4,995, one time, for up to 15 pages. Start small in stealth and add pages at $250 each when you announce. No retainer.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -258,7 +258,7 @@ Subhead:
 Lead with the problem, then the evidence, then what happens next, in words a smart person outside your field can follow. Features and mechanism come after the investor knows why they matter.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## Three sentences
 
@@ -268,7 +268,7 @@ H2: Three sentences before anything else
 2. **The evidence.** What you have shown, in what system, and how far along that is.
 3. **What comes next.** The next milestone and what it would prove.
 
-If those three are clear, an investor can decide whether to read the fourth. Technical founders most often start with the method. Medical device investors and handbooks say the same thing in different words: explain the problem the product solves before how it works.
+These three sentences help an investor decide whether to learn more. Technical founders most often start with the method. Medical device investors and handbooks say the same thing in different words: explain the problem the product solves before how it works.
 
 ## Two readers
 
@@ -288,7 +288,7 @@ H2: One fee. Your money belongs in the lab.
 
 The wording is part of every build. A Findability Build is $4,995, one time. A Full Build is $8,995 in two payments.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -307,7 +307,7 @@ Sources: Brown University Advance CTR, "How to create the perfect pitch deck"; A
 
 ## Call to action
 
-H2: See how your work reads to a stranger
+H2: See how your work reads to an investor
 
 Send us your name or your company. We will show you what comes back and how it reads.
 
@@ -333,7 +333,7 @@ Subhead:
 The clinical problem, how the device fits into the way care is actually delivered, its regulatory status exactly as granted, and the clinician behind it. Investors in medical devices look for clinical experience on the team, so put yours where they can see it.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## What goes on it
 
@@ -364,7 +364,7 @@ H2: One fee. Your money belongs in the lab.
 
 A Findability Build is $4,995, one time, for up to 15 pages. A Full Build is $8,995 in two payments, for up to 40 pages with proof and purchasing pages.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -409,7 +409,7 @@ Subhead:
 If your university offers lab websites, use it for the lab: many institutions provide a template and some pay for it. When the work turns into a venture, the venture needs its own site, connected to the lab, because a university page cannot speak for a company.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## What a lab site needs
 
@@ -423,7 +423,7 @@ H2: A good lab site, on any platform
 
 Most institutions cover this. Check with your communications or IT office first; it is often free.
 
-## Where the line falls
+## When you need a separate company website
 
 H2: When the lab site stops being enough
 
@@ -442,7 +442,7 @@ H2: One fee. Your money belongs in the lab.
 
 We do not charge to fix what your university already offers. When the venture needs its own site, a Findability Build is $4,995, one time, and connects it to the lab.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -487,7 +487,7 @@ Subhead:
 On Crunchbase, sign in with your company email address, verify your employment, and verified employees can edit the overview of the company profile. On PitchBook, request a review of your profile and submit updates through their research team, who decide what they publish.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## Why it matters
 
@@ -515,7 +515,7 @@ H2: PitchBook, step by step
 
 ## What we do
 
-H2: We prepare it. They publish it.
+H2: We prepare your corrections. Each database decides what to publish.
 
 We check what PitchBook, Crunchbase and Dealroom say about you, write the update in the same approved words as your website, and submit it where they allow it. They decide what they publish. The point is that every place an investor looks tells the same, current story.
 
@@ -525,7 +525,7 @@ H2: One fee. Your money belongs in the lab.
 
 Database profiles are part of every build. A Findability Build is $4,995, one time. A Full Build is $8,995 in two payments.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -570,7 +570,7 @@ Subhead:
 Usually a database profile somebody else wrote, a paper with no sign of the company, an old financing announcement that reads as current, and a LinkedIn page. What is usually missing is a dated status and a person to call.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The usual results
 
@@ -588,11 +588,11 @@ H2: Five results, and who controls each
 
 H2: A five minute test
 
-Open a private browser window. Search your company name, then your name with your company, then your product or program name. Ask ChatGPT what your company does. Write down what a stranger would believe after five minutes. That is your starting point, and it is the same test we run for free.
+Open a private browser window. Search your company name, then your name with your company, then your product or program name. Ask ChatGPT what your company does. Write down what an investor would believe after five minutes. That is your starting point, and it is the same test we run for free.
 
 ## What we do
 
-H2: Make every result tell the same story
+H2: Keep your information consistent everywhere
 
 Our scientists shape the wording, our engineers build the site and connect it to the lab, the papers and the database profiles, so the results an investor finds agree with each other and with where you stand today.
 
@@ -606,7 +606,7 @@ A Findability Build is $4,995, one time. A monthly retainer at published rates o
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -649,7 +649,7 @@ Subhead:
 AI assistants answer from what they can read: your website, your papers, news coverage and the databases. Make the parts you control clear, current and consistent, and make sure the assistants can read them. Nobody can promise an assistant will name you, and we do not.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## What assistants read
 
@@ -659,7 +659,7 @@ Industry reports on AI answers about life science companies find they lean on th
 
 ## What you control
 
-H2: The parts that are in your hands
+H2: What you can control
 
 1. **Your website, readable without JavaScript.** Many AI crawlers do not run it, so text that appears only after scripts run does not exist for them.
 2. **Plain facts on the first screen.** What you do, for whom, where you stand, with a date.
@@ -675,7 +675,7 @@ All five are part of every build. A Findability Build is $4,995, one time. A Ful
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -717,10 +717,10 @@ Eyebrow: Guide · For grant funded founders
 H1: Can SBIR or STTR money pay for a website?
 
 Subhead:
-Possibly. NIH lets Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) applicants request Technical and Business Assistance funds, up to $6,500 per Phase I project, for commercialization help. NIH does not list a website by name, so ask your program official before you count on it.
+Possibly, but check with your program official first. NIH lets Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) applicants request Technical and Business Assistance funds, up to $6,500 per Phase I project, for commercialization help. NIH does not list a website by name, so ask your program official before you count on it.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## What NIH says
 
@@ -744,7 +744,7 @@ H2: One fee fits inside a grant budget
 
 A Findability Build is $4,995, one time, which is under the $6,500 Phase I limit. If your program official agrees it is allowable, we will give you a written scope and quote for your application.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -789,7 +789,7 @@ Subhead:
 Ten minutes covers the basics: the company website, its database profiles, the founders' papers, the patents and any trial registration. You are looking for whether they agree with each other and with what the founders told you.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The ten minute look
 
@@ -806,7 +806,7 @@ This is not diligence; it is the look that comes before it. Full diligence on th
 
 ## When a company comes up short
 
-H2: When the science is good and the search is not
+H2: When strong science is hard to find online
 
 It happens all the time. Founders who are careful scientists often leave their online picture to chance, and the next investor sees the same gaps you did. Send them to us: we run a free search and show them what you saw.
 
@@ -818,7 +818,7 @@ A Findability Build is $4,995, one time, against about $36,000 a year for a mont
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -863,11 +863,11 @@ Subhead:
 Technology transfer offices protect the invention and negotiate the license. What happens next, when an investor or a partner searches the new company, is often left to founders who have never built a website. Some offices now keep a list of vetted firms their startups can hire for that. We would like to be on yours.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The gap
 
-H2: The license is signed. Then someone searches the company.
+H2: What investors find after a spinout is licensed
 
 What they usually find: a lab page that does not mention the company, a company with no site, and a university news item from the day the license was signed. The investor cannot connect the lab to the venture, and the venture looks smaller than it is.
 
@@ -886,7 +886,7 @@ H2: Startup money belongs in the lab
 
 A spinout's first money is research money. A Findability Build is $4,995 once, not a monthly retainer, so the startups you support spend on the work rather than on marketing they do not need yet.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 

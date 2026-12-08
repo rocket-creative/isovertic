@@ -34,7 +34,7 @@ H2: How the check works
 
 We read your public home page, your robots.txt file and your sitemap the way a search crawler does: one request each, without running JavaScript. Most AI crawlers do not run JavaScript either, so what we see is close to what they see. We do not log in, fill in forms or store the address you type.
 
-The check cannot tell you whether an AI assistant will name you. Nobody can promise that. It tells you whether the things in your hands are done.
+The check cannot tell you whether an AI assistant will name you. Nobody can promise that. It shows which parts of your website are set up correctly and which need work.
 
 Link: Read the study
 
@@ -56,7 +56,7 @@ The median biotech startup in our 2026 study passed 14.5 of 17, and only 8 of 98
 
 ## Call to action
 
-H2: Want a person to look?
+H2: Would you like our team to check for you?
 
 Send us your company name. We will look it up the way an investor would, in Google and in AI assistants, and show you what came back.
 
@@ -75,7 +75,7 @@ Primary query: how Isovertic uses AI. Secondary: AI policy marketing agency, doe
 
 Eyebrow: How we work
 
-H1: AI does the production work. People decide.
+H1: We use AI to work faster. People review everything before it is published.
 
 Subhead:
 AI can write the page. AI can design the page. We use it for both, and that is why we charge a fraction of what an agency charges. Here is exactly where AI is used, where a person checks it, and what we never let it do.
@@ -112,7 +112,7 @@ H2: What we never do
 H2: Questions about how we use AI
 
 **Is my website written by AI?**
-The first draft usually is. Then Kristen's team of scientists shapes it, and your team approves every word. What goes live is what people decided to publish.
+The first draft usually is. Then Kristen's team of scientists shapes it, and your team approves every word. Nothing is published until your team approves it.
 
 **Which AI tools do you use?**
 Mainly Claude and ChatGPT for drafting and code, on business accounts. We tell you in writing which services touch your material before we start.
@@ -124,7 +124,7 @@ We do not put unpublished data into AI tools. If a page needs it, it waits until
 
 H2: See what people find about your work
 
-Send us a name. We will look it up the way a stranger would and show you what came back.
+Send us a name. We will check what AI and Google say about you and send you the results.
 
 Button: Start with a search
 
@@ -184,7 +184,7 @@ H2: Why we charge once
 
 We are a new agency, and we built the business around one fee: $4,995 for a Findability Build, $8,995 in two payments for a Full Build, and care plans from $50 a month if you want us to keep it current. You own everything we build.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -235,7 +235,7 @@ H2: Side by side
 | Who writes the science | You | Usually you | Depends: ask |
 | Found in Google and AI assistants | Up to you | Often not in scope | Ask what is included |
 | Time from you | High | Medium | Low to medium |
-| Typical risk | The site never gets finished | Words and build drift apart | Monthly cost keeps running |
+| Typical risk | The site never gets finished | The writing and the design may not work well together | Monthly cost keeps running |
 
 ## Do it yourself
 
@@ -263,7 +263,7 @@ H2: Where we fit
 
 We are a new agency with the price of a freelancer and the team of an agency: Kristen Coughlin's team of scientists on the words, George Stoff's team of engineers on the build, $4,995 once.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -280,7 +280,7 @@ Usually before a raise, a launch or a partnership, when investors and buyers are
 
 ## Call to action
 
-H2: See what a stranger finds about you
+H2: See what AI and Google say about you
 
 Send us your company name. We will look it up the way an investor would and show you what came back.
 
@@ -313,7 +313,7 @@ H2: What a sponsor looks for
 2. **Scale and stage.** Clinical or commercial, batch sizes and capacity you can state.
 3. **Quality systems.** The certifications and inspection history you can publish, stated exactly.
 4. **Sites.** Where the work happens, with what each site does.
-5. **A person.** A named contact for business development and a technical contact.
+5. **A named contact.** A named contact for business development and a technical contact.
 
 ## Wording to watch
 
@@ -440,10 +440,10 @@ We took 100 US biotech, medtech, diagnostics and research tools startups that an
 H2: Five findings
 
 1. **57% give search engines no organization data.** Without it, Google and AI assistants have to guess who the company is, what it is called and which profiles belong to it. It is the most commonly missed check, and one of the quickest to fix.
-2. **32% have a page title that is only the company name.** The title is the line Google shows in results. "Acme Therapeutics" tells a stranger nothing; "Acme Therapeutics: antibodies for fibrosis" does.
+2. **32% have a page title that is only the company name.** The title is the line Google shows in results. "Acme Therapeutics" tells an investor nothing; "Acme Therapeutics: antibodies for fibrosis" does.
 3. **Only 40% pass all five investor checks.** A title that says what you do, a main headline, a team page, a way to reach a person, and something that shows the site is current.
 4. **Only 23% pass all seven machine checks.** Text readable without JavaScript, organization data, links to profiles, crawlers allowed in, a sitemap, a search description and a preferred address.
-5. **11% are close to invisible to AI crawlers.** Their home page text only appears after JavaScript runs, and most AI crawlers do not run it. 2% block AI answer crawlers in robots.txt.
+5. **On 11% of sites, many AI tools may not be able to read the home page text.** Their home page text only appears after JavaScript runs, and most AI crawlers do not run it. 2% block AI answer crawlers in robots.txt.
 
 ## All seventeen checks
 
@@ -519,7 +519,7 @@ Yes. Please link to this page and give the date: Isovertic, 2026 Biotech Startup
 
 ## Call to action
 
-H2: See what a stranger finds about you
+H2: See what AI and Google say about you
 
 Send us your company name. We will look it up the way an investor would, in Google and in AI assistants, and show you what came back.
 
@@ -615,7 +615,7 @@ H2: A page for every model, and an answer for every question
 
 Kristen Coughlin's team of scientists shaped the language. George Stoff's team of engineers built the catalog.
 
-## The whole board
+## Full results: where ingenious appears and where it does not
 
 H2: Where it has landed, and where it has not
 
@@ -625,7 +625,7 @@ Strongest, after the questions: reporter models, tag knockins and allele design.
 
 - Broad category searches go to the largest providers: "knockout mouse model", "knockin mouse model", "humanized mouse model", "humanized mouse model company", "custom knockout mouse".
 - Five single genes do not place: PD1, PD L1, IL4, CD3E and ACE2.
-- Disease area searches do not place: Alzheimers mouse models, syngeneic tumor models, tumor suppressor knockout mice, humanized mouse model for antibody testing. Those pages exist and are not competitive yet.
+- Disease area searches do not place: Alzheimers mouse models, syngeneic tumor models, tumor suppressor knockout mice, humanized mouse model for antibody testing. Those pages are live but do not appear on the first page of results yet.
 - Rat models do not place, knockout or knockin.
 - Four colony services do not place: management, cryopreservation, rederivation and genotyping.
 

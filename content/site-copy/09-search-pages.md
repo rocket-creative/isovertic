@@ -21,14 +21,14 @@ Subhead:
 A life science website has two readers: the scientist who checks your evidence and the investor, partner or buyer who needs the point in one screen. We design and build sites that work for both, and that Google and AI assistants can read. One fee, then a care plan from $50 a month if you want us to keep it current.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## What makes it different
 
 H2: Why a life science site is harder than most
 
-- **The words carry the risk.** A claim about efficacy, a regulatory status or a patent can cost you more than a slow page. The wording has to match what you have published and been granted.
-- **The reader is often a scientist.** Vague copy reads as nothing to show. A specialist wants the method, the model and the paper.
+- **Scientific and regulatory claims must be accurate.** A claim about efficacy, a regulatory status or a patent can cost you more than a slow page. The wording has to match what you have published and been granted.
+- **The reader is often a scientist.** Scientists look for specific methods, models and evidence. A specialist wants the method, the model and the paper.
 - **The search starts with a name.** Most visitors arrive by searching your company, your lab or your product, not a generic phrase. That search has to land on a page you wrote.
 - **The site has to connect the pieces.** The lab page, the papers, the patent, the company and the database profiles should point to each other, so people and machines see one story.
 
@@ -38,9 +38,9 @@ H2: What every build includes
 
 1. **A page for each thing people look up.** The company, the science, the team, the product or pipeline, and a way to reach a person.
 2. **Words shaped by scientists.** Kristen Coughlin's team of scientists shapes the language so an investor and another scientist can both follow it, and oversees the final wording so it matches what you publish.
-3. **A build engineers can stand behind.** George Stoff's team of engineers builds the site fast, readable without JavaScript, with structured data that tells Google and AI assistants who you are.
+3. **A fast, secure website that AI and Google can read.** George Stoff's team of engineers builds the site fast, readable without JavaScript, with structured data that tells Google and AI assistants who you are.
 4. **Connections.** We link the site to your lab page, your papers, your LinkedIn and your database profiles, and they link back where you control them.
-5. **A search before and after.** We look you up the way a stranger would before we start, and again when the site is live, and show you both.
+5. **A search before and after.** We check what AI and Google say about you before we start, and again when the site is live, and show you both.
 
 You approve every word before anything goes public.
 
@@ -63,7 +63,7 @@ A Findability Build is $4,995, one time, for up to 15 pages. A Full Build is $8,
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -79,14 +79,14 @@ Yes. Biotech startups, university spinouts, medical device and diagnostics teams
 Kristen Coughlin's team of scientists shapes the language and oversees the final wording so it matches what you publish. Your team approves every word before it goes live.
 
 **Will the site rank on Google or show up in ChatGPT?**
-Nobody can promise that honestly. We build every page so search engines and AI assistants can read it, connect it to the rest of your record, and show you what a stranger finds before and after.
+Nobody can promise that honestly. We build every page so search engines and AI assistants can read it, connect it to the rest of your record, and show you what AI and Google say before and after.
 
 **How long does a build take?**
 Most Findability Builds go live in a few weeks. The slowest part is usually the approval of the wording.
 
 ## Call to action
 
-H2: See what a stranger finds about you
+H2: See what AI and Google say about you
 
 Send us a name: your company, your lab or your product. We will look it up the way an investor, a partner or a buyer would and show you what came back. It is free.
 
@@ -108,10 +108,10 @@ Eyebrow: Life science marketing agency
 H1: A life science marketing agency that starts with what people find
 
 Subhead:
-Before anyone answers your ad, reads your email or takes your meeting, they look you up. We are a life science marketing agency that fixes that first: what an investor, a partner or a buyer finds when they search your name, your lab, your company or your product. One fee, not a monthly retainer.
+Before anyone answers your ad, reads your email or takes your meeting, they look you up. We start by improving what people find when they look you up: what an investor, a partner or a buyer finds when they search your name, your lab, your company or your product. One fee, not a monthly retainer.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## What we do
 
@@ -120,7 +120,7 @@ H2: What we do, and what we do not
 We do:
 
 - Websites for biotech, medical device, diagnostics and research tools companies, written by scientists and built by engineers.
-- The connections between your site, your lab page, your papers, your patent and your database profiles.
+- Clear links between your website, lab page, papers, patents and company profiles.
 - Structured data, so Google and AI assistants can tell who you are and what you do.
 - A search before and after, so you see what changed.
 - AI automation for the repetitive work: publication tracking, quote replies, catalog pages. Link: AI automation
@@ -139,7 +139,7 @@ Early on, every dollar is a research dollar. A monthly retainer at published rat
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
-Button: See every price
+Button: See pricing
 
 ## The team
 
@@ -167,7 +167,7 @@ Yes. We write only to the regulatory status you have been granted, and your team
 
 ## Call to action
 
-H2: See what a stranger finds about you
+H2: See what AI and Google say about you
 
 Send us a name. We will look it up the way an investor, a partner or a buyer would and show you what came back. It is free.
 
@@ -193,7 +193,7 @@ Subhead:
 Ours costs $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages. Across the market the price depends on four things: how many pages, who writes the science, how custom the design is, and whether you pay once or every month.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## What drives the price
 
@@ -224,7 +224,7 @@ H2: Our prices, all published
 - **Full Build, $8,995 in two payments.** Up to 40 pages, with proof and purchasing pages and the searches rechecked at 90 days.
 - **Care plans from $50 a month.** Hosting and updates, month to month.
 
-Button: See every price
+Button: See pricing
 
 ## Questions
 
@@ -269,10 +269,10 @@ Eyebrow: Guide · For diagnostics founders
 H1: What a diagnostics startup website needs to say
 
 Subhead:
-Three things, in plain words: what the test measures, who it is for, and its status today. A diagnostics site gets in trouble when the third one is missing or reads bigger than it is.
+Three things, in plain words: what the test measures, who it is for, and its status today. Always state the test's current regulatory status, and never overstate it.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The short answer
 
@@ -282,7 +282,7 @@ H2: Five things, in this order
 2. **Who it is for.** The patients, the setting and the person who orders it.
 3. **The status.** Research use only, in development, or the clearance or authorization you have been granted, with the date. Nothing beyond it.
 4. **The evidence.** The studies you have published, linked to the paper.
-5. **A person.** For investors, partners and labs that want to talk.
+5. **A named contact.** For investors, partners and labs that want to talk.
 
 ## Wording to watch
 
@@ -341,7 +341,7 @@ Subhead:
 A scientist looking for a reagent searches the target, the species and the application, then looks for papers that used it. Your website needs a page that answers that exact search, for every product, with the data and the papers behind it.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The short answer
 
@@ -410,7 +410,7 @@ Subhead:
 A sponsor building a shortlist of contract research organizations (CROs) searches the study type, the model and the therapeutic area. Your site needs a page for each service you run, with the capacity, the timelines and a person to ask.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The short answer
 
@@ -479,7 +479,7 @@ Subhead:
 Four readers look you up: an investor, a health system, a clinician and a patient. Each one wants to know who you help, what the evidence shows, how you handle their data, and whether the product is regulated.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The short answer
 
@@ -489,7 +489,7 @@ H2: Five things, in this order
 2. **The evidence.** Studies, pilots and outcomes you can publish, with dates.
 3. **Data.** How patient information is handled, written with your privacy and security advisors.
 4. **The status.** Whether the software is regulated as a medical device, and the status you have been granted. Nothing beyond it.
-5. **A person.** For health systems, partners and investors.
+5. **A named contact.** For health systems, partners and investors.
 
 ## Wording to watch
 
@@ -548,7 +548,7 @@ Subhead:
 Google's own guidance is plain: the pages it uses in AI Overviews and AI Mode are chosen with the same systems as regular Search. There is no special file, tag or markup to add. A page has to be indexed, eligible for a snippet, and answer the question clearly.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The short answer
 
@@ -620,10 +620,10 @@ Eyebrow: Guide · Getting found
 H1: How to get a Google knowledge panel for your company
 
 Subhead:
-You cannot apply for one. Google shows a knowledge panel when it is confident it knows who you are, from sources it trusts. What you can do is make your company easy to recognize, claim the panel when it appears, and keep the facts the same everywhere.
+You cannot apply for a knowledge panel, but you can make your company easier for Google to recognize. Google shows a knowledge panel when it is confident it knows who you are, from sources it trusts. What you can do is make your company easy to recognize, claim the panel when it appears, and keep the facts the same everywhere.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The short answer
 
@@ -688,10 +688,10 @@ Eyebrow: Guide · For scientists
 H1: Your researcher profile: Google Scholar, ORCID and the lab page
 
 Subhead:
-When someone looks up a scientist, three things usually come back: a Google Scholar profile, an ORCID record and a lab page. If they are current and point to each other, a stranger can find your work and reach you in a minute.
+When someone looks up a scientist, three things usually come back: a Google Scholar profile, an ORCID record and a lab page. If they are current and point to each other, an investor can find your work and reach you in a minute.
 
 Primary button: See what people find about your work
-Secondary button: See every price
+Secondary button: See pricing
 
 ## The short answer
 
@@ -732,7 +732,7 @@ Sources: ORCID; Google Scholar help, checked December 7, 2026.
 
 ## Call to action
 
-H2: See what a stranger finds when they look you up
+H2: See what AI and Google say about you
 
 Send us your name and your institution. We will search the way a collaborator or an investor would and show you what came back.
 

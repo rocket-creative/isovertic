@@ -15,12 +15,12 @@ Primary query: AI automation for life science companies. Secondary: workflow aut
 
 Eyebrow: AI automation for life science teams
 
-H1: Your scientists belong in the lab, not in the inbox
+H1: Give your team more time by automating repetitive work
 
 Subhead:
 Maybe someone on your team tracks new publications that cite your products by hand. Maybe someone answers the same quote request for the fortieth time, or copies catalog data into web pages. AI can do that work. Our engineers build it so it runs on your real data, and where a wrong answer would cost you, a person on your team still approves it. One fee to build, a small monthly fee to run, no retainer.
 
-Primary button: Tell us the task you would hand off
+Primary button: Tell us what you want to automate
 
 Trust line: Free workflow review · Fixed quote first · A person approves what matters · You own what we build
 
@@ -32,7 +32,7 @@ We see the same pattern in many growing life science companies. Inquiries need a
 
 The work goes to whoever can do it. Often that is a scientist or the person who runs the company. Those hours are taken from the work only they can do.
 
-Most of that repetitive work follows a pattern, and software and AI are good at patterns. The hard part is knowing where the pattern ends and a person has to decide. We design that part.
+Most of that repetitive work follows a pattern, and software and AI are good at patterns. We work with you to decide which steps can be automated and which need human review.
 
 ## What we automate
 
@@ -128,7 +128,7 @@ Some work is too particular to price from a menu. We start with a short call to 
 
 You can take the report and do nothing with it.
 
-Button: Tell us the task you would hand off
+Button: Tell us what you want to automate
 
 ## What it costs
 
@@ -148,7 +148,7 @@ H2: If people cannot find you yet, start with getting found
 
 Automation saves hours once inquiries are coming in. If investors, partners and buyers cannot find you yet, start with a Findability Build: $4,995, one time, not a monthly retainer. Your money belongs in the lab.
 
-Buttons: Start with a search · See every price
+Buttons: Start with a search · See pricing
 
 ## Questions
 
@@ -178,6 +178,6 @@ H2: Tell us one repetitive task you want to hand off
 
 Send us the task and how often your team does it. We will reply and tell you whether it can be automated and what a person still needs to check. The reply includes a fixed quote.
 
-Buttons: Tell us the task you would hand off · See every price
+Buttons: Tell us what you want to automate · See pricing
 
 Closing line: Your scientists belong in the lab. Software does the repetitive work.
