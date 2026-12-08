@@ -537,7 +537,7 @@ Primary query: ingenious targeting laboratory case study. Secondary: mouse model
 
 ## Hero
 
-Eyebrow: Case study · Our lead client
+Eyebrow: Case study · Published with the client's permission
 
 H1: 62 searches a researcher would type. Here is what came back.
 
@@ -718,6 +718,14 @@ H2: In their words
 "We have worked with several independent marketers and digital marketing firms over the years, with mixed results. Working with George Stoff and the Isovertic team was a meaningful change. They were responsive, easy to work with, and substantially improved our online visibility and the volume of qualified inbound leads."
 
 Paul Sheiffele, President, ingenious targeting laboratory
+
+## Why one name
+
+H2: Why you only see one client name here
+
+We work with healthcare and life science companies, and most of that work is confidential. Researchers protect unpublished findings and clients protect intellectual property, so the majority of what we build sits behind a confidentiality agreement and never carries our name. ingenious targeting laboratory agreed to let us publish this one. That is why the same company appears in our examples, and it is not because it is the only company we build for.
+
+Where we cannot name a client, we publish the method instead, or we count something anyone can check for themselves. Our study of 100 biotech startup websites is the other half of that, and it names no company at all.
 
 ## What it does not prove
 

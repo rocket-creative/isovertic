@@ -951,7 +951,7 @@ H2: New, small, and built to be faster and cheaper
 
 We are a startup, and that is the point. We are not paying for a building full of account managers, so we charge one fee instead of a retainer. We use AI for the production work, so most of our builds go live in a few weeks. And we publish our prices, which most agencies in this field do not.
 
-What we do not have yet is a long list of clients. So we show our work instead: our lead client, ingenious targeting laboratory, and a study of 100 biotech startup websites anyone can read.
+We are new, so our client list is short, and most of it is work we are not free to name. Healthcare and life science clients protect unpublished findings and intellectual property, so almost everything we build sits behind a confidentiality agreement. ingenious targeting laboratory agreed to let us publish theirs, and our study of 100 biotech startup websites names no company at all, so anyone can read it.
 
 Link: Read the ingenious case study
 Link: Read the study

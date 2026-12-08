@@ -3,6 +3,7 @@
 // because middleware.ts only serves paths linked from the nav or the footer; dropping a link retires a page.
 export const primaryNav = [
   { href: "/stages", label: "Stages" },
+  { href: "/ingenious-case-study", label: "Case study" },
   { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "Team" },
   { href: "/contact", label: "Contact" },
