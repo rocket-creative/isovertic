@@ -531,51 +531,185 @@ Button: Start with a search
 
 URL: /ingenious-case-study
 Published: 2026-12-07
-Title tag: Case Study: ingenious targeting laboratory | Isovertic
-Meta description: How researchers started finding ingenious targeting laboratory by the exact model they search for, in Google results and in Google's AI answers.
+Title tag: Case Study: 62 Searches for ingenious targeting laboratory | Isovertic
+Meta description: We ran 62 searches a researcher would type. ingenious came back first on 13, on page one of 35, and in Google's AI answers on 33. Dated results, misses included.
 Primary query: ingenious targeting laboratory case study. Secondary: mouse model company marketing, life science SEO case study, AI search case study biotech.
 
 ## Hero
 
 Eyebrow: Case study · Our lead client
 
-H1: How researchers started finding ingenious by the model they search for
+H1: 62 searches a researcher would type. Here is what came back.
 
 Subhead:
-ingenious targeting laboratory builds custom mouse models. Researchers do not search for a company; they search for a gene and a model type, such as "IL6 conditional knockout mouse". We rebuilt genetargeting.com so there is a page that answers those searches, and recorded what Google and its AI showed in November 2026.
+ingenious targeting laboratory builds custom mouse models. Researchers do not search for a company. They search for a gene, a model type, a service, or they type a plain question. On December 7, 2026 we ran 62 of those searches on Google and in Google's AI Mode, recorded every result, and counted. ingenious paid for no ads on any of them.
 
-## The problem
+## The count
 
-H2: The searches had no page to land on
+H2: What 62 searches came back with
 
-A researcher who needs a model types the gene and the model type. If the supplier has no page for that exact model, the search goes to a competitor or a paper. The old site described services. It did not have a page for each gene researchers search.
+Stat row:
+- **13 of 62** searches put ingenious first on Google
+- **35 of 62** put ingenious on page one
+- **33 of 62** showed ingenious in one of Google's AI answers
+
+Every search is one cell below, in order of where it landed. The thirteen bright cells are the first places.
+
+Diagram: search-board
+
+Small print: Recorded December 7, 2026 in Chrome, not signed in, from Long Island, New York. Rank counts free web results only, never ads. Results change by person, place and day. The full table of all 62 searches is further down this page.
+
+## The finding
+
+H2: The questions buyers type outperform the product pages
+
+Nine of the 62 searches were plain questions and comparisons rather than model names: how long a knockout takes, conditional versus conventional, in house versus outsourced breeding, what a floxed allele is. They did better than the rest of the set on every measure we counted.
+
+Diagram: question-lift
+
+One result makes the same point from the other side. The search "who makes custom knockout mice" does not put ingenious on page one at all, and Google's AI Mode still answers it by naming ingenious targeting laboratory as a United States supplier. The AI reads the guides even where the ranking has not arrived.
+
+So the pages that answer a question in plain words are pulling more weight than the catalog pages, and they are the cheaper pages to write. That is where the next stage of the work goes.
+
+## Where it leads
+
+H2: First on Google, with no ads
+
+- **"how long does it take to make a knockout mouse"** first. Both of Google's AI answers name ingenious.
+- **"conditional knockout vs conventional knockout"** first. AI Mode cites the ingenious guide.
+- **"in house vs outsourced mouse breeding"** first. Both AI answers name ingenious.
+- **"speed expansion mouse breeding"** first. Both AI answers name ingenious.
+- **"mouse model company Long Island"** first. Both AI answers name ingenious.
+- **"reporter knockin mouse"** first. The AI Overview points readers to the ingenious guide.
+- **"HA tag knockin mouse"** first. Both AI answers name ingenious.
+- **"cDNA knockin mouse"** first. The AI Overview cites ingenious three times.
+- **"conditional knockin mouse"** first. Both AI answers cite ingenious.
+- **"Cre driver line mouse"** first. AI Mode names ingenious.
+- **"critical exon selection knockout"** first.
+- **"point mutation mice disease variant"** first. Both AI answers name ingenious.
+- **"mouse backcrossing service"** first. The AI Overview names ingenious Backcrossing Services by name.
+
+Second on Google: "LAG3 humanized mouse", "TIM3 humanized mouse" above The Jackson Laboratory, "mouse cohort breeding services", "FLAG tag knockin mouse", "LacZ knockin mouse", "inducible Rosa26 mouse", "C57BL/6J vs C57BL/6N", "why do mouse models fail" and "difference between knockin and transgenic mice".
+
+Third on Google: "CTLA4 humanized mouse", "IL6 conditional knockout mouse", "GFP knockin mouse", "knockout first allele", "custom mouse model cost" and "what is a floxed allele".
+
+## What the AI answered
+
+H2: What Google's AI said
+
+Google answers many of these searches twice, once in the AI Overview above the results and once in AI Mode. We read both on every search and recorded whether ingenious was named or cited.
+
+Diagram: ai-answers
+
+Twice, Google's AI named the company with a garbled name, writing "geneTargeter" and "genOtarget" instead of ingenious targeting laboratory. We show that because it is the kind of thing a company never learns about its own listing. It is a naming and structured data fix on those pages, and it is on the list.
 
 ## What we built
 
-H2: A page for every model researchers search
+H2: A page for every model, and an answer for every question
 
-- A catalog with a page for each gene and model type, written from ingenious's own catalog data.
-- Plain answers on every page: what the model is, which background, how it ships, and how to ask for a quote.
+- A page for each gene, model type and service, written from the ingenious catalog.
+- Guides and comparisons that answer the questions buyers type before they are ready to ask for a quote.
+- Plain answers on every page: what the model is, which background, how it ships, how to ask for a quote.
 - Structured data that tells Google and AI assistants what each model is and who supplies it.
-- Links from each model to the published papers that used ingenious models.
+- Links from each model to published papers that used ingenious models.
 
 Kristen Coughlin's team of scientists shaped the language. George Stoff's team of engineers built the catalog.
 
-## What happened
+## The whole board
 
-H2: What Google showed, recorded in November 2026
+H2: Where it has landed, and where it has not
 
-- **"CTLA4 humanized mouse model":** ingenious was the first free result on Google, right under the ads.
-- **"IL6 conditional knockout mouse":** ingenious ranked above The Jackson Laboratory and Cyagen in the free results.
-- **Google's AI, asked where to buy an IL6 conditional knockout mouse:** it listed ingenious first under commercial suppliers.
-- **Google's AI on CTLA4 and IL6 humanized models:** it named ingenious with its ready to ship lines, next to the largest suppliers.
+Strongest, after the questions: reporter models, tag knockins and allele design. Six of the thirteen first places sit here, plus the knockin searches further down the table. These are the pages written straight from the ingenious catalog. Then breeding and colony work: backcrossing is first, cohort breeding second, and Google's AI names ingenious on both.
 
-ingenious paid for no ads on these searches.
+27 of the 62 searches do not show ingenious on page one. Being specific about which ones is the point of this page.
+
+- Broad category searches go to the largest providers: "knockout mouse model", "knockin mouse model", "humanized mouse model", "humanized mouse model company", "custom knockout mouse".
+- Five single genes do not place: PD1, PD L1, IL4, CD3E and ACE2.
+- Disease area searches do not place: Alzheimers mouse models, syngeneic tumor models, tumor suppressor knockout mice, humanized mouse model for antibody testing. Those pages exist and are not competitive yet.
+- Rat models do not place, knockout or knockin.
+- Four colony services do not place: management, cryopreservation, rederivation and genotyping.
+
+Every one of those is a page or a fix we can name, and we will publish the next count with its date beside it.
+
+## All 62 searches
+
+H2: The full table
+
+Rank is the free web result position on Google page one. The word none means ingenious was not on page one.
+
+| Search | Google | AI Overview | AI Mode |
+|---|---|---|---|
+| how long does it take to make a knockout mouse | 1 | names ingenious | names ingenious |
+| conditional knockout vs conventional knockout | 1 | names ingenious | cites the guide |
+| in house vs outsourced mouse breeding | 1 | names ingenious | names ingenious |
+| speed expansion mouse breeding | 1 | names ingenious | names ingenious |
+| mouse model company Long Island | 1 | names ingenious | names ingenious |
+| reporter knockin mouse | 1 | cites the guide | cites |
+| HA tag knockin mouse | 1 | links genetargeting.com | names ingenious |
+| cDNA knockin mouse | 1 | cites three times | names ingenious |
+| conditional knockin mouse | 1 | cites | cites |
+| Cre driver line mouse | 1 | no | names ingenious |
+| critical exon selection knockout | 1 | no | no |
+| point mutation mice disease variant | 1 | names ingenious | names ingenious |
+| mouse backcrossing service | 1 | names the service | names ingenious |
+| LAG3 humanized mouse | 2 | cites | vendor table |
+| TIM3 humanized mouse | 2 | garbled name | names ingenious |
+| mouse cohort breeding services | 2 | names ingenious | names ingenious |
+| FLAG tag knockin mouse | 2 | no | links genetargeting.com |
+| LacZ knockin mouse | 2 | no | no |
+| inducible Rosa26 mouse | 2 | names ingenious | names ingenious |
+| C57BL/6J vs C57BL/6N | 2 | names ingenious | names ingenious |
+| why do mouse models fail | 2 | names ingenious | no |
+| difference between knockin and transgenic mice | 2 | no | no |
+| CTLA4 humanized mouse | 3 | names ingenious | names ingenious |
+| IL6 conditional knockout mouse | 3 | names ingenious | names ingenious |
+| GFP knockin mouse | 3 | names the model | no |
+| knockout first allele | 3 | cites twice | no |
+| custom mouse model cost | 3 | names the domain | no |
+| what is a floxed allele | 3 | no | no |
+| point mutation mouse model | 4 | cites | source card |
+| H11 safe harbor mouse | 4 | no | no |
+| conditional knockout mouse model | 5 | cites | no |
+| Rosa26 knockin mouse | 5 | no | source card |
+| tdTomato knockin mouse | 5 | cites | no |
+| tissue specific knockout mouse | 5 | names ingenious | no |
+| floxed mouse | 6 | no | no |
+| mouse colony management services | none | names ingenious | no |
+| tamoxifen inducible Cre mouse | none | cites | source card |
+| who makes custom knockout mice | none | no | names ingenious |
+| PD1 humanized mouse | none | garbled name | no |
+| PD L1 humanized mouse | none | no | no |
+| IL4 humanized mouse | none | no | no |
+| CD3E humanized mouse | none | no | no |
+| ACE2 transgenic mice | none | no | no |
+| knockin mouse model | none | no | no |
+| humanized mouse model | none | no | no |
+| knockout mouse model | none | no | no |
+| custom knockout mouse | none | no | no |
+| humanized immune checkpoint mice | none | no | no |
+| humanized mouse model company | none | no | no |
+| double humanized checkpoint mice | none | no | no |
+| humanized mouse model for antibody testing | none | no | no |
+| knockout rat model | none | no | no |
+| knockin rat model | none | no | no |
+| Alzheimers mouse models | none | no | no |
+| syngeneic tumor models | none | no | no |
+| tumor suppressor knockout mice | none | no | no |
+| BAC transgenic mouse | none | no | no |
+| lineage tracing mouse model | none | no | no |
+| how to design a conditional knockout | none | no | no |
+| mouse cryopreservation service | none | no | no |
+| mouse rederivation service | none | no | no |
+| mouse genotyping service | none | no | no |
+
+## Over time
+
+H2: November to December
+
+In November 2026, ingenious was the first free result for "CTLA4 humanized mouse model" and ranked above The Jackson Laboratory for "IL6 conditional knockout mouse". On December 7 those two searches put ingenious third. Rankings move, which is why every result here carries the date it was recorded, and why we count again.
 
 Image: /images/proof/ctla4-google-first-free-result.jpg | Google results for CTLA4 humanized mouse model, recorded November 2026. ingenious targeting laboratory is the first free result.
-Image: /images/proof/il6-knockout-google-above-jax.jpg | Google results for IL6 conditional knockout mouse, recorded November 2026. ingenious ranks above The Jackson Laboratory and Cyagen.
 Image: /images/proof/il6-knockout-google-ai-listed-first.jpg | Google AI answer on where to buy an IL6 conditional knockout mouse, recorded November 2026. ingenious is listed first under commercial suppliers.
-Image: /images/proof/ctla4-google-ai-named-supplier.jpg | Google AI answer on CTLA4 humanized mice, recorded November 2026, naming ingenious with its catalog models.
 
 ## In their words
 
@@ -589,14 +723,14 @@ Paul Sheiffele, President, ingenious targeting laboratory
 
 H2: What this does and does not show
 
-Search results change from day to day and person to person, which is why every result above carries the date we recorded it, and why we check again. Broad service searches, such as "knockout mouse model service", are still led by the largest providers. That is the next stage of the work. We do not promise any client a ranking or a mention in an AI answer; we build what is in our hands and show you what changed.
+This is where ingenious appeared on one day, across 62 searches we chose from its catalog, its services and the questions its buyers ask. It does not promise that another company will rank or be named by an AI tool, and we do not promise that to any client. We build what is in our hands, record the results with a date, and show you what changed, the misses with the wins.
 
-Small print: Kristen Coughlin previously worked at ingenious targeting laboratory. She steps out of account decisions where a conflict is possible. Screenshots recorded in November 2026 on Google in the United States.
+Small print: Kristen Coughlin previously worked at ingenious targeting laboratory. She steps out of account decisions where a conflict is possible. Searches run on Google in the United States, signed out, from Long Island, New York.
 
 ## Call to action
 
 H2: See what a researcher finds when they search your products
 
-Send us a product or a model name. We will search it the way a buyer would, in Google and in AI assistants, and show you what came back.
+Send us a product, a model name or a question your buyers ask. We will search it the way a buyer would, in Google and in Google's AI answers, and show you what came back, dated.
 
 Button: Start with a search
