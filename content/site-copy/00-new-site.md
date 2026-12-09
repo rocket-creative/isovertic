@@ -52,7 +52,7 @@ They are asking three questions, in this order:
 
 H2: One stage, in under forty seconds
 
-Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-vertical.mp4 | Stage 05, funding: what an investor finds when they look you up today, and what we connect instead.
+Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-vertical.mp4 | Stage 05, funding: what an investor finds when they look you up today, and what we fix.
 
 ## The money
 
@@ -289,7 +289,7 @@ Trust line: Scientists on the words · Engineers on the build · One fee from $4
 
 H2: Stage 01 in under forty seconds
 
-Video: /video/stages/isovertic-stage-01.mp4 /video/stages/isovertic-stage-01-vertical.mp4 | Stage 01, the question: what someone finds when they look up a researcher with a new idea, and what we connect.
+Video: /video/stages/isovertic-stage-01.mp4 /video/stages/isovertic-stage-01-vertical.mp4 | Stage 01, the question: what someone finds when they look up a researcher with a new idea, and what we fix.
 
 ## What people often find today
 
@@ -364,7 +364,7 @@ Trust line: Scientists on the words · Engineers on the build · One fee from $4
 
 H2: Stage 02 in under forty seconds
 
-Video: /video/stages/isovertic-stage-02.mp4 /video/stages/isovertic-stage-02-vertical.mp4 | Stage 02, work underway: what someone finds when they look up an active project, and what we connect.
+Video: /video/stages/isovertic-stage-02.mp4 /video/stages/isovertic-stage-02-vertical.mp4 | Stage 02, work underway: what someone finds when they look up an active project, and what we fix.
 
 ## What people often find today
 
@@ -439,7 +439,7 @@ Trust line: Scientists on the words · Engineers on the build · One fee from $4
 
 H2: Stage 03 in under forty seconds
 
-Video: /video/stages/isovertic-stage-03.mp4 /video/stages/isovertic-stage-03-vertical.mp4 | Stage 03, the first finding: what someone finds when they look up a new result, and what we connect.
+Video: /video/stages/isovertic-stage-03.mp4 /video/stages/isovertic-stage-03-vertical.mp4 | Stage 03, the first finding: what someone finds when they look up a new result, and what we fix.
 
 ## What people often find today
 
@@ -514,7 +514,7 @@ Trust line: Scientists on the words · Engineers on the build · One fee from $4
 
 H2: Stage 04 in under forty seconds
 
-Video: /video/stages/isovertic-stage-04.mp4 /video/stages/isovertic-stage-04-vertical.mp4 | Stage 04, outside validation: what a possible partner finds when they look you up, and what we connect.
+Video: /video/stages/isovertic-stage-04.mp4 /video/stages/isovertic-stage-04-vertical.mp4 | Stage 04, outside validation: what a possible partner finds when they look you up, and what we fix.
 
 ## What people often find today
 
@@ -588,7 +588,7 @@ Trust line: Scientists on the words · Engineers on the build · One fee from $4
 
 H2: Stage 05 in under forty seconds
 
-Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-vertical.mp4 | Stage 05, funding: what an investor finds when they look you up today, and what we connect instead.
+Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-vertical.mp4 | Stage 05, funding: what an investor finds when they look you up today, and what we fix.
 
 ## What people often find today
 
@@ -668,7 +668,7 @@ Trust line: Scientists on the words · Engineers on the build · One fee from $4
 
 H2: Stage 06 in under forty seconds
 
-Video: /video/stages/isovertic-stage-06.mp4 /video/stages/isovertic-stage-06-vertical.mp4 | Stage 06, becoming a company: what someone finds when the lab and the company carry different names, and what we connect.
+Video: /video/stages/isovertic-stage-06.mp4 /video/stages/isovertic-stage-06-vertical.mp4 | Stage 06, becoming a company: what someone finds when the lab and the company carry different names, and what we fix.
 
 ## What people often find today
 
@@ -741,7 +741,7 @@ Trust line: Scientists on the words · Engineers on the build · Full Build $8,9
 
 H2: Stage 07 in under forty seconds
 
-Video: /video/stages/isovertic-stage-07.mp4 /video/stages/isovertic-stage-07-vertical.mp4 | Stage 07, selling a real product: what a buyer finds after the demo, and what we connect.
+Video: /video/stages/isovertic-stage-07.mp4 /video/stages/isovertic-stage-07-vertical.mp4 | Stage 07, selling a real product: what a buyer finds after the demo, and what we fix.
 
 ## What people often find today
 
