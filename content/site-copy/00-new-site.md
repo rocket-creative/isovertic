@@ -994,6 +994,8 @@ H1: Start with a search
 Subhead:
 Send us a name, a lab, a project or a product. We check what AI and Google say about you and send you the results. Our team reads every request. We will not call unless you ask us to.
 
+Link: Run the free search now
+
 ## The form
 
 Choice (required, one of):
@@ -1004,7 +1006,7 @@ Choice (required, one of):
 Fields:
 - Your name
 - Work email
-- Company website
+- Company or lab website (optional)
 - What should we search for? Enter a person, lab, company or product.
 - Which stage are you at? (optional)
 - Who needs to find you? (optional)
@@ -1018,7 +1020,7 @@ Under the button: We use this to run your search and to reply to you. We do not 
 
 H2: What happens next
 
-- **Free search:** we look you up the way an investor, a collaborator and a buyer would, and send you what came back, dated.
+- **Free search:** we look you up the way an investor, a collaborator and a buyer would, and send you what came back, dated. You can also run it yourself and read the report the moment it finishes. Link: Run the free search now
 - **A price:** you get a fixed price in writing for the Findability Build or the Full Build, with anything outside the scope noted.
 - **Other questions:** our team will reply by email.
 

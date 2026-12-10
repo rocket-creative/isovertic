@@ -33,16 +33,22 @@ export async function requestAccess(_prev: GateState, formData: FormData): Promi
   const name = text(formData, "name").slice(0, 100);
   const email = text(formData, "email").toLowerCase().slice(0, 200);
   const phone = text(formData, "phone").slice(0, 40);
+  const tool = toolOf(formData.get("from"));
   if (text(formData, "hp_url")) return { step: "code", email };
-  if (name.length < 2 || !EMAIL_RE.test(email) || phone.replace(/\D/g, "").length < 7) return { step: "form", error: E.fields };
-  // A company address only: no free mail providers, and the domain has to really receive mail.
+  // The snapshot asks for a name and an email and nothing else. PaperBrief still wants a phone number,
+  // because somebody there follows up by phone.
+  const needsPhone = tool === "paperbrief";
+  if (name.length < 2 || !EMAIL_RE.test(email) || (needsPhone && phone.replace(/\D/g, "").length < 7)) return { step: "form", error: E.fields };
   const domain = emailDomain(email);
-  if (isFreeProvider(domain)) return { step: "form", error: E.free };
+  // PaperBrief is sold to companies, so it takes a company address only. The snapshot is for whoever
+  // wants to know what people find about their work, and a researcher's own address is often a free
+  // one. Blocking those shut out the people this tool is for, so the snapshot accepts them. The
+  // emailed code still has to come back, and the domain still has to really receive mail.
+  if (isFreeProvider(domain) && tool === "paperbrief") return { step: "form", error: E.free };
   if (!looksLikeDomain(domain) || !(await receivesMail(domain))) return { step: "form", error: E.domain };
   if (!configured()) return { step: "form", error: E.config };
 
   const code = newCode();
-  const tool = toolOf(formData.get("from"));
   const token = seal({ n: name, e: email, p: phone, h: codeHash(code, email), r: tool }, PENDING_MINUTES);
   if (!token) return { step: "form", error: E.config };
   try {

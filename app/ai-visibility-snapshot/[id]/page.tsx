@@ -9,7 +9,7 @@ import { RevealBlock } from "@/components/ui/RevealBlock";
 import { visibility as c } from "@/content/visibility";
 import { db } from "@/lib/paperbrief-db";
 import { getSession } from "@/lib/session";
-import { QUESTIONS, RUNS, advance, getJob, progress, type Job } from "@/lib/visibility";
+import { QUESTIONS, RUNS, advance, getJob, kindsOf, progress, type Job } from "@/lib/visibility";
 import { announce, continueLater } from "@/lib/visibility-notify";
 import { activeProviders } from "@/lib/visibility-providers";
 import { requestGoogle, runSnapshot } from "../actions";
@@ -27,6 +27,9 @@ const pct = (named: number, asked: number) => (asked ? Math.round((named / asked
 
 function Review({ job, error }: { job: Job; error: string }) {
   const assistants = activeProviders().map((p) => r.assistants[p]);
+  const subject = job.subject;
+  const s = c.review.subject;
+  const kinds = kindsOf(job);
   return (
     <PageHero
       eyebrow={c.review.eyebrow}
@@ -36,9 +39,65 @@ function Review({ job, error }: { job: Job; error: string }) {
         <form action={runSnapshot} className="grid max-w-[760px] gap-5">
           <input type="hidden" name="id" value={job.id} />
           {error && <p role="alert" className="border-l-2 border-signal pl-4 leading-relaxed">{error}</p>}
+          {subject && (
+            <div className="gate-panel">
+              <h2 className="font-display text-h3 font-medium">{s.h2}</h2>
+              {subject.note && <p className="mt-3 text-[15px] leading-relaxed text-ink-soft">{subject.note}</p>}
+              {!subject.found && <p className="mt-4 border-l-2 border-signal pl-4 text-[15px] leading-relaxed">{s.notFound}</p>}
+              <dl className="mt-5 grid gap-x-8 gap-y-2 text-[15px] sm:grid-cols-[auto_1fr]">
+                <dt className="text-ink-soft">{s.kind}</dt>
+                <dd>{s.kinds[subject.kind]}</dd>
+                {subject.affiliation && (
+                  <>
+                    <dt className="text-ink-soft">{s.affiliation}</dt>
+                    <dd>{subject.affiliation}</dd>
+                  </>
+                )}
+                {subject.field && (
+                  <>
+                    <dt className="text-ink-soft">{s.field}</dt>
+                    <dd>{subject.field}</dd>
+                  </>
+                )}
+                {subject.identifiers.length > 0 && (
+                  <>
+                    <dt className="text-ink-soft">{s.identifiers}</dt>
+                    <dd>
+                      <ul>
+                        {subject.identifiers.map((x) => (
+                          <li key={`${x.kind}-${x.value}`}>
+                            {x.kind}:{" "}
+                            {x.url ? (
+                              <a href={x.url} rel="nofollow noopener" className="underline underline-offset-4">{x.value}</a>
+                            ) : (
+                              x.value
+                            )}
+                          </li>
+                        ))}
+                      </ul>
+                    </dd>
+                  </>
+                )}
+              </dl>
+              <div className="mt-6 grid gap-5">
+                <div>
+                  <label htmlFor="subject_name" className="field-label">{s.name}</label>
+                  <input id="subject_name" name="subject_name" className="field" required minLength={2} maxLength={160} defaultValue={subject.name} />
+                  <p className="mt-2 text-[13px] text-ink-soft">{s.nameHint}</p>
+                </div>
+                <div>
+                  <label htmlFor="subject_url" className="field-label">{s.url}</label>
+                  <input id="subject_url" name="subject_url" type="url" className="field" maxLength={500} defaultValue={subject.url} placeholder="https://" />
+                  <p className="mt-2 text-[13px] text-ink-soft">{s.urlHint}</p>
+                </div>
+              </div>
+            </div>
+          )}
           {Array.from({ length: QUESTIONS }, (_, i) => (
             <div key={i}>
-              <label htmlFor={`q${i}`} className="field-label">{c.review.question(i + 1)}</label>
+              <label htmlFor={`q${i}`} className="field-label">
+                {c.review.question(i + 1)} <span className="font-normal normal-case text-ink-soft">· {c.review.kinds[kinds[i]]}</span>
+              </label>
               <input id={`q${i}`} name={`q${i}`} className="field" required minLength={15} maxLength={300} defaultValue={job.questions[i] ?? ""} />
             </div>
           ))}
@@ -97,6 +156,7 @@ function ReportView({ job }: { job: Job }) {
             <thead>
               <tr>
                 <th className="border-b border-ink py-3 pr-6 align-bottom">{r.questions.head}</th>
+                <th className="border-b border-ink py-3 pr-6 align-bottom">{r.questions.kind}</th>
                 {report.providers.map((p) => (
                   <th key={p} className="border-b border-ink py-3 pr-6 align-bottom">{name(p)}</th>
                 ))}
@@ -106,6 +166,9 @@ function ReportView({ job }: { job: Job }) {
               {report.byQuestion.map((q) => (
                 <tr key={q.question}>
                   <td data-label={r.questions.head} className="border-b border-rule py-3 pr-6 align-top text-[15px] leading-relaxed">{q.question}</td>
+                  <td data-label={r.questions.kind} className="border-b border-rule py-3 pr-6 align-top text-[15px] text-ink-soft">
+                    {r.questions.kinds[q.kind ?? "discovery"]}
+                  </td>
                   {q.cells.map((cell) => (
                     <td key={cell.provider} data-label={name(cell.provider)} className={`border-b border-rule py-3 pr-6 align-top text-[15px] ${cell.named ? "font-medium text-signal" : "text-ink-soft"}`}>
                       {r.questions.cell(cell.named, cell.asked)}
@@ -141,6 +204,34 @@ function ReportView({ job }: { job: Job }) {
           </div>
         </div>
       </Section>
+      {report.lookup && report.lookup.asked > 0 && (
+        <Section label={r.lookup.label} tone="bright" deferred={false}>
+          <h2 className="font-display text-h2 font-medium">{r.lookup.h2}</h2>
+          <p className="mt-6 max-w-[68ch] leading-relaxed text-ink/90">{r.lookup.text(report.lookup.named, report.lookup.asked)}</p>
+        </Section>
+      )}
+      {report.cited && report.cited.length > 0 && (
+        <Section label={r.cited.label} deferred={false}>
+          <h2 className="font-display text-h2 font-medium">{r.cited.h2}</h2>
+          <p className="mt-6 max-w-[68ch] leading-relaxed text-ink/90">{r.cited.text}</p>
+          <ul className="mt-8 max-w-[880px]">
+            {report.cited.map((p) => (
+              <li key={p.url} className="border-t border-rule py-4">
+                <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                  <a href={p.url} rel="nofollow noopener" className="max-w-[60ch] break-words font-medium underline underline-offset-4">
+                    {p.title || p.url}
+                  </a>
+                  <span className="text-[14px] text-ink-soft">
+                    {p.mine ? `${r.cited.yours} · ` : ""}
+                    {r.cited.answers(p.answers)}
+                  </span>
+                </div>
+                {p.title && <p className="mt-1 break-words text-[13px] text-ink-soft">{p.url}</p>}
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
       <Section label={r.wrong.label} tone="bright" deferred={false}>
         <h2 className="font-display text-h2 font-medium">{r.wrong.h2}</h2>
         {report.wrong.length ? (

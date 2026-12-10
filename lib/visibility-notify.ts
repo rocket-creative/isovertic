@@ -57,8 +57,19 @@ export async function announce(job: Job): Promise<void> {
     name: account.name,
     email: account.email,
     company: job.company,
-    message: `AI visibility snapshot finished for ${job.company} (${job.domain}).\nNamed in ${named} of ${asked} answers.\nPhone: ${account.phone ?? "not given"}\nSells: ${job.sells}\nCompetitors given: ${job.competitors.join(", ") || "none"}\nTop fix: ${job.report.fixes[0]?.title ?? "none written"}`,
+    message: [
+      `Free search finished for ${job.company}${job.domain ? ` (${job.domain})` : " (no website)"}.`,
+      `Named in ${named} of ${asked} answers that did not give the name.`,
+      job.report.lookup ? `Named in ${job.report.lookup.named} of ${job.report.lookup.asked} answers that did give the name.` : "",
+      `Phone: ${account.phone ?? "not given"}`,
+      `They asked us to look up: ${job.asked_for ?? job.sells ?? "not recorded"}`,
+      job.subject ? `We resolved that to a ${job.subject.kind}: ${job.subject.name}${job.subject.affiliation ? `, ${job.subject.affiliation}` : ""}${job.subject.found ? "" : " (nothing public found)"}` : "",
+      `Others given: ${job.competitors.join(", ") || "none"}`,
+      `Top fix: ${job.report.fixes[0]?.title ?? "none written"}`,
+    ]
+      .filter(Boolean)
+      .join("\n"),
     sourcePath: base,
-    subject: `Snapshot done: ${job.company}, named in ${named} of ${asked}`,
+    subject: `Free search done: ${job.company}, named in ${named} of ${asked}`,
   });
 }

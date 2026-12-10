@@ -32,12 +32,12 @@ export async function submitLead(_prev: LeadState, formData: FormData): Promise<
   const honey = text(formData, "hp_url");
 
   if (honey) return { ok: true };
-  if (!name || !email || !/.+@.+\..+/.test(email) || !companyWebsite) {
+  if (!name || !email || !/.+@.+\..+/.test(email)) {
     return { ok: false, error: formCopy.error };
   }
 
   const details = [
-    `Website: ${companyWebsite}`,
+    `Website: ${companyWebsite || "none given"}`,
     `Industry: ${industry || "Pick one"}`,
     `Tier: ${tier || "Not sure yet"}`,
     `Marketing spend: ${marketingSpend || "Pick one"}`,
@@ -61,7 +61,7 @@ export async function submitLead(_prev: LeadState, formData: FormData): Promise<
       const { error } = await supabase.from("leads").insert({
         name,
         email,
-        company: companyWebsite,
+        company: companyWebsite || null,
         message: details,
         source_path: sourcePath,
       });
@@ -80,7 +80,7 @@ export async function submitLead(_prev: LeadState, formData: FormData): Promise<
       await resend.emails.send({
         ...notifyEnvelope(),
         replyTo: email,
-        subject: `Pipeline call request: ${name} (${companyWebsite})`,
+        subject: `Pipeline call request: ${name}${companyWebsite ? ` (${companyWebsite})` : ""}`,
         text: `Name: ${name}\nEmail: ${email}\n${details}`,
       });
     } catch (e) {
@@ -112,9 +112,13 @@ export async function sendContact(formData: FormData): Promise<void> {
   const name = answer(/name/i);
   const email = answer(/email/i);
   const website = answer(/website/i);
-  if (!name || !EMAIL_RE.test(email) || !website) redirect("/contact?problem=error");
+  // What they want looked up. A researcher may have no website at all, so this, not the website, is
+  // the thing we identify them by.
+  const subject = answer(/search for/i);
+  if (!name || !EMAIL_RE.test(email)) redirect("/contact?problem=error");
   const request = text(formData, "request");
   const message = [`Wants: ${request || "(not chosen)"}`, "", ...labels.map((l) => `${l}\n${text(formData, fieldId(l)) || "(blank)"}\n`)].join("\n");
-  const result = await capture({ name, email, company: website, message, sourcePath: "/contact", subject: `${contactForm.subject}: ${name} (${website})` });
+  const label = website || subject;
+  const result = await capture({ name, email, company: website || subject || undefined, message, sourcePath: "/contact", subject: `${contactForm.subject}: ${name}${label ? ` (${label})` : ""}` });
   redirect(result.ok ? "/contact?sent=1" : "/contact?problem=failed");
 }

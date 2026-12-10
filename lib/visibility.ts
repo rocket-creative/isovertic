@@ -1,6 +1,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { PROVIDER_ORDER, activeProviders, ask, type Provider } from "@/lib/visibility-providers";
+import { PROVIDER_ORDER, activeProviders, ask, type Citation, type Provider } from "@/lib/visibility-providers";
+import type { Subject, SubjectKind } from "@/lib/visibility-subject";
 
 // The free AI visibility snapshot, software only. Server only.
 // 1. Read the company's own site and check whether AI crawlers can.
@@ -28,16 +29,35 @@ export type Crawl = {
   noindex?: boolean;
 };
 export type Job = {
-  id: string; created_at: string; account_id: string; company: string; domain: string; sells: string; buyers: string | null;
+  id: string; created_at: string; account_id: string; company: string; buyers: string | null;
+  /** Null on a subject the requester gave no website for: a researcher with only a paper. */
+  domain: string | null;
+  /** Null on a job started from one typed line, where the subject carries the description instead. */
+  sells: string | null;
+  /** The line the requester typed. Null on jobs made before 2026-12-09. */
+  asked_for: string | null;
+  /** What the snapshot is about. Null on jobs made before 2026-12-09, which were always a domain. */
+  subject: Subject | null;
   competitors: string[]; questions: string[]; crawl: Crawl | null; site_text: string | null;
+  /** Parallel to questions. Empty on jobs made before 2026-12-09, which were all discovery. */
+  question_kinds: QuestionKind[];
   status: "questions" | "running" | "analyzing" | "done" | "failed"; report: Report | null; origin: string | null;
   locked_until: string | null; started_at: string | null; done_at: string | null; google_requested_at: string | null;
 };
 export type Report = {
   providers: Provider[];
+  /** Discovery questions only, so the number means "came up without being named". */
   overall: { named: number; asked: number };
+  /** Questions that named the subject outright. Absent on reports made before 2026-12-09. */
+  lookup?: { named: number; asked: number };
   byProvider: { provider: Provider; named: number; asked: number; failed: number }[];
-  byQuestion: { question: string; cells: { provider: Provider; named: number; asked: number }[] }[];
+  byQuestion: { question: string; kind: QuestionKind; cells: { provider: Provider; named: number; asked: number }[] }[];
+  /**
+   * The pages the assistants read while answering, most cited first. `mine` marks a page on the
+   * subject's own host, so the report can show which answers leaned on somebody else's page.
+   * Absent on reports made before 2026-12-09.
+   */
+  cited?: { url: string; title: string; answers: number; mine: boolean }[];
   headline: string;
   described: string;
   competitors: { name: string; mentions: number }[];
@@ -107,10 +127,25 @@ const visible = (html: string) =>
     .replace(/\s+/g, " ")
     .trim();
 
-/** Fetches the site the way a crawler does, with no JavaScript, and reports what a crawler would find. */
-export async function readSite(domain: string): Promise<{ crawl: Crawl; text: string }> {
-  const base = `https://${domain}`;
-  const [home, robots, llms, sitemap] = await Promise.all([get(`${base}/`), get(`${base}/robots.txt`, 100_000), get(`${base}/llms.txt`, 2000), get(`${base}/sitemap.xml`, 2000)]);
+/**
+ * Fetches the page the way a crawler does, with no JavaScript, and reports what a crawler would find.
+ * Takes a bare domain ("acmebio.com") or a full address ("https://med.yale.edu/lab/doe"), because the
+ * page worth checking for a researcher is their lab or faculty page, not their university's homepage.
+ * robots.txt, the sitemap and llms.txt are always read at the origin, since that is where they live.
+ */
+export async function readSite(target: string): Promise<{ crawl: Crawl; text: string }> {
+  let origin: string;
+  let page: string;
+  let domain: string;
+  try {
+    const u = new URL(/^https?:\/\//i.test(target) ? target : `https://${target}`);
+    origin = u.origin;
+    page = u.href;
+    domain = u.hostname;
+  } catch {
+    throw new Error("not a readable address");
+  }
+  const [home, robots, llms, sitemap] = await Promise.all([get(page), get(`${origin}/robots.txt`, 100_000), get(`${origin}/llms.txt`, 2000), get(`${origin}/sitemap.xml`, 2000)]);
   const homeText = visible(home.text);
   const robotsOk = robots.ok && !/<html/i.test(robots.text);
 
@@ -120,7 +155,9 @@ export async function readSite(domain: string): Promise<{ crawl: Crawl; text: st
     .filter((h) => /about|service|product|capabilit|technolog|platform|solution|what-we|model|catalog/i.test(h))
     .map((h) => {
       try {
-        const u = new URL(h, `${base}/`);
+        // Relative links resolve against the page we read, not the origin, so a lab page deep in a
+        // university site still follows its own neighbours.
+        const u = new URL(h, page);
         return u.hostname.replace(/^www\./, "") === domain.replace(/^www\./, "") ? u.href : "";
       } catch {
         return "";
@@ -197,7 +234,86 @@ export async function writeQuestions(input: { company: string; domain: string; s
   return out.questions.map(tidy).filter(Boolean).slice(0, QUESTIONS);
 }
 
-const ANALYSIS_SYSTEM = `You write the findings for an AI visibility snapshot from Isovertic, an agency that builds websites for life science companies. The reader runs or markets the company in question. They are not an AI specialist. No person at Isovertic reviews this before they read it, so it has to be right and it has to be plain.
+/** Whether a question hides the subject's name to see if it comes up, or asks about it outright. */
+export type QuestionKind = "discovery" | "lookup";
+
+const PERSON_SYSTEM = `You write the test questions for an AI visibility snapshot about a researcher, a lab, or a piece of work such as a paper, trial, dataset or technology.
+
+The snapshot asks AI assistants (ChatGPT, Gemini, Perplexity, Claude) each question several times and records what came back. Isovertic runs it so the subject can see what someone finds when they check their work. The three people who do that checking are:
+- an investor who hears about the project and looks it up
+- a collaborator who finds the paper and wants to know whether the work is still active
+- a buyer or licensee who sees a demo and needs something they can send to purchasing or to legal
+
+Write exactly ${QUESTIONS} questions, each tagged with its kind.
+
+A "discovery" question never contains the subject's name or the name of their lab. It asks the field's question, the way someone who does not yet know about them would type it, so that a good answer would name people or groups working on it. "Who is working on tau aggregation imaging at Yale?" works. Spread these across the subject's actual specialities, and include at least one that names the institution or the location, because that is how a collaborator searches.
+
+A "lookup" question does name the subject outright. It asks what someone already holding the name would ask: what they work on, where they are now, whether the work is current, what they have published, who to contact about it, whether a stated finding is theirs. These test whether the assistants know the subject at all and whether what they say is right.
+
+Write ${Math.ceil(QUESTIONS / 2)} discovery questions and the rest lookup.
+
+Each question is one sentence a real person would type, with no preamble. Use the terms the field uses. Do not ask a question whose answer could not name a person or a group, such as a definition question.`;
+
+const PERSON_SCHEMA = {
+  type: "object",
+  properties: {
+    questions: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: { question: { type: "string" }, kind: { type: "string", enum: ["discovery", "lookup"] } },
+        required: ["question", "kind"],
+        additionalProperties: false,
+      },
+    },
+  },
+  required: ["questions"],
+  additionalProperties: false,
+} as const;
+
+/**
+ * Writes the questions for a resolved subject. A company still gets buyer questions. A person or a
+ * piece of work gets the three checking scenarios from the site, split between questions that hide
+ * the name and questions that use it.
+ */
+export async function writeSubjectQuestions(input: { subject: Subject; askedFor: string; competitors: string[]; siteText: string }): Promise<{ questions: string[]; kinds: QuestionKind[] }> {
+  const { subject } = input;
+  const facts = [
+    `Subject: ${subject.name}`,
+    `Kind: ${subject.kind}`,
+    `Affiliation: ${subject.affiliation || "not known"}`,
+    `Field: ${subject.field || "not known"}`,
+    `Also written as: ${subject.aliases.join("; ") || "no other forms known"}`,
+    `Public records found: ${subject.identifiers.map((i) => `${i.kind} ${i.value}`).join("; ") || "none"}`,
+    `What the requester asked us to look up, in their words: ${input.askedFor}`,
+    `Others the requester expects to be named alongside: ${input.competitors.join("; ") || "none given"}`,
+    `<page_text>\n${input.siteText.slice(0, 9000) || "No readable page was found for this subject."}\n</page_text>`,
+  ].join("\n\n");
+
+  if (subject.kind === "company") {
+    const questions = await writeQuestions({
+      company: subject.name,
+      domain: subject.url || subject.affiliation || "",
+      sells: [subject.field, input.askedFor].filter(Boolean).join(". "),
+      buyers: null,
+      competitors: input.competitors,
+      siteText: input.siteText,
+    });
+    return { questions, kinds: questions.map(() => "discovery" as QuestionKind) };
+  }
+
+  const out = await structured<{ questions: { question: string; kind: QuestionKind }[] }>(PERSON_SYSTEM, facts, PERSON_SCHEMA, "medium");
+  const picked = out.questions.map((q) => ({ question: tidy(q.question), kind: q.kind === "lookup" ? ("lookup" as const) : ("discovery" as const) })).filter((q) => q.question).slice(0, QUESTIONS);
+  return { questions: picked.map((q) => q.question), kinds: picked.map((q) => q.kind) };
+}
+
+const ANALYSIS_COMMON = `Rules:
+- Use only what is in front of you. Do not invent rankings, traffic, or anything that is not in the page text or the answers.
+- Do not promise outcomes. Nobody can guarantee an assistant will name anyone.
+- Never say whether the work or the science itself is any good. That is not what this report is about and it is not ours to judge.
+- Plain words, short sentences, no dashes used as punctuation, no hype.`;
+
+const ANALYSIS_COMPANY = `You write the findings for an AI visibility snapshot from Isovertic, an agency that builds websites for life science companies. The reader runs or markets the company in question. They are not an AI specialist. No person at Isovertic reviews this before they read it, so it has to be right and it has to be plain.
 
 You are given the company's details, the readable text of its own website, a crawler check, counts of how often each assistant named the company, and the assistants' answers to the buyer questions.
 
@@ -206,12 +322,27 @@ Produce:
 - described: one or two sentences on how the assistants describe the company in the answers that mention it. If none mention it, say that plainly.
 - competitors: the other companies named most often across the answers as vendors or providers, with a count of answers naming each. Real company names only, most named first, at most eight. Leave out the company itself, the AI assistants, and publishers or directories.
 - wrong: statements the assistants made about this company that its own website contradicts. Quote or closely paraphrase what was said, then say what the site says. Include an item only when the site text you were given clearly says otherwise. A statement the site neither confirms nor contradicts is not an error; leave it out. At most six. An empty list is a good and common result.
-- fixes: exactly three, in priority order, chosen from what this evidence shows. Each has a short title, why it matters given these results, and how to do it in two or three sentences a marketing lead could hand to whoever maintains the website. If the crawler check shows noindex is true, that is the first fix, because a page that asks not to be indexed cannot appear in search or in the AI answers built on search. Other typical causes worth checking: a crawler blocked in robots.txt, a homepage with little readable text without JavaScript, no page that answers a question buyers asked, capabilities described vaguely where competitors are specific, or facts on the site that the assistants got wrong.
+- fixes: exactly three, in priority order, chosen from what this evidence shows. Each has a short title, why it matters given these results, and how to do it in two or three sentences a marketing lead could hand to whoever maintains the website. If the crawler check shows noindex is true, that is the first fix, because a page that asks not to be indexed cannot appear in search or in the AI answers built on their results. Other typical causes worth checking: a crawler blocked in robots.txt, a homepage with little readable text without JavaScript, no page that answers a question buyers asked, capabilities described vaguely where competitors are specific, or facts on the site that the assistants got wrong.
 
-Rules:
-- Use only what is in front of you. Do not invent rankings, traffic, or anything about the company that is not in the site text or the answers.
-- Do not promise outcomes. Nobody can guarantee an assistant will name a company.
-- Plain words, short sentences, no dashes used as punctuation, no hype.`;
+${ANALYSIS_COMMON}`;
+
+const ANALYSIS_PERSON = `You write the findings for an AI visibility snapshot from Isovertic, which builds websites that make research findable. The reader is the researcher, lab or team the snapshot is about, or someone who works with them. They are not an AI specialist. No person at Isovertic reviews this before they read it, so it has to be right and it has to be plain.
+
+You are given the subject's details, the readable text of the best page found about them, a crawler check, counts of how often each assistant named them without being given the name, and the assistants' answers.
+
+Two kinds of question were asked. A discovery question never named the subject: it asked the field's question to see whether they come up on their own. A lookup question named them outright, to see whether the assistants know them and get it right. Each answer below is tagged with its question's kind. Keep the two apart in your findings, and never present a mention in a lookup answer as evidence that they were found.
+
+Produce:
+- headline: one sentence stating the main finding with its number. The number that matters is how many discovery answers named them. If that is zero, say so plainly: not being named is the usual result and the one worth acting on.
+- described: one or two sentences on how the assistants describe the subject in the answers that mention them, drawing mainly on the lookup answers. If the assistants clearly do not know who the subject is, say that. If they confused the subject with somebody else of a similar name, say that here, because it is the most important thing on the page.
+- competitors: the other people, labs, groups or companies named most often in the discovery answers as working on this, with a count of answers naming each. Real names only, most named first, at most eight. Leave out the subject, the AI assistants, and publishers or journals. These are not rivals: they are who came up instead.
+- wrong: statements the assistants made about the subject that the page text contradicts, or that give the subject's work to someone else, or that confuse them with a different person or group. Quote or closely paraphrase what was said, then say what the page says. Include an item only when the text you were given clearly says otherwise, or when the answer plainly describes a different person. A statement the page neither confirms nor contradicts is not an error; leave it out. At most six.
+- fixes: exactly three, in priority order, from what this evidence shows. Each has a short title, why it matters given these results, and how to do it in two or three sentences the reader could act on or hand to whoever maintains the page. If the crawler check shows noindex is true, that is the first fix. Other things worth checking: a crawler blocked in robots.txt, a page with little readable text before JavaScript runs, no single page that gathers the work and says it is current, no public profile such as ORCID or Google Scholar tying the name to the work, a name that collides with somebody better known, or work described only inside a PDF that nothing links to.
+
+${ANALYSIS_COMMON}`;
+
+/** The company prompt still serves companies; a person or a piece of work gets its own. */
+const analysisSystem = (kind: SubjectKind | undefined) => (kind === "person" || kind === "work" ? ANALYSIS_PERSON : ANALYSIS_COMPANY);
 
 type Analysis = Pick<Report, "headline" | "described" | "competitors" | "wrong" | "fixes">;
 
@@ -243,27 +374,108 @@ const ANALYSIS_SCHEMA = {
 
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-/** Is the company named in this answer? Matches the name, or its domain, as whole words. */
-export function names(company: string, domain: string): RegExp {
-  const core = domain.replace(/^www\./, "");
-  const parts = [company.trim(), core].filter((s) => s.length >= 3).map((s) => escape(s).replace(/\s+/g, "\\s+"));
+/** Is the subject named in this answer? Matches any of its names or its domain, as whole words. */
+export function names(...forms: (string | null | undefined)[]): RegExp {
+  const parts = [...new Set(forms.map((s) => (s ?? "").trim().replace(/^www\./, "")).filter((s) => s.length >= 3))]
+    .map((s) => escape(s).replace(/\s+/g, "\\s+"));
+  // Nothing long enough to match on. A regex that can never match beats one that matches everything.
+  if (!parts.length) return /(?!)/;
   return new RegExp(`(^|[^a-z0-9])(${parts.join("|")})([^a-z0-9]|$)`, "i");
 }
 
-type AnswerRow = { id: string; provider: Provider; q_index: number; run: number; status: "pending" | "done" | "error"; answer: string | null; mentioned: boolean | null };
+/** Every written form of a job's subject: its name, its aliases, and the host of its best page. */
+export function subjectForms(job: Pick<Job, "company" | "domain" | "subject">): string[] {
+  const forms = [job.company, job.domain];
+  if (job.subject) {
+    forms.push(job.subject.name, ...job.subject.aliases);
+    try {
+      if (job.subject.url) forms.push(new URL(job.subject.url).hostname);
+    } catch {
+      // A stored url that no longer parses just contributes nothing.
+    }
+  }
+  return forms.filter((s): s is string => Boolean(s));
+}
 
-function score(job: Job, rows: AnswerRow[]): Pick<Report, "providers" | "overall" | "byProvider" | "byQuestion"> {
+type AnswerRow = {
+  id: string; provider: Provider; q_index: number; run: number; status: "pending" | "done" | "error";
+  answer: string | null; mentioned: boolean | null;
+  /** Null on answers collected before 2026-12-09, when citations were not kept. */
+  citations: Citation[] | null;
+};
+
+/** The sources an assistant cited, for the analysis prompt. Empty when none were recorded. */
+const citedIn = (r: AnswerRow) =>
+  r.citations?.length ? `<cited>\n${r.citations.map((x) => `${x.url}${x.title ? ` (${x.title})` : ""}`).join("\n")}\n</cited>\n` : "";
+
+/** A job's question kinds, defaulting to discovery for the jobs made before kinds existed. */
+export const kindsOf = (job: Pick<Job, "questions" | "question_kinds">): QuestionKind[] =>
+  job.questions.map((_, i) => (job.question_kinds?.[i] === "lookup" ? "lookup" : "discovery"));
+
+/** The hosts that count as the subject's own, for marking a cited page as theirs. */
+function ownHosts(job: Job): Set<string> {
+  const hosts = new Set<string>();
+  const add = (h: string | null | undefined) => {
+    if (h) hosts.add(h.replace(/^www\./, "").toLowerCase());
+  };
+  add(job.domain);
+  for (const u of [job.subject?.url, ...(job.subject?.identifiers ?? []).map((i) => i.url)]) {
+    if (!u) continue;
+    try {
+      add(new URL(u).hostname);
+    } catch {
+      // Not an address we can compare.
+    }
+  }
+  return hosts;
+}
+
+/** Counts how many answers cited each page. One answer citing a page twice still counts once. */
+function citedPages(job: Job, done: AnswerRow[]): NonNullable<Report["cited"]> {
+  const mine = ownHosts(job);
+  const tally = new Map<string, { url: string; title: string; answers: number }>();
+  for (const row of done) {
+    for (const url of new Set((row.citations ?? []).map((x) => x.url))) {
+      const title = (row.citations ?? []).find((x) => x.url === url)?.title ?? "";
+      const seen = tally.get(url);
+      if (seen) seen.answers += 1;
+      else tally.set(url, { url, title, answers: 1 });
+    }
+  }
+  return [...tally.values()]
+    .sort((a, b) => b.answers - a.answers || a.url.localeCompare(b.url))
+    .slice(0, 20)
+    .map((x) => {
+      let host = "";
+      try {
+        host = new URL(x.url).hostname.replace(/^www\./, "").toLowerCase();
+      } catch {
+        host = "";
+      }
+      return { ...x, mine: Boolean(host) && mine.has(host) };
+    });
+}
+
+function score(job: Job, rows: AnswerRow[]): Pick<Report, "providers" | "overall" | "lookup" | "byProvider" | "byQuestion" | "cited"> {
   const providers = PROVIDER_ORDER.filter((p) => rows.some((r) => r.provider === p));
+  const kinds = kindsOf(job);
   const done = rows.filter((r) => r.status === "done");
+  // A lookup question puts the subject's name in the question, so being "named" in the answer is not
+  // a finding. Only discovery questions go into the headline count.
+  const discovery = done.filter((r) => kinds[r.q_index] !== "lookup");
+  const lookups = done.filter((r) => kinds[r.q_index] === "lookup");
   const count = (rs: AnswerRow[]) => ({ named: rs.filter((r) => r.mentioned).length, asked: rs.length });
   return {
     providers,
-    overall: count(done),
-    byProvider: providers.map((p) => ({ provider: p, ...count(done.filter((r) => r.provider === p)), failed: rows.filter((r) => r.provider === p && r.status === "error").length })),
+    overall: count(discovery),
+    lookup: count(lookups),
+    byProvider: providers.map((p) => ({ provider: p, ...count(discovery.filter((r) => r.provider === p)), failed: rows.filter((r) => r.provider === p && r.status === "error").length })),
     byQuestion: job.questions.map((question, i) => ({
       question,
+      kind: kinds[i],
       cells: providers.map((p) => ({ provider: p, ...count(done.filter((r) => r.provider === p && r.q_index === i)) })),
     })),
+    cited: citedPages(job, done),
   };
 }
 
@@ -297,7 +509,8 @@ export async function advance(
   const release = (patch: Record<string, unknown> = {}) => c.from("visibility_jobs").update({ locked_until: null, ...patch }).eq("id", jobId);
 
   try {
-    const match = names(job.company, job.domain);
+    const kinds = kindsOf(job);
+    const match = names(...subjectForms(job));
     const { data: pendingRows } = await c.from("visibility_answers").select("id, provider, q_index, run").eq("job_id", jobId).eq("status", "pending");
     const active = activeProviders();
     // A question queued for an assistant whose key has since been removed can never be asked.
@@ -315,8 +528,8 @@ export async function advance(
           for (let row = queue.shift(); row; row = queue.shift()) {
             if (Date.now() - started > BUDGET_MS) return;
             try {
-              const answer = await ask(provider, job.questions[row.q_index]);
-              await c.from("visibility_answers").update({ status: "done", answer, mentioned: match.test(answer), finished_at: new Date().toISOString() }).eq("id", row.id);
+              const { text: answer, citations } = await ask(provider, job.questions[row.q_index]);
+              await c.from("visibility_answers").update({ status: "done", answer, citations, mentioned: match.test(answer), finished_at: new Date().toISOString() }).eq("id", row.id);
             } catch (e) {
               await c.from("visibility_answers").update({ status: "error", error: (e as Error).message.slice(0, 300), finished_at: new Date().toISOString() }).eq("id", row.id);
             }
@@ -336,10 +549,11 @@ export async function advance(
     }
 
     await c.from("visibility_jobs").update({ status: "analyzing" }).eq("id", jobId);
-    const { data: all } = await c.from("visibility_answers").select("id, provider, q_index, run, status, answer, mentioned").eq("job_id", jobId);
+    const { data: all } = await c.from("visibility_answers").select("id, provider, q_index, run, status, answer, mentioned, citations").eq("job_id", jobId);
     const rows = (all ?? []) as AnswerRow[];
     const scores = score(job, rows);
-    if (scores.overall.asked === 0) {
+    // Nothing at all came back. A job whose questions are all lookups still has answers to report.
+    if (rows.filter((r) => r.status === "done").length === 0) {
       await release({ status: "failed" });
       return;
     }
@@ -347,19 +561,34 @@ export async function advance(
     const answers = rows
       .filter((r) => r.status === "done" && r.answer)
       .sort((a, b) => a.q_index - b.q_index || a.provider.localeCompare(b.provider) || a.run - b.run)
-      .map((r) => `<answer assistant="${r.provider}" question="${r.q_index + 1}" run="${r.run}" names_company="${r.mentioned ? "yes" : "no"}">\n${(r.answer ?? "").slice(0, 1700)}\n</answer>`)
+      .map(
+        (r) =>
+          `<answer assistant="${r.provider}" question="${r.q_index + 1}" kind="${kinds[r.q_index]}" run="${r.run}" names_subject="${r.mentioned ? "yes" : "no"}">\n${(r.answer ?? "").slice(0, 1700)}\n${citedIn(r)}</answer>`,
+      )
       .join("\n");
+    const subject = job.subject;
+    const about = subject
+      ? [
+          `Subject: ${subject.name}`,
+          `Kind: ${subject.kind}`,
+          `Affiliation: ${subject.affiliation || "not known"}`,
+          `Field: ${subject.field || "not known"}`,
+          `Page we read: ${subject.url || "none found"}`,
+          `Public records found: ${subject.identifiers.map((i) => `${i.kind} ${i.value}`).join("; ") || "none"}`,
+          `What the requester asked us to look up, in their words: ${job.asked_for || "not recorded"}`,
+        ].join("\n")
+      : [`Company: ${job.company} (${job.domain ?? "no website given"})`, `What it sells: ${job.sells ?? "not recorded"}`].join("\n");
     let analysis: Analysis;
     try {
       analysis = await structured<Analysis>(
-        ANALYSIS_SYSTEM,
+        analysisSystem(subject?.kind),
         [
-          `Company: ${job.company} (${job.domain})`,
-          `What it sells: ${job.sells}`,
-          `Named in ${scores.overall.named} of ${scores.overall.asked} answers. By assistant: ${scores.byProvider.map((p) => `${p.provider} ${p.named}/${p.asked}`).join(", ")}.`,
-          `Questions:\n${job.questions.map((q, i) => `${i + 1}. ${q}`).join("\n")}`,
+          about,
+          `Named in ${scores.overall.named} of ${scores.overall.asked} discovery answers, the ones that did not give the name. By assistant: ${scores.byProvider.map((p) => `${p.provider} ${p.named}/${p.asked}`).join(", ")}.`,
+          `Named in ${scores.lookup?.named ?? 0} of ${scores.lookup?.asked ?? 0} lookup answers, which gave the name in the question.`,
+          `Questions:\n${job.questions.map((q, i) => `${i + 1}. [${kinds[i]}] ${q}`).join("\n")}`,
           `<crawler_check>\n${JSON.stringify(job.crawl)}\n</crawler_check>`,
-          `<site_text>\n${job.site_text || "The site returned no readable text."}\n</site_text>`,
+          `<page_text>\n${job.site_text || "No readable page text was found."}\n</page_text>`,
           `<answers>\n${answers}\n</answers>`,
         ].join("\n\n"),
         ANALYSIS_SCHEMA,

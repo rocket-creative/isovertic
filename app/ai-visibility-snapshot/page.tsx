@@ -6,7 +6,6 @@ import { Arrow } from "@/components/ui/Arrow";
 import { RevealBlock } from "@/components/ui/RevealBlock";
 import { visibility as c } from "@/content/visibility";
 import { db } from "@/lib/paperbrief-db";
-import { emailDomain } from "@/lib/paperbrief-domain";
 import { getSession } from "@/lib/session";
 import { activeProviders } from "@/lib/visibility-providers";
 import { JsonLd } from "@/components/ui/JsonLd";
@@ -20,8 +19,8 @@ export const metadata: Metadata = {
   openGraph: { title: c.title.split(" | ")[0], description: c.description, url: c.path, type: "website" },
 };
 export const dynamic = "force-dynamic";
-// Writing the questions reads the site and waits on the model.
-export const maxDuration = 120;
+// Resolving the subject searches the web, reads whatever page it found, and then writes the questions.
+export const maxDuration = 300;
 
 export default async function SnapshotStart({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const session = await getSession();
@@ -75,21 +74,22 @@ export default async function SnapshotStart({ searchParams }: { searchParams: Pr
           {signedIn ? (
             <div className="gate-panel max-w-[560px]">
               <h2 className="font-display text-h3 font-medium">{s.h2}</h2>
-              <p className="mt-3 text-[15px] leading-relaxed text-ink-soft">{s.signedIn(session!.e)} {s.site(emailDomain(session!.e))}</p>
+              <p className="mt-3 text-[15px] leading-relaxed text-ink-soft">{s.signedIn(session!.e)} {s.noWebsite}</p>
               {error && <p role="alert" className="mt-5 border-l-2 border-signal pl-4 text-[15px] leading-relaxed">{error}</p>}
               <form action={createSnapshot} className="mt-6 grid gap-6">
                 <div>
-                  <label htmlFor="vs-company" className="field-label">{s.company}</label>
-                  <input id="vs-company" name="company" className="field" required minLength={2} maxLength={100} autoComplete="organization" />
-                </div>
-                <div>
-                  <label htmlFor="vs-sells" className="field-label">{s.sells}</label>
-                  <textarea id="vs-sells" name="sells" className="field" required minLength={10} maxLength={600} />
-                  <p className="mt-2 text-[13px] text-ink-soft">{s.sellsHint}</p>
-                </div>
-                <div>
-                  <label htmlFor="vs-buyers" className="field-label">{s.buyers}</label>
-                  <input id="vs-buyers" name="buyers" className="field" maxLength={300} />
+                  <label htmlFor="vs-asked-for" className="field-label">{s.askedFor}</label>
+                  <textarea
+                    id="vs-asked-for"
+                    name="asked_for"
+                    className="field"
+                    required
+                    minLength={8}
+                    maxLength={600}
+                    rows={3}
+                    placeholder={s.askedForPlaceholder}
+                  />
+                  <p className="mt-2 text-[13px] text-ink-soft">{s.askedForHint}</p>
                 </div>
                 <div>
                   <label htmlFor="vs-competitors" className="field-label">{s.competitors}</label>

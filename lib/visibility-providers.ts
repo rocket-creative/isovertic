@@ -32,45 +32,54 @@ async function post(url: string, headers: Record<string, string>, body: unknown)
   return (await res.json()) as Record<string, unknown>;
 }
 
-async function chatgpt(question: string): Promise<string> {
+async function chatgpt(question: string): Promise<Answer> {
   const data = await post(
     "https://api.openai.com/v1/responses",
     { Authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
     { model: process.env.OPENAI_MODEL || "gpt-5", tools: [{ type: "web_search" }], input: question },
   );
-  const out = (data.output as { type: string; content?: { type: string; text?: string }[] }[] | undefined) ?? [];
-  return out
-    .filter((o) => o.type === "message")
-    .flatMap((o) => o.content ?? [])
-    .filter((c) => c.type === "output_text")
-    .map((c) => c.text ?? "")
-    .join("\n");
+  type Part = { type: string; text?: string; annotations?: { type?: string; url?: string; title?: string }[] };
+  const out = (data.output as { type: string; content?: Part[] }[] | undefined) ?? [];
+  const parts = out.filter((o) => o.type === "message").flatMap((o) => o.content ?? []);
+  const text = parts.filter((c) => c.type === "output_text").map((c) => c.text ?? "").join("\n");
+  return { text, citations: cite(parts.flatMap((c) => c.annotations ?? []).filter((a) => a.type === "url_citation")) };
 }
 
-async function gemini(question: string): Promise<string> {
+async function gemini(question: string): Promise<Answer> {
   const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
   const data = await post(
     `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`,
     { "x-goog-api-key": process.env.GEMINI_API_KEY ?? "" },
     { contents: [{ role: "user", parts: [{ text: question }] }], tools: [{ google_search: {} }] },
   );
-  const parts = (data.candidates as { content?: { parts?: { text?: string }[] } }[] | undefined)?.[0]?.content?.parts ?? [];
-  return parts.map((p) => p.text ?? "").join("");
+  type Candidate = {
+    content?: { parts?: { text?: string }[] };
+    groundingMetadata?: { groundingChunks?: { web?: { uri?: string; title?: string } }[] };
+  };
+  const candidate = (data.candidates as Candidate[] | undefined)?.[0];
+  const text = (candidate?.content?.parts ?? []).map((p) => p.text ?? "").join("");
+  const chunks = candidate?.groundingMetadata?.groundingChunks ?? [];
+  return { text, citations: cite(chunks.map((c) => ({ url: c.web?.uri, title: c.web?.title }))) };
 }
 
-async function perplexity(question: string): Promise<string> {
+async function perplexity(question: string): Promise<Answer> {
   const data = await post(
     "https://api.perplexity.ai/chat/completions",
     { Authorization: `Bearer ${process.env.PERPLEXITY_API_KEY}` },
     { model: process.env.PERPLEXITY_MODEL || "sonar", messages: [{ role: "user", content: question }] },
   );
-  return (data.choices as { message?: { content?: string } }[] | undefined)?.[0]?.message?.content ?? "";
+  const text = (data.choices as { message?: { content?: string } }[] | undefined)?.[0]?.message?.content ?? "";
+  // Older responses carry a flat list of addresses; newer ones carry titles beside them.
+  const results = (data.search_results as { url?: string; title?: string }[] | undefined) ?? [];
+  const flat = ((data.citations as unknown[] | undefined) ?? []).map((u) => ({ url: typeof u === "string" ? u : undefined }));
+  return { text, citations: cite(results.length ? results : flat) };
 }
 
-async function claude(question: string): Promise<string> {
+async function claude(question: string): Promise<Answer> {
   const client = new Anthropic({ timeout: TIMEOUT, maxRetries: 1 });
   const messages: Anthropic.Beta.BetaMessageParam[] = [{ role: "user", content: question }];
   let text = "";
+  const found: { url?: string; title?: string }[] = [];
   // Web search runs on Anthropic's side. A long search can pause the turn; sending the turn back resumes it.
   for (let turn = 0; turn < 3; turn++) {
     const response = await client.beta.messages.create({
@@ -84,16 +93,44 @@ async function claude(question: string): Promise<string> {
     });
     if (response.stop_reason === "refusal") throw new Error("declined");
     text += response.content.map((b) => (b.type === "text" ? b.text : "")).join("");
+    for (const block of response.content) {
+      if (block.type !== "web_search_tool_result") continue;
+      const results = block.content as unknown;
+      if (Array.isArray(results)) found.push(...(results as { url?: string; title?: string }[]));
+    }
     if (response.stop_reason !== "pause_turn") break;
     messages.push({ role: "assistant", content: response.content });
   }
-  return text;
+  return { text, citations: cite(found) };
 }
 
-const CALL: Record<Provider, (q: string) => Promise<string>> = { chatgpt, gemini, perplexity, claude };
+const CALL: Record<Provider, (q: string) => Promise<Answer>> = { chatgpt, gemini, perplexity, claude };
 
-export async function ask(provider: Provider, question: string): Promise<string> {
-  const answer = (await CALL[provider](question)).trim();
+/** A page an assistant read while answering. The report shows these beside what it said. */
+export type Citation = { url: string; title: string };
+type Answer = { text: string; citations: Citation[] };
+
+/** Keeps one entry per address, drops anything that is not a web address, and caps the list. */
+function cite(raw: { url?: unknown; title?: unknown }[]): Citation[] {
+  const seen = new Map<string, Citation>();
+  for (const r of raw) {
+    const href = typeof r.url === "string" ? r.url.trim() : "";
+    if (!href) continue;
+    try {
+      const u = new URL(href);
+      if (u.protocol !== "https:" && u.protocol !== "http:") continue;
+      if (!seen.has(u.href)) seen.set(u.href, { url: u.href, title: (typeof r.title === "string" ? r.title : "").slice(0, 200) });
+    } catch {
+      // Not an address we can show. Skip it.
+    }
+    if (seen.size >= 12) break;
+  }
+  return [...seen.values()];
+}
+
+export async function ask(provider: Provider, question: string): Promise<Answer> {
+  const { text, citations } = await CALL[provider](question);
+  const answer = text.trim();
   if (!answer) throw new Error("empty answer");
-  return answer.slice(0, 12_000);
+  return { text: answer.slice(0, 12_000), citations };
 }

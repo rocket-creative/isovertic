@@ -43,9 +43,9 @@ export const hub = {
   formerFlagshipTag: "Formerly the pinned argument",
   diagnostic: {
     eyebrow: "The diagnostic",
-    title: "The free AI visibility snapshot",
-    dek: "We ask four AI assistants the ten questions your buyers would ask, three times each. You get a one page report within 24 hours. No call required.",
-    cta: "Get the free snapshot",
+    title: "The free search",
+    dek: "Tell us who or what to look for. We ask four AI assistants ten questions, three times each, and show you what came back, which pages they cited and what they got wrong. No website needed, no call required.",
+    cta: "Run the free search",
     href: "/ai-visibility-snapshot",
     time: "24 hours",
   },

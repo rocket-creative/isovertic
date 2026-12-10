@@ -88,3 +88,19 @@ create table if not exists public.visibility_answers (
   unique (job_id, provider, q_index, run)
 );
 alter table public.visibility_answers enable row level security;
+
+-- The snapshot became subject based (2026-12-09). The thing we look up is a company, a person or a
+-- piece of work, so it is no longer always a domain taken from the requester's email address.
+-- Applied as migration visibility_subjects.
+alter table public.visibility_jobs add column if not exists subject jsonb;
+alter table public.visibility_jobs alter column domain drop not null;
+alter table public.visibility_jobs alter column sells drop not null;
+alter table public.visibility_jobs add column if not exists asked_for text;
+-- The sources each assistant cited while answering. Kept so the report can show when an assistant
+-- cited somebody else's page while talking about the subject.
+alter table public.visibility_answers add column if not exists citations jsonb;
+-- A question either tests whether the subject comes up unprompted (discovery) or whether the
+-- assistants know the subject when asked about it by name (lookup). Only discovery questions count
+-- towards "named in N of M answers"; a lookup question names the subject itself, so a mention there
+-- proves nothing. Applied as migration visibility_question_kinds.
+alter table public.visibility_jobs add column if not exists question_kinds jsonb not null default '[]';

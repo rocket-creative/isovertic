@@ -68,6 +68,7 @@ export const footerCols = [
     h: "More",
     items: [
       ["ingenious case study", "/ingenious-case-study"],
+      ["Free search: what AI says about you", "/ai-visibility-snapshot"],
       ["Free website check", "/website-check"],
       ["Biotech startup website study", "/biotech-startup-website-study"],
       ["How we use AI", "/how-we-use-ai"],

@@ -51,7 +51,8 @@ export function PaperBriefGate({ labels, from = "paperbrief" }: { labels: Labels
           </div>
           <div>
             <label htmlFor="pb-phone" className="field-label">{labels.phone}</label>
-            <input id="pb-phone" name="phone" type="tel" className="field" required maxLength={40} autoComplete="tel" />
+            {/* The snapshot asks for a name and an email only. PaperBrief still needs the phone. */}
+            <input id="pb-phone" name="phone" type="tel" className="field" required={from === "paperbrief"} maxLength={40} autoComplete="tel" />
           </div>
           <input type="text" name="hp_url" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
           <button type="submit" className="btn btn-solid btn-block" disabled={asking}>{labels.submit} <Arrow /></button>
