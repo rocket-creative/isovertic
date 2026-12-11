@@ -126,7 +126,7 @@ Button: Free website check · Read the study
 H2: How it works: check, fix, check again
 
 1. **We check what AI and Google say about you.** Real searches, on a phone, as an investor, a collaborator and a buyer. We record what came back, on what date, and where it led.
-2. **We fix what we found.** Writing, structure, status and the contact path. The final wording is reviewed against your own published material, so what goes out says what your science says, in language a business reader and another scientist both understand.
+2. **We fix what we found.** Writing, structure, status and the contact path. Our scientists oversee the final wording so it matches your own published material, and what goes out says what your science says, in language a business reader and another scientist both understand.
 3. **We check again, on a schedule.** Then we hand you the same report, dated, so you can see what changed and what still needs work.
 
 ## The team
@@ -185,7 +185,7 @@ H2: Common questions
 No. An AI answer is generated fresh for every question, on every platform, for every person, and partly from training that was frozen months ago. There is no position to buy. What we can do is make sure that when your work does come up, what is there is accurate, current and connected to a real next step. Then we check, and show you what we found.
 
 **Is this SEO?**
-Part of it looks like it. The difference is who checks the wording. The final language is reviewed against your own published science, so the page says what your work says, written for a business reader and a scientist at the same time.
+Part of it looks like it. The difference is who shapes the wording. Our scientists oversee the final language so it matches your own published science, and the page says what your work says, written for a business reader and a scientist at the same time.
 
 **Our communications office already handles this.**
 Most teams we talk to have one, and we are not here to review their work. A communications office owns the institution's pages. What we look at is the route between the lab, the venture and the product, which usually crosses several sites with nobody owning the connections between them. If an investor can already walk that route, we will say so.
@@ -475,7 +475,7 @@ Button: See pricing
 H2: Questions at this stage
 
 **Will you overstate the result?**
-No. Preliminary stays preliminary. The wording is reviewed against your own publication, and you approve it before it goes public.
+No. Preliminary stays preliminary. Our scientists oversee the wording so it matches your own publication, and you approve it before it goes public.
 
 **Do you write for the press?**
 We write the pages people land on when they look you up. Press releases stay with your institution or your communications team.
@@ -820,7 +820,7 @@ One time. For a lab, a new venture, or a team heading into a raise.
 
 - A search audit: we check what investors, partners and buyers can find about you and send you a dated report.
 - Up to 15 pages, written and built.
-- Wording shaped for business readers and scientists, with the final wording reviewed against what you publish.
+- Wording shaped for business readers and scientists, with the final wording overseen so it matches what you publish.
 - A check of your PitchBook and Crunchbase profiles, with corrections prepared where those sites allow them.
 - Structured data, a sitemap and Google Search Console set up.
 - Clear contact details that work well on a phone.
@@ -1014,7 +1014,7 @@ Fields:
 
 Button: Send it
 
-Under the button: We use this to run your search and to reply to you. We do not add you to a list.
+Under the button: We use this to run your search and to reply to you. We do not add you to a list. This form is for people who want our help. We do not answer sales offers sent through it.
 
 ## After you send it
 

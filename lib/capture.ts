@@ -15,6 +15,19 @@ export function text(formData: FormData, key: string) {
   return String(formData.get(key) || "").trim();
 }
 
+/** Saves a submission the pitch filter caught, without emailing sales. Find them with source_path = '/contact (filtered)'. */
+export async function saveFiltered(input: { name: string; email: string; company?: string; message: string }) {
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !key) return;
+  try {
+    const supabase = createClient(url, key, { auth: { persistSession: false } });
+    await supabase.from("leads").insert({ name: input.name, email: input.email, company: input.company || null, message: input.message, source_path: "/contact (filtered)" });
+  } catch (e) {
+    console.warn("Filtered submission not saved:", (e as Error).message);
+  }
+}
+
 export async function capture(input: { name: string; email: string; company?: string; message: string; sourcePath: string; subject: string }) {
   const errors: string[] = [];
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;

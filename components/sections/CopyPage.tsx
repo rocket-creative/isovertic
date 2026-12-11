@@ -10,6 +10,7 @@ import { breadcrumbLd, faqLd, offersLd, resourceLd, serviceLd, webPageLd } from 
 import { site } from "@/lib/site";
 import { copyPage, fieldId, type CopyBlock, type CopyLink } from "@/lib/sitecopy";
 import { sendContact } from "@/app/contact/actions";
+import { FormClock } from "@/components/ui/FormClock";
 import { contactForm, footerCols, publishedOffers, related } from "@/content/site-nav";
 import { RevealBlock } from "@/components/ui/RevealBlock";
 import { CopyDiagram } from "@/components/sections/CopyDiagram";
@@ -404,6 +405,7 @@ export function CopyPageView({ path, sent, problem, tool }: { path: string; sent
               {isForm ? (
                 <form action={sendContact}>
                   <input type="hidden" name="source_path" value={path} />
+                  <FormClock />
                   <div aria-hidden="true" className="hidden">
                     <input type="text" name="hp_url" tabIndex={-1} autoComplete="off" />
                   </div>

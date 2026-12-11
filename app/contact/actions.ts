@@ -7,7 +7,8 @@ import { notifyEnvelope } from "@/lib/notify";
 import { site } from "@/lib/site";
 import { redirect } from "next/navigation";
 import { contactForm } from "@/content/site-nav";
-import { capture, EMAIL_RE } from "@/lib/capture";
+import { capture, EMAIL_RE, saveFiltered } from "@/lib/capture";
+import { pitchCheck } from "@/lib/spam";
 import { copyPage, fieldId } from "@/lib/sitecopy";
 
 export type LeadState = { ok: boolean; error?: string } | null;
@@ -119,6 +120,20 @@ export async function sendContact(formData: FormData): Promise<void> {
   const request = text(formData, "request");
   const message = [`Wants: ${request || "(not chosen)"}`, "", ...labels.map((l) => `${l}\n${text(formData, fieldId(l)) || "(blank)"}\n`)].join("\n");
   const label = website || subject;
+
+  // Sales pitches aimed at us are saved, marked and kept out of the sales inbox. The sender sees the
+  // normal thank you page, so a script learns nothing about what was caught.
+  const started = Number(text(formData, "form_started"));
+  const check = pitchCheck({
+    website,
+    answers: [subject, ...labels.filter((l) => !/name|email|website|search for/i.test(l)).map((l) => text(formData, fieldId(l)))],
+    elapsedMs: Number.isFinite(started) && started > 0 ? Date.now() - started : null,
+  });
+  if (check.filtered) {
+    await saveFiltered({ name, email, company: website || subject || undefined, message: `Filtered as a sales pitch (score ${check.score}): ${check.reasons.join("; ")}\n\n${message}` });
+    redirect("/contact?sent=1");
+  }
+
   const result = await capture({ name, email, company: website || subject || undefined, message, sourcePath: "/contact", subject: `${contactForm.subject}: ${name}${label ? ` (${label})` : ""}` });
   redirect(result.ok ? "/contact?sent=1" : "/contact?problem=failed");
 }
