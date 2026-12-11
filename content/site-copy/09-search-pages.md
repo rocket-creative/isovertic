@@ -59,7 +59,7 @@ H2: Who we build for
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time, for up to 15 pages. A Full Build is $8,995 in two payments, for up to 40 pages, with proof and purchasing pages and the searches rechecked at 90 days. A monthly retainer at published rates of about $3,000 a month is $36,000 a year.
+A Findability Build is $4,995, one time, for up to 15 pages. A Full Build is $8,995 in two payments, for up to 40 pages, with proof and purchasing pages and the searches rechecked at 90 days. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -135,7 +135,7 @@ We do not:
 
 H2: Your money belongs in the lab
 
-Early on, every dollar is a research dollar. A monthly retainer at published rates of about $3,000 a month is $36,000 a year. A Findability Build is $4,995 once. That leaves $31,005 for the work.
+Early on, every dollar is a research dollar. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year. A Findability Build is $4,995 once. That leaves $31,005 for the work.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -157,7 +157,7 @@ H2: Questions about life science marketing agencies
 It helps a life science company reach the people who fund, partner with or buy from it. We focus on the first step: what those people find when they look you up, and whether it leads them to a person.
 
 **How much does a biotech marketing agency cost?**
-Many charge a monthly retainer; published plans for AI search optimization run about $3,000 a month. We charge one fee: $4,995 for a Findability Build or $8,995 in two payments for a Full Build, with care plans from $50 a month.
+Many other agencies charge a monthly retainer; their published plans for AI search optimization run about $3,000 a month. We charge one fee: $4,995 for a Findability Build or $8,995 in two payments for a Full Build, with care plans from $50 a month.
 
 **Do you run ads?**
 No. Advertising can help once people can find you. We make sure that when someone clicks, searches or asks an AI assistant about you, what they find is accurate and current. Get found first.
@@ -208,7 +208,7 @@ H2: Four things decide what you pay
 
 H2: One fee against a year of retainer
 
-| | One fee | Monthly retainer |
+| | Isovertic, one fee | Other agencies, monthly retainer |
 |---|---|---|
 | Cost | $4,995 once | About $3,000 a month |
 | First year | $4,995 | $36,000 |
@@ -234,7 +234,7 @@ H2: Questions about biotech website cost
 At Isovertic, $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages. Care plans start at $50 a month.
 
 **Why do some agencies charge a monthly retainer?**
-Ongoing work such as advertising or regular content can justify one. A website is mostly built once. Published monthly plans for AI search optimization run about $3,000 a month, $36,000 a year.
+Ongoing work such as advertising or regular content can justify one. A website is mostly built once. Other agencies' published monthly plans for AI search optimization run about $3,000 a month, $36,000 a year.
 
 **Can SBIR or STTR funds pay for a website?**
 Sometimes, through the technical and business assistance allowance. Read our guide on SBIR and STTR website funds and confirm with your program officer.

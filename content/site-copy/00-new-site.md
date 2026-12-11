@@ -61,7 +61,7 @@ H2: Your money belongs in the lab
 Early on, every dollar is a research dollar. The agency model was built for companies with marketing budgets: a monthly retainer, an account manager, a report every month. A lab, a spinout or a team heading into a raise has a research budget, and every month of retainer comes out of it.
 
 Stat row:
-- **$36,000** a year for a monthly retainer at published rates of about $3,000 a month
+- **$36,000** a year for another agency's monthly retainer, at published rates of about $3,000 a month
 - **$4,995** once, for our Findability Build
 - **$31,005** back in the lab
 
@@ -618,7 +618,7 @@ PitchBook, Crunchbase and Dealroom each offer their own route to correct a profi
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time. A monthly retainer at published rates of about $3,000 a month is $36,000 a year, money that comes straight out of the raise you are working on.
+A Findability Build is $4,995, one time. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year, money that comes straight out of the raise you are working on.
 
 Button: See pricing
 
@@ -842,10 +842,10 @@ Button: Start with a search
 
 H2: Your money belongs in the lab
 
-Most firms sell this as a monthly retainer, with published plans starting around $3,000 a month. That is $36,000 a year. Ours is $4,995 or $8,995, once.
+Other agencies sell this as a monthly retainer, with published plans starting around $3,000 a month. That is $36,000 a year, paid to them. Ours is $4,995 or $8,995, once.
 
 Stat row:
-- **$36,000** a year for a retainer at about $3,000 a month
+- **$36,000** a year for another agency's retainer at about $3,000 a month
 - **$4,995** once, for the Findability Build
 - **$31,005** back in the lab
 

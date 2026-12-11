@@ -31,7 +31,7 @@ const asks = (query: string): HeroDesign => ({ cards: [{ kind: "search", label: 
 
 // Cards for the new site: the stranger's search, the path they need to finish, and the money line.
 const lookup = (query: string): HeroCard => ({ kind: "search", label: "Someone looks you up", query });
-const retainer: HeroCard = { kind: "bars", label: "A year of marketing", otherLabel: "Monthly retainer", otherValue: "$36,000", ourLabel: "Isovertic, once", ourValue: "$4,995" };
+const retainer: HeroCard = { kind: "bars", label: "A year of marketing", otherLabel: "Other agencies, a year", otherValue: "$36,000", ourLabel: "Isovertic, once", ourValue: "$4,995" };
 // Product teams are pointed at the Full Build, so their page shows that price.
 const retainerFull: HeroCard = { ...retainer, ourValue: "$8,995" } as HeroCard;
 

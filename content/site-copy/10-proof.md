@@ -135,7 +135,7 @@ Button: Start with a search
 URL: /guides/agency-retainer-vs-one-fee
 Published: 2026-12-07
 Title tag: Agency Retainer or One Fee? Biotech Website Cost Compared | Isovertic
-Meta description: A $3,000 a month retainer is $36,000 a year. A Findability Build is $4,995 once. When a retainer is worth it, when it is not, and what to ask.
+Meta description: Another agency's $3,000 a month retainer is $36,000 a year. A Findability Build is $4,995 once. When a retainer is worth it, when it is not, and what to ask.
 Primary query: agency retainer vs one time fee. Secondary: marketing retainer biotech, is a marketing retainer worth it, one time website fee, website retainer cost.
 
 ## Hero
@@ -145,13 +145,13 @@ Eyebrow: Guide · Comparison
 H1: Agency retainer or one fee: which one fits a biotech?
 
 Subhead:
-A retainer fits work that never ends, such as advertising you manage every week. A website is mostly built once. At about $3,000 a month, a retainer is $36,000 a year; a Findability Build is $4,995 once, and the difference stays in the lab.
+A retainer fits work that never ends, such as advertising you manage every week. A website is mostly built once. At about $3,000 a month, another agency's retainer is $36,000 a year; a Findability Build is $4,995 once, and the difference stays in the lab.
 
 ## The comparison
 
 H2: Side by side
 
-| | One fee | Monthly retainer |
+| | Isovertic, one fee | Other agencies, monthly retainer |
 |---|---|---|
 | First year cost | $4,995 or $8,995 | About $36,000 |
 | What you own at the end | The site, the words and the code | Usually the site; ask about the rest |
@@ -194,7 +194,7 @@ H2: Questions about retainers and one time fees
 For ongoing work such as advertising, it can be. For a website that is built once, a one time fee usually costs far less over a year.
 
 **How much is a typical marketing retainer?**
-Published monthly plans for AI search optimization run about $3,000 a month as of December 2026, and full service retainers often cost more.
+Other agencies' published monthly plans for AI search optimization run about $3,000 a month as of December 2026, and full service retainers often cost more.
 
 **What happens after a one time build?**
 You own the site. You can update it yourself, or choose a care plan from $50 a month.

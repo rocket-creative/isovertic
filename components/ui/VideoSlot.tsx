@@ -3,6 +3,7 @@ import path from "path";
 import { ImageSlot } from "@/components/ui/ImageSlot";
 import { RevealBlock } from "@/components/ui/RevealBlock";
 import { AutoVideo } from "@/components/ui/AutoVideo";
+import { videoCopy } from "@/content/video";
 
 // A screen recording or a talk from content/site-copy. Plays the file in public/ when it exists;
 // until then it holds the place with the caption as its brief, like an image slot.
@@ -54,7 +55,10 @@ export function VideoSlot({ src, srcVertical, caption, sound, className = "" }: 
         ) : (
           <Player src={src} caption={caption} sound={sound} />
         )}
-        <figcaption className="mt-3 max-w-[62ch] text-[14px] leading-relaxed text-ink-soft">{caption}</figcaption>
+        <figcaption className="mt-3 max-w-[62ch] text-[14px] leading-relaxed text-ink-soft">
+          {!sound && <span className="mr-2 font-medium text-ink">{videoCopy.silent}</span>}
+          {caption}
+        </figcaption>
       </figure>
     </RevealBlock>
   );
