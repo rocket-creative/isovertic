@@ -528,8 +528,8 @@ export async function advance(
           for (let row = queue.shift(); row; row = queue.shift()) {
             if (Date.now() - started > BUDGET_MS) return;
             try {
-              const { text: answer, citations } = await ask(provider, job.questions[row.q_index]);
-              await c.from("visibility_answers").update({ status: "done", answer, citations, mentioned: match.test(answer), finished_at: new Date().toISOString() }).eq("id", row.id);
+              const { text: answer, citations, model } = await ask(provider, job.questions[row.q_index]);
+              await c.from("visibility_answers").update({ status: "done", answer, citations, model: model || null, mentioned: match.test(answer), finished_at: new Date().toISOString() }).eq("id", row.id);
             } catch (e) {
               await c.from("visibility_answers").update({ status: "error", error: (e as Error).message.slice(0, 300), finished_at: new Date().toISOString() }).eq("id", row.id);
             }

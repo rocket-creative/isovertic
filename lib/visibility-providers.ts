@@ -42,7 +42,7 @@ async function chatgpt(question: string): Promise<Answer> {
   const out = (data.output as { type: string; content?: Part[] }[] | undefined) ?? [];
   const parts = out.filter((o) => o.type === "message").flatMap((o) => o.content ?? []);
   const text = parts.filter((c) => c.type === "output_text").map((c) => c.text ?? "").join("\n");
-  return { text, citations: cite(parts.flatMap((c) => c.annotations ?? []).filter((a) => a.type === "url_citation")) };
+  return { text, citations: cite(parts.flatMap((c) => c.annotations ?? []).filter((a) => a.type === "url_citation")), model: String(data.model ?? "") };
 }
 
 async function gemini(question: string): Promise<Answer> {
@@ -59,7 +59,7 @@ async function gemini(question: string): Promise<Answer> {
   const candidate = (data.candidates as Candidate[] | undefined)?.[0];
   const text = (candidate?.content?.parts ?? []).map((p) => p.text ?? "").join("");
   const chunks = candidate?.groundingMetadata?.groundingChunks ?? [];
-  return { text, citations: cite(chunks.map((c) => ({ url: c.web?.uri, title: c.web?.title }))) };
+  return { text, citations: cite(chunks.map((c) => ({ url: c.web?.uri, title: c.web?.title }))), model: String(data.modelVersion ?? model) };
 }
 
 async function perplexity(question: string): Promise<Answer> {
@@ -72,7 +72,7 @@ async function perplexity(question: string): Promise<Answer> {
   // Older responses carry a flat list of addresses; newer ones carry titles beside them.
   const results = (data.search_results as { url?: string; title?: string }[] | undefined) ?? [];
   const flat = ((data.citations as unknown[] | undefined) ?? []).map((u) => ({ url: typeof u === "string" ? u : undefined }));
-  return { text, citations: cite(results.length ? results : flat) };
+  return { text, citations: cite(results.length ? results : flat), model: String(data.model ?? "") };
 }
 
 async function claude(question: string): Promise<Answer> {
@@ -80,6 +80,7 @@ async function claude(question: string): Promise<Answer> {
   const messages: Anthropic.Beta.BetaMessageParam[] = [{ role: "user", content: question }];
   let text = "";
   const found: { url?: string; title?: string }[] = [];
+  let model = "";
   // Web search runs on Anthropic's side. A long search can pause the turn; sending the turn back resumes it.
   for (let turn = 0; turn < 3; turn++) {
     const response = await client.beta.messages.create({
@@ -92,6 +93,7 @@ async function claude(question: string): Promise<Answer> {
       messages,
     });
     if (response.stop_reason === "refusal") throw new Error("declined");
+    model = response.model;
     text += response.content.map((b) => (b.type === "text" ? b.text : "")).join("");
     for (const block of response.content) {
       if (block.type !== "web_search_tool_result") continue;
@@ -101,14 +103,15 @@ async function claude(question: string): Promise<Answer> {
     if (response.stop_reason !== "pause_turn") break;
     messages.push({ role: "assistant", content: response.content });
   }
-  return { text, citations: cite(found) };
+  return { text, citations: cite(found), model };
 }
 
 const CALL: Record<Provider, (q: string) => Promise<Answer>> = { chatgpt, gemini, perplexity, claude };
 
 /** A page an assistant read while answering. The report shows these beside what it said. */
 export type Citation = { url: string; title: string };
-type Answer = { text: string; citations: Citation[] };
+/** model is the version the provider says answered, kept so every report can name it. */
+type Answer = { text: string; citations: Citation[]; model: string };
 
 /** Keeps one entry per address, drops anything that is not a web address, and caps the list. */
 function cite(raw: { url?: unknown; title?: unknown }[]): Citation[] {
@@ -129,8 +132,8 @@ function cite(raw: { url?: unknown; title?: unknown }[]): Citation[] {
 }
 
 export async function ask(provider: Provider, question: string): Promise<Answer> {
-  const { text, citations } = await CALL[provider](question);
+  const { text, citations, model } = await CALL[provider](question);
   const answer = text.trim();
   if (!answer) throw new Error("empty answer");
-  return { text: answer.slice(0, 12_000), citations };
+  return { text: answer.slice(0, 12_000), citations, model: model.slice(0, 120) };
 }
