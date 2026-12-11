@@ -155,7 +155,8 @@ H2: Two website packages, each with a one time fee
 
 | | Findability Build | Full Build |
 |---|---|---|
-| Price | $4,995, one time | $8,995, in two payments |
+| Price | $4,995, one time | $8,995, one time |
+| Payment | In full, or in two payments: half to start, half at launch | Two payments: half to start, half at launch |
 | For | A lab, a new venture, or a team heading into a raise | A product team, a funded company, or a larger site |
 | Pages | Up to 15 | Up to 40 |
 | Proof and purchasing pages | | Included |
@@ -816,7 +817,7 @@ H2: Findability Build or Full Build
 
 ### Findability Build, $4,995
 
-One time. For a lab, a new venture, or a team heading into a raise.
+One time. Pay in full, or in two payments: half to start, half at launch. For a lab, a new venture, or a team heading into a raise.
 
 - A search audit: we check what investors, partners and buyers can find about you and send you a dated report.
 - Up to 15 pages, written and built.

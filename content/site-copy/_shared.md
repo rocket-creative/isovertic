@@ -12,6 +12,6 @@ Good, because we take the building work off their desk. Your marketer keeps the 
 
 H2: We publish every price
 
-The [free search](/ai-visibility-snapshot) of what people find when they look you up costs nothing. A Findability Build is $4,995 one time for up to 15 pages. A Full Build is $8,995 in two payments for up to 40 pages. Care plans are $50, $150 or $300 a month and run month to month. Extra pages are $250 each. There is no retainer.
+The [free search](/ai-visibility-snapshot) of what people find when they look you up costs nothing. A Findability Build is $4,995 one time for up to 15 pages, and can be paid in two payments. A Full Build is $8,995 in two payments for up to 40 pages. Care plans are $50, $150 or $300 a month and run month to month. Extra pages are $250 each. There is no retainer.
 
 Button: See pricing

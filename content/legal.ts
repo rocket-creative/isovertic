@@ -52,7 +52,7 @@ export const terms = {
       "The services you selected at checkout, as the pricing page describes them on the date of purchase. Ad spend is not included in our fees. Ads run in accounts you own, and you pay the platforms directly.",
     ]},
     { h2: "Billing", body: [
-      "A website is one fixed price. You pay half to start and half at launch. Other one time services are paid in full at checkout. Monthly services are billed at the start of each month, by card or bank debit through Stripe.",
+      "A website is one fixed price, paid in two payments: half to start and half at launch. A Findability Build can also be paid in full at the start. Other one time services are paid in full at checkout. Monthly services are billed at the start of each month, by card or bank debit through Stripe.",
       "There is no 12 month contract. You can stop any monthly service with 30 days notice. A service with a stated minimum, such as the quarterly content plan, runs for that minimum first.",
       "Bank debits can take up to four business days to settle. Work starts when the first payment settles.",
     ]},
