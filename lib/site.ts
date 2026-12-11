@@ -5,7 +5,7 @@ export const site = {
     "Isovertic gets life science researchers, spinouts and product teams found when investors, collaborators and buyers look them up. Scientists on the words, engineers on the build. One fee from $4,995, not a monthly retainer.",
   locality: "Long Island, New York",
   // The date the page copy last changed. Used by the sitemap and by each page's structured data.
-  copyUpdated: "2026-12-09",
+  copyUpdated: "2026-12-11",
   founder: "George Stoff",
   linkedin: "https://www.linkedin.com/in/george-stoff-b1826971",
   entity: "ISOVERTIC is an assumed name of Rocket Creative LLC.",

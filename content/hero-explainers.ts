@@ -24,7 +24,7 @@ export type HeroDesign = {
 
 const search: HeroCard = { kind: "search", label: "Your buyer asks", query: "Where can I buy an IL6 knockout mouse?" };
 const answer: HeroCard = { kind: "answer", label: "Example AI answer", you: "Your company" };
-const bars: HeroCard = { kind: "bars", label: "The same website", otherLabel: "A year ago", otherValue: "$34,000", ourLabel: "Today", ourValue: "$4,999" };
+const bars: HeroCard = { kind: "bars", label: "The same website", otherLabel: "A year ago", otherValue: "$34,000", ourLabel: "Today", ourValue: "$4,995" };
 const steps: HeroCard = { kind: "steps", label: "What we do", words: ["Write", "Design", "Build", "Secure"] };
 
 const asks = (query: string): HeroDesign => ({ cards: [{ kind: "search", label: "Your buyer asks", query }, answer, bars] });

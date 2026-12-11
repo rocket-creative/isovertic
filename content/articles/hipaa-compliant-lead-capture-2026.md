@@ -79,7 +79,7 @@ A state penalty on a hospital is one reported case. It is a reason to know which
 5. Ask the call tracking vendor whether they will sign the agreement. If they will not, replace them on service line numbers.
 6. Send the public pages you are unsure about to healthcare counsel, with the two Association links above.
 
-Isovertic prices a form and call layer at $750 a month on any tier. That is our price for the work we do on an account. It is our price, and it is not a survey of what forms, email, and call tracking cost in the market.
+Isovertic's current prices are published on our [pricing page](/pricing). They are our prices, not a survey of what forms, email, and call tracking cost in the market.
 
 ---
 

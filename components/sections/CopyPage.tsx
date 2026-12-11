@@ -228,9 +228,9 @@ function firstSentence(text: string): string {
 }
 
 // The website price in a headline gets its own line at display size. The sentence stays intact for readers
-// and crawlers. Only $4,999 gets this; other prices in headlines stay in the running text.
+// and crawlers. Only $4,995 gets this; other prices in headlines stay in the running text.
 function heroTitle(h1: string): React.ReactNode {
-  const m = h1.match(/^(.*?)(\$4,999)([.,]?)\s*(.*)$/);
+  const m = h1.match(/^(.*?)(\$4,995)([.,]?)\s*(.*)$/);
   if (!m) return h1;
   return (
     <>
