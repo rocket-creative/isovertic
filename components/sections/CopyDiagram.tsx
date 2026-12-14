@@ -1,6 +1,8 @@
 import { aiAnswerDiagram, priceDiagram, questionLiftDiagram, searchBoardDiagram, snapshotDiagram } from "@/content/site-visuals";
 import { CountText } from "@/components/ui/CountText";
 import { PriceBuilder } from "@/components/sections/PriceBuilder";
+import Link from "next/link";
+import { stageRows, stageRowsLabel, stageRowsNote } from "@/content/stages";
 
 // Diagrams for the rewritten pages. Server rendered; motion comes from the parent .reveal block in CSS.
 
@@ -145,7 +147,34 @@ function AiAnswers() {
   );
 }
 
+// George, 2026-12-14: big number on the left, the stage in a box, the suggested one time price in a square on the right.
+function StageRows() {
+  return (
+    <figure className="mt-10 max-w-[1040px]" aria-label={stageRowsLabel}>
+      <ol className="stage-rows">
+        {stageRows.map((r) => (
+          <li key={r.n} className="stage-row">
+            <span className="stage-num" aria-hidden="true">{r.n}</span>
+            <Link href={r.href} className="stage-box">
+              <span className="stage-kicker">Stage {r.n} of 7</span>
+              <strong className="stage-title">{r.title}</strong>
+              <span className="stage-line">{r.where}</span>
+              <span className="stage-line"><span className="stage-who">Who looks you up:</span> {r.who}</span>
+            </Link>
+            <span className="stage-price">
+              <span className="stage-price-value">{r.price}</span>
+              <span className="stage-price-name">{r.build}, once</span>
+            </span>
+          </li>
+        ))}
+      </ol>
+      <figcaption className="mt-4 text-[13px] text-ink-soft">{stageRowsNote}</figcaption>
+    </figure>
+  );
+}
+
 export function CopyDiagram({ name }: { name: string }) {
+  if (name === "stage-rows") return <StageRows />;
   if (name === "search-board") return <SearchBoard />;
   if (name === "question-lift") return <QuestionLift />;
   if (name === "ai-answers") return <AiAnswers />;

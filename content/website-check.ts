@@ -14,7 +14,7 @@ export const websiteCheck = {
   privacy: "We read the public home page, robots.txt and sitemap, the way a search crawler does. We do not store the address you type.",
   failTitle: "We could not check that site",
   nextTitle: "What to do about it",
-  nextText: "Every failed check is something we fix in a Findability Build, for $4,995 once.",
+  nextText: "Every failed check is something we fix in a Findability Build, for $5,995 once.",
   nextButton: "Talk to us about the result",
   pass: "Pass",
   fail: "Fix",

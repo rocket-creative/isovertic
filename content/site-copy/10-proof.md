@@ -135,7 +135,7 @@ Button: Get my free AI and Google search
 URL: /guides/agency-retainer-vs-one-fee
 Published: 2026-12-07
 Title tag: Agency Retainer or One Fee? Biotech Website Cost Compared | Isovertic
-Meta description: Another agency's $3,000 a month retainer is $36,000 a year. A Findability Build is $4,995 once. When a retainer is worth it, when it is not, and what to ask.
+Meta description: Another agency's $3,000 a month retainer is $36,000 a year. A Findability Build is $5,995 once. When a retainer is worth it, when it is not, and what to ask.
 Primary query: agency retainer vs one time fee. Secondary: marketing retainer biotech, is a marketing retainer worth it, one time website fee, website retainer cost.
 
 ## Hero
@@ -145,7 +145,7 @@ Eyebrow: Guide · Comparison
 H1: Agency retainer or one fee: which one fits a biotech?
 
 Subhead:
-A retainer fits work that never ends, such as advertising you manage every week. A website is mostly built once. At about $3,000 a month, another agency's retainer is $36,000 a year; a Findability Build is $4,995 once, and the difference stays in the lab.
+A retainer fits work that never ends, such as advertising you manage every week. A website is mostly built once. At about $3,000 a month, another agency's retainer is $36,000 a year; a Findability Build is $5,995 once, and the difference stays in the lab.
 
 ## The comparison
 
@@ -153,7 +153,7 @@ H2: Side by side
 
 | | Isovertic, one fee | Other agencies, monthly retainer |
 |---|---|---|
-| First year cost | $4,995 or $8,995 | About $36,000 |
+| First year cost | $5,995 or $9,995 | About $36,000 |
 | What you own at the end | The site, the words and the code | Usually the site; ask about the rest |
 | When you can stop | Any time after launch | Read the notice period |
 | Best for | A site that has to be right and found | Ongoing campaigns, ads, frequent content |
@@ -182,7 +182,7 @@ H2: Five questions to ask before you sign
 
 H2: Why we charge once
 
-We are a new agency, and we built the business around one fee: $4,995 for a Findability Build, $8,995 in two payments for a Full Build, and care plans from $50 a month if you want us to keep it current. You own everything we build.
+We are a new agency, and we built the business around one fee: $5,995 for a Findability Build, $9,995 in two payments for a Full Build, and care plans from $95 a month if you want us to keep it current. You own everything we build.
 
 Button: See pricing
 
@@ -197,7 +197,7 @@ For ongoing work such as advertising, it can be. For a website that is built onc
 Other agencies' published monthly plans for AI search optimization run about $3,000 a month as of December 2026, and full service retainers often cost more.
 
 **What happens after a one time build?**
-You own the site. You can update it yourself, or choose a care plan from $50 a month.
+You own the site. You can update it yourself, or choose a care plan from $95 a month.
 
 ## Call to action
 
@@ -261,7 +261,7 @@ When the words carry risk, investors are about to look you up, or you sell produ
 
 H2: Where we fit
 
-We are a new agency with the price of a freelancer and the team of an agency: Kristen Coughlin's team of scientists on the words, George Stoff's team of engineers on the build, $4,995 once.
+We are a new agency with the price of a freelancer and the team of an agency: Kristen Coughlin's team of scientists on the words, George Stoff's team of engineers on the build, $5,995 once.
 
 Button: See pricing
 
@@ -342,7 +342,7 @@ A page for each modality and capability, scale and stage, the quality systems yo
 Many search the modality and stage, ask colleagues and consultants, and then look each candidate up. Your site has to answer that search and hold up when they look you up.
 
 **How much does a CDMO website cost?**
-Ours is $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages.
+Ours is $5,995 one time for up to 15 pages, or $9,995 in two payments for up to 40 pages.
 
 ## Call to action
 
@@ -406,7 +406,7 @@ Where your pricing is standard, a list price saves the buyer a step. For configu
 Search engines and AI assistants read page text more reliably than a PDF. Keep the PDF for download, and put the key specifications on the page.
 
 **How much does a lab equipment website cost?**
-Ours is $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages. Catalog pages from your data are quoted separately.
+Ours is $5,995 one time for up to 15 pages, or $9,995 in two payments for up to 40 pages. Catalog pages from your data are quoted separately.
 
 ## Call to action
 

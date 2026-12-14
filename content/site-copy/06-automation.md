@@ -146,7 +146,7 @@ Automation is priced apart from our website and marketing services. The two are 
 
 H2: If people cannot find you yet, start with getting found
 
-Automation saves hours once inquiries are coming in. If investors, partners and buyers cannot find you yet, start with a Findability Build: $4,995, one time, not a monthly retainer. Your money belongs in the lab.
+Automation saves hours once inquiries are coming in. If investors, partners and buyers cannot find you yet, start with a Findability Build: $5,995, one time, not a monthly retainer. Your money belongs in the lab.
 
 Buttons: Start with a search · See pricing
 

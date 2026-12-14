@@ -25,7 +25,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ file: s
         <div style={{ display: "flex", fontSize: h1.length > 55 ? 60 : 72, lineHeight: 1.05, fontWeight: 600, letterSpacing: -1.5, maxWidth: 1000 }}>{h1}</div>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", borderTop: "3px solid #0F2C3F", paddingTop: 24 }}>
           <div style={{ fontSize: 30, fontWeight: 600, letterSpacing: 4 }}>ISOVERTIC</div>
-          <div style={{ fontSize: 24, color: "#4A5258" }}>One fee from $4,995. Your money belongs in the lab.</div>
+          <div style={{ fontSize: 24, color: "#4A5258" }}>One fee from $1,295. Your money belongs in the lab.</div>
         </div>
       </div>
     ),

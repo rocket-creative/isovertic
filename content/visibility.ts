@@ -187,7 +187,7 @@ export const visibility = {
     },
     next: {
       h2: "Want a page those assistants can read?",
-      text: "A Findability Build is $4,995, one time, for up to 15 pages. A Full Build is $8,995 in two payments. One fee, not a monthly retainer, so your money stays in the lab.",
+      text: "A Findability Build is $5,995, one time, for up to 15 pages. A Full Build is $9,995 in two payments. One fee, not a monthly retainer, so your money stays in the lab.",
       buttons: [
         ["See pricing", "/pricing"],
         ["Talk to us about your results", "/contact"],

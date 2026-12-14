@@ -53,11 +53,18 @@ function Body({ card, t }: { card: HeroCard; t: number }) {
     );
   }
   if (card.kind === "price") {
+    // George, 2026-12-14: big number on the left, a box with what it buys on the right, one row per price.
     return (
       <>
-        <p className="hx-price hx-in" style={at(t + 200)}>{card.value}</p>
-        <p className="hx-unit hx-in" style={at(t + 600)}>{card.unit}</p>
-        <p className="hx-note hx-in" style={at(t + 1000)}>{card.note}</p>
+        <div className="hx-prices">
+          {card.rows.map((r, i) => (
+            <div key={r.value} className="hx-price-row hx-in" style={at(t + 200 + i * 350)}>
+              <p className="hx-price">{r.value}</p>
+              <div className="hx-price-box"><strong>{r.name}</strong> {r.info}</div>
+            </div>
+          ))}
+        </div>
+        <p className="hx-note hx-in" style={at(t + 300 + card.rows.length * 350)}>{card.note}</p>
       </>
     );
   }

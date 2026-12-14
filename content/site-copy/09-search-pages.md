@@ -7,18 +7,18 @@ Note for George and Kristen: written December 7, 2026 after the page coverage ch
 # LIFE SCIENCE WEBSITE DESIGN
 
 URL: /life-science-website-design
-Title tag: Life Science Website Design Agency, From $4,995 | Isovertic
-Meta description: Life science website design for biotech, medical device and research teams. Written by scientists, built to be found. $4,995 once, not a monthly retainer.
+Title tag: Life Science Website Design Agency, From $5,995 | Isovertic
+Meta description: Life science website design for biotech, medical device and research teams. Written by scientists, built to be found. $5,995 once, not a monthly retainer.
 Primary query: life science website design agency. Secondary: biotech website design, medical device website design, biotech web design company, life science web design.
 
 ## Hero
 
 Eyebrow: Life science website design
 
-H1: Life science website design, from $4,995 once
+H1: Life science website design, from $5,995 once
 
 Subhead:
-A life science website has two readers: the scientist who checks your evidence and the investor, partner or buyer who needs the point in one screen. We design and build sites that work for both, and that Google and AI assistants can read. One fee, then a care plan from $50 a month if you want us to keep it current.
+A life science website has two readers: the scientist who checks your evidence and the investor, partner or buyer who needs the point in one screen. We design and build sites that work for both, and that Google and AI assistants can read. One fee, then a care plan from $95 a month if you want us to keep it current.
 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
@@ -59,7 +59,7 @@ H2: Who we build for
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time, for up to 15 pages. A Full Build is $8,995 in two payments, for up to 40 pages, with proof and purchasing pages and the searches rechecked at 90 days. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year.
+A Findability Build is $5,995, one time, for up to 15 pages. A Full Build is $9,995 in two payments, for up to 40 pages, with proof and purchasing pages and the searches rechecked at 90 days. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -70,7 +70,7 @@ Button: See pricing
 H2: Questions about life science website design
 
 **How much does a life science website cost?**
-Ours is $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages. Care plans for hosting and updates run from $50 a month. There is no retainer.
+Ours is $5,995 one time for up to 15 pages, or $9,995 in two payments for up to 40 pages. Care plans for hosting and updates run from $95 a month. There is no retainer.
 
 **Do you design websites for biotech companies?**
 Yes. Biotech startups, university spinouts, medical device and diagnostics teams, research tools companies and contract research organizations.
@@ -98,7 +98,7 @@ Button: Get my free AI and Google search
 
 URL: /life-science-marketing-agency
 Title tag: Life Science Marketing Agency, One Fee, No Retainer | Isovertic
-Meta description: A life science marketing agency that gets you found when people look you up. Scientists on the words, engineers on the build. $4,995 once, no retainer.
+Meta description: A life science marketing agency that gets you found when people look you up. Scientists on the words, engineers on the build. $5,995 once, no retainer.
 Primary query: life science marketing agency. Secondary: biotech marketing agency, medical device marketing agency, biotech marketing company, marketing for life science startups.
 
 ## Hero
@@ -135,7 +135,7 @@ We do not:
 
 H2: Your money belongs in the lab
 
-Early on, every dollar is a research dollar. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year. A Findability Build is $4,995 once. That leaves $31,005 for the work.
+Early on, every dollar is a research dollar. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year. A Findability Build is $5,995 once. That leaves $30,005 for the work.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -157,7 +157,7 @@ H2: Questions about life science marketing agencies
 It helps a life science company reach the people who fund, partner with or buy from it. We focus on the first step: what those people find when they look you up, and whether it leads them to a person.
 
 **How much does a biotech marketing agency cost?**
-Many other agencies charge a monthly retainer; their published plans for AI search optimization run about $3,000 a month. We charge one fee: $4,995 for a Findability Build or $8,995 in two payments for a Full Build, with care plans from $50 a month.
+Many other agencies charge a monthly retainer; their published plans for AI search optimization run about $3,000 a month. We charge one fee: $1,295 for a Research Page, $5,995 for a Findability Build or $9,995 in two payments for a Full Build, with care plans from $95 a month.
 
 **Do you run ads?**
 No. Advertising can help once people can find you. We make sure that when someone clicks, searches or asks an AI assistant about you, what they find is accurate and current. Get found first.
@@ -180,7 +180,7 @@ Button: Get my free AI and Google search
 URL: /guides/biotech-website-cost
 Published: 2026-12-07
 Title tag: How Much Does a Biotech Website Cost? | Isovertic
-Meta description: A biotech website from Isovertic costs $4,995 once for up to 15 pages, or $8,995 for up to 40. What drives the price, and what a retainer costs over a year.
+Meta description: A biotech website from Isovertic costs $5,995 once for up to 15 pages, or $9,995 for up to 40. What drives the price, and what a retainer costs over a year.
 Primary query: how much does a biotech website cost. Secondary: biotech website cost, life science website cost, medical device website cost, biotech website price.
 
 ## Hero
@@ -190,7 +190,7 @@ Eyebrow: Guide · Cost
 H1: How much does a biotech website cost?
 
 Subhead:
-Ours costs $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages. Across the market the price depends on four things: how many pages, who writes the science, how custom the design is, and whether you pay once or every month.
+Ours costs $5,995 one time for up to 15 pages, or $9,995 in two payments for up to 40 pages. Across the market the price depends on four things: how many pages, who writes the science, how custom the design is, and whether you pay once or every month.
 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
@@ -210,9 +210,9 @@ H2: One fee against a year of retainer
 
 | | Isovertic, one fee | Other agencies, monthly retainer |
 |---|---|---|
-| Cost | $4,995 once | About $3,000 a month |
-| First year | $4,995 | $36,000 |
-| Difference that stays in the lab | $31,005 | |
+| Cost | $5,995 once | About $3,000 a month |
+| First year | $5,995 | $36,000 |
+| Difference that stays in the lab | $30,005 | |
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -220,9 +220,9 @@ Small print: Comparison based on publicly listed monthly plans for AI search opt
 
 H2: Our prices, all published
 
-- **Findability Build, $4,995 one time.** Up to 15 pages, words shaped by Kristen Coughlin's team of scientists, built by George Stoff's team of engineers.
-- **Full Build, $8,995 in two payments.** Up to 40 pages, with proof and purchasing pages and the searches rechecked at 90 days.
-- **Care plans from $50 a month.** Hosting and updates, month to month.
+- **Findability Build, $5,995 one time.** Up to 15 pages, words shaped by Kristen Coughlin's team of scientists, built by George Stoff's team of engineers.
+- **Full Build, $9,995 in two payments.** Up to 40 pages, with proof and purchasing pages and the searches rechecked at 90 days.
+- **Care plans from $95 a month.** Hosting and updates, month to month.
 
 Button: See pricing
 
@@ -231,7 +231,7 @@ Button: See pricing
 H2: Questions about biotech website cost
 
 **How much does a biotech website cost?**
-At Isovertic, $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages. Care plans start at $50 a month.
+At Isovertic, $5,995 one time for up to 15 pages, or $9,995 in two payments for up to 40 pages. Care plans start at $95 a month.
 
 **Why do some agencies charge a monthly retainer?**
 Ongoing work such as advertising or regular content can justify one. A website is mostly built once. Other agencies' published monthly plans for AI search optimization run about $3,000 a month, $36,000 a year.
@@ -240,7 +240,7 @@ Ongoing work such as advertising or regular content can justify one. A website i
 Sometimes, through the technical and business assistance allowance. Read our guide on SBIR and STTR website funds and confirm with your program officer.
 
 **What does a medical device website cost?**
-The same: $4,995 or $8,995. The wording takes more care, because it has to match the status you have been granted.
+The same: $5,995 or $9,995. The wording takes more care, because it has to match the status you have been granted.
 
 Sources: Isovertic published prices, December 2026. Retainer figure from publicly listed monthly plans for AI search optimization, checked December 2026.
 
@@ -259,7 +259,7 @@ Button: Get my free AI and Google search
 URL: /guides/diagnostics-startup-website
 Published: 2026-12-07
 Title tag: Diagnostics Startup Website: What to Say and When | Isovertic
-Meta description: A diagnostics startup website has to say what the test measures, for whom, and under which status, and nothing beyond it. Built for $4,995 once.
+Meta description: A diagnostics startup website has to say what the test measures, for whom, and under which status, and nothing beyond it. Built for $5,995 once.
 Primary query: diagnostics startup website. Secondary: diagnostics company website, in vitro diagnostics website, research use only website wording, diagnostic test company marketing.
 
 ## Hero
@@ -311,7 +311,7 @@ What the test measures, who it is for, its current status, the published evidenc
 No. A product labeled for research use only should not be presented as a diagnostic. Have your regulatory advisor review the wording before it goes live.
 
 **How much does a diagnostics website cost?**
-Ours is $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages.
+Ours is $5,995 one time for up to 15 pages, or $9,995 in two payments for up to 40 pages.
 
 ## Call to action
 
@@ -380,7 +380,7 @@ By target, species, application and format, and often by looking for papers that
 Where pricing is standard, yes. A published price saves the buyer a step. For custom work, a quote form that answers quickly does the same job.
 
 **How much does a research tools website cost?**
-A Findability Build is $4,995 one time. A Full Build is $8,995 in two payments for up to 40 pages. Catalog pages from your data are quoted separately.
+A Findability Build is $5,995 one time. A Full Build is $9,995 in two payments for up to 40 pages. Catalog pages from your data are quoted separately.
 
 ## Call to action
 
@@ -449,7 +449,7 @@ A page for each service and model, the proof you can share, the quality systems 
 Many search the study type, the model or the therapeutic area, ask colleagues, and then look each candidate up. Your site has to answer that search and hold up when they look you up.
 
 **How much does a CRO website cost?**
-Ours is $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages, which fits most service menus.
+Ours is $5,995 one time for up to 15 pages, or $9,995 in two payments for up to 40 pages, which fits most service menus.
 
 ## Call to action
 
@@ -466,7 +466,7 @@ Button: Get my free AI and Google search
 URL: /guides/digital-health-startup-website
 Published: 2026-12-07
 Title tag: Digital Health Startup Website: What to Publish | Isovertic
-Meta description: A digital health startup website has to say who it helps, what the evidence shows, how patient data is handled and its regulatory status. Built for $4,995 once.
+Meta description: A digital health startup website has to say who it helps, what the evidence shows, how patient data is handled and its regulatory status. Built for $5,995 once.
 Primary query: digital health startup website. Secondary: digital health website design, health tech startup website, software as a medical device website, digital health marketing.
 
 ## Hero
@@ -518,7 +518,7 @@ Who you help, the evidence so far, how you handle data, your regulatory status a
 If the software is regulated as a medical device, state the status you have been granted, exactly. If it is not, your regulatory advisor can tell you how to describe it.
 
 **How much does a digital health website cost?**
-Ours is $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages.
+Ours is $5,995 one time for up to 15 pages, or $9,995 in two payments for up to 40 pages.
 
 ## Call to action
 

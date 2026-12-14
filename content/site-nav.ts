@@ -93,8 +93,9 @@ export const contactForm = {
 // so a price is never stated one way on a page and another way to a crawler.
 export const publishedOffers: readonly { name: string; price: number; unit?: string }[] = [
   { name: "Free search: what people find when they look you up", price: 0 },
-  { name: "Findability Build, up to 15 pages, one time", price: 4995 },
-  { name: "Full Build, up to 40 pages, one time in two payments", price: 8995 },
+  { name: "Research Page, one page, one time", price: 1295 },
+  { name: "Findability Build, up to 15 pages, one time", price: 5995 },
+  { name: "Full Build, up to 40 pages, one time in two payments", price: 9995 },
   { name: "Care plan", price: 50, unit: "a month and up" },
   { name: "Extra page", price: 250 },
 ];
@@ -106,7 +107,7 @@ export const related = { label: "Related", heading: "Related pages" } as const;
 export const llms = {
   name: "Isovertic",
   summary:
-    "Isovertic gets life science researchers, spinouts and product teams found. When an investor, a collaborator or a buyer looks up a researcher, a lab, a project or a product, Isovertic makes sure they find the work, understand it, and reach the right person. Scientists shape the words and engineers build the site. It charges one fee instead of a monthly retainer: $4,995 for a Findability Build or $8,995 in two payments for a Full Build, with care plans from $50 a month. Its campaign line is: your money belongs in the lab.",
+    "Isovertic gets life science researchers, spinouts and product teams found. When an investor, a collaborator or a buyer looks up a researcher, a lab, a project or a product, Isovertic makes sure they find the work, understand it, and reach the right person. Scientists shape the words and engineers build the site. It charges one fee instead of a monthly retainer: $1,295 for a Research Page (one page for an early researcher), $5,995 for a Findability Build or $9,995 in two payments for a Full Build, with care plans from $95 a month. Its campaign line is: your money belongs in the lab.",
   knowsAbout: [
     "Helping life science researchers, spinouts and product teams get found",
     "Scientific writing for business and scientific readers",
@@ -128,7 +129,7 @@ export const llms = {
   facts: [
     "People: Kristen Coughlin, a trained molecular biologist with ten years in translational research sales, leads the team of scientists. George Stoff, who has built software for more than 30 years, leads the team of engineers.",
     "Location: Long Island, New York. Isovertic works with life science teams across the United States.",
-    "Two prices, both one time: a Findability Build for $4,995 with up to 15 pages, and a Full Build for $8,995, paid in two payments, with up to 40 pages, proof and purchasing pages, and the searches rechecked at 90 days. Care plans run month to month from $50. There is no retainer.",
+    "Three prices, all one time: a Research Page for $1,295 with one page, a Findability Build for $5,995 with up to 15 pages, and a Full Build for $9,995, paid in two payments, with up to 40 pages, proof and purchasing pages, and the searches rechecked at 90 days. Care plans run month to month from $95. There is no retainer.",
     "Isovertic organizes its work around seven stages of a life science project: the question, work underway, the first finding, outside validation, funding, becoming a company, and selling a real product.",
     "AI does the production work of writing and design. Kristen's team shapes the language and oversees the final wording so it matches what the client publishes; the client's team approves every word before anything goes public.",
     "Isovertic does not promise that AI tools will name or recommend a client, does not promise rankings or funding, and does not sell investor introductions.",

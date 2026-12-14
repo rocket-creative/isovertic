@@ -84,7 +84,7 @@ Button: Get my free AI and Google search
 
 URL: /guides/biotech-startup-website
 Title tag: Biotech Startup Website: What It Needs Before Seed | Isovertic
-Meta description: A biotech startup website needs the problem, the evidence, the stage, the team and a person to contact. We build it for $4,995 once, not a monthly retainer.
+Meta description: A biotech startup website needs the problem, the evidence, the stage, the team and a person to contact. We build it for $5,995 once, not a monthly retainer.
 Primary query: biotech startup website. Secondary: what to put on a biotech website, seed stage biotech website, investor ready biotech website.
 
 ## Hero
@@ -130,7 +130,7 @@ Kristen Coughlin's team of scientists shapes the language so an investor and ano
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time, for up to 15 pages. A Full Build is $8,995 in two payments, for up to 40 pages. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year, money that comes out of the raise you are working on.
+A Findability Build is $5,995, one time, for up to 15 pages. A Full Build is $9,995 in two payments, for up to 40 pages. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year, money that comes out of the raise you are working on.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -144,7 +144,7 @@ H2: Questions about biotech startup websites
 The problem you solve, the evidence so far, a dated status, the team and a named contact. Everything else is optional at seed stage.
 
 **How much does a biotech startup website cost?**
-Ours is $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages. Care plans for hosting and updates run from $50 a month.
+Ours is $5,995 one time for up to 15 pages, or $9,995 in two payments for up to 40 pages. Care plans for hosting and updates run from $95 a month.
 
 **Do investors actually look at the website?**
 Yes. Investors check a company online during diligence, often before the first meeting, and form a view quickly. A clear site will not raise money on its own, but a confusing one gives them a reason to stop reading.
@@ -211,7 +211,7 @@ The same site grows. The general problem becomes the specific approach, the date
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time, for up to 15 pages. Start small in stealth and add pages at $250 each when you announce. No retainer.
+A Findability Build is $5,995, one time, for up to 15 pages. Start small in stealth and add pages at $250 each when you announce. No retainer.
 
 Button: See pricing
 
@@ -286,7 +286,7 @@ Kristen Coughlin's team of scientists works with you on the language, so a busin
 
 H2: One fee. Your money belongs in the lab.
 
-The wording is part of every build. A Findability Build is $4,995, one time. A Full Build is $8,995 in two payments.
+The wording is part of every build. A Findability Build is $5,995, one time. A Full Build is $9,995 in two payments.
 
 Button: See pricing
 
@@ -320,7 +320,7 @@ Link: Biotech startup website
 
 URL: /guides/medical-device-startup-website
 Title tag: Medical Device Startup Website for Physician Founders | Isovertic
-Meta description: Show the clinical problem, how the device fits the workflow, its regulatory status as granted and the clinician behind it. One fee from $4,995.
+Meta description: Show the clinical problem, how the device fits the workflow, its regulatory status as granted and the clinician behind it. One fee from $1,295.
 Primary query: medical device startup website. Secondary: physician founder startup, medtech startup website, medical device company website.
 
 ## Hero
@@ -362,7 +362,7 @@ Link: Selling a real product
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time, for up to 15 pages. A Full Build is $8,995 in two payments, for up to 40 pages with proof and purchasing pages.
+A Findability Build is $5,995, one time, for up to 15 pages. A Full Build is $9,995 in two payments, for up to 40 pages with proof and purchasing pages.
 
 Button: See pricing
 
@@ -377,7 +377,7 @@ Yes, if you are raising money or recruiting partners. It states the problem, the
 It can state that a trial is registered and link to the registry entry. It should not describe results you have not published.
 
 **How much does a medical device startup website cost?**
-Ours is $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages. Care plans start at $50 a month.
+Ours is $5,995 one time for up to 15 pages, or $9,995 in two payments for up to 40 pages. Care plans start at $95 a month.
 
 Sources: American Medical Association, "Pitching medical technology ideas to venture capitalists"; MIT Sloan Health Systems Initiative, "So you think you want to start a medical device company"; Brown University Advance CTR, "How to create the perfect pitch deck". Checked December 6, 2026.
 
@@ -440,7 +440,7 @@ Link: Becoming a company
 
 H2: One fee. Your money belongs in the lab.
 
-We do not charge to fix what your university already offers. When the venture needs its own site, a Findability Build is $4,995, one time, and connects it to the lab.
+We do not charge to fix what your university already offers. When the venture needs its own site, a Findability Build is $5,995, one time, and connects it to the lab.
 
 Button: See pricing
 
@@ -523,7 +523,7 @@ We check what PitchBook, Crunchbase and Dealroom say about you, write the update
 
 H2: One fee. Your money belongs in the lab.
 
-Database profiles are part of every build. A Findability Build is $4,995, one time. A Full Build is $8,995 in two payments.
+Database profiles are part of every build. A Findability Build is $5,995, one time. A Full Build is $9,995 in two payments.
 
 Button: See pricing
 
@@ -602,7 +602,7 @@ Link: Funding
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year.
+A Findability Build is $5,995, one time. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -671,7 +671,7 @@ H2: What you can control
 
 H2: One fee. Your money belongs in the lab.
 
-All five are part of every build. A Findability Build is $4,995, one time. A Full Build is $8,995 in two payments. Another agency's monthly AI search plan, at published rates of about $3,000 a month, is $36,000 a year.
+All five are part of every build. A Findability Build is $5,995, one time. A Full Build is $9,995 in two payments. Another agency's monthly AI search plan, at published rates of about $3,000 a month, is $36,000 a year.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -742,7 +742,7 @@ The SBIR and STTR programs lapsed on October 1, 2025, and agencies have since re
 
 H2: One fee fits inside a grant budget
 
-A Findability Build is $4,995, one time, which is under the $6,500 Phase I limit. If your program official agrees it is allowable, we will give you a written scope and quote for your application.
+A Findability Build is $5,995, one time, which is under the $6,500 Phase I limit. If your program official agrees it is allowable, we will give you a written scope and quote for your application.
 
 Button: See pricing
 
@@ -814,7 +814,7 @@ It happens all the time. Founders who are careful scientists often leave their o
 
 H2: One fee. Their money belongs in the lab.
 
-A Findability Build is $4,995, one time, against about $36,000 a year for another agency's monthly retainer at published rates. For a company you have backed, that difference stays in the research.
+A Findability Build is $5,995, one time, against about $36,000 a year for another agency's monthly retainer at published rates. For a company you have backed, that difference stays in the research.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -850,7 +850,7 @@ Link: What investors find
 
 URL: /guides/university-spinout-support
 Title tag: Startup Support for University Spinouts | Isovertic
-Meta description: For technology transfer offices: get each spinout found from day one, with its lab, license and founders connected. One fee from $4,995 per spinout.
+Meta description: For technology transfer offices: get each spinout found from day one, with its lab, license and founders connected. One fee from $1,295 per spinout.
 Primary query: university spinout support. Secondary: tech transfer office startup support, spinout marketing, university startup resources.
 
 ## Hero
@@ -884,7 +884,7 @@ H2: The lab, the license, the company, connected
 
 H2: Startup money belongs in the lab
 
-A spinout's first money is research money. A Findability Build is $4,995 once, not a monthly retainer, so the startups you support spend on the work rather than on marketing they do not need yet.
+A spinout's first money is research money. A Findability Build is $5,995 once, not a monthly retainer, so the startups you support spend on the work rather than on marketing they do not need yet.
 
 Button: See pricing
 

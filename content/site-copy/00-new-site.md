@@ -6,7 +6,7 @@
 
 URL: /
 Title tag: Get Found by Investors, Partners and Buyers | Isovertic
-Meta description: When an investor, a collaborator or a buyer looks up your research, they find it, understand it and reach you. One fee from $4,995, not a retainer.
+Meta description: When an investor, a collaborator or a buyer looks up your research, they find it, understand it and reach you. One fee from $1,295, not a retainer.
 Primary query: get found by investors life science. Secondary: life science research visibility, biotech startup website, spinout website, life science marketing agency.
 
 ## Hero
@@ -16,12 +16,12 @@ Eyebrow: For life science and healthtech teams, from first pitch to product sale
 H1: AI can write the page. AI can design the page. We get you found.
 
 Subhead:
-We build websites for life science and healthtech teams, so investors, partners and buyers who look you up in Google or an AI assistant find your work, understand it and reach the right person. One fee from $4,995, paid once. No monthly retainer.
+We build websites for life science and healthtech teams, so investors, partners and buyers who look you up in Google or an AI assistant find your work, understand it and reach the right person. One fee from $1,295, paid once. No monthly retainer.
 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $4,995 · No monthly retainer
+Trust line: Scientists on the words · Engineers on the build · One fee from $1,295 · No monthly retainer
 
 ## Where is your research right now
 
@@ -29,13 +29,7 @@ H2: Where is your research right now?
 
 Research moves through seven stages, from a first idea to a product on sale. At each one, different people look you up and need different things. Find yours. Many teams are in two at once.
 
-- **1. Explain a new idea.** You are starting a project. Collaborators, grant reviewers and people who might join your lab look you up. Link: See stage 1
-- **2. Show the work is active.** The project is running, but your public pages have not changed in a while. Funders and collaborators check whether it is still moving. Link: See stage 2
-- **3. Share a first result.** You have a paper, a preprint or a poster. Other scientists, your tech transfer office and reporters look for what it shows. Link: See stage 3
-- **4. Find a validation partner.** You need another lab, a hospital or a company to test the work. Possible partners look for what you need and who to contact. Link: See stage 4
-- **5. Prepare for investors.** You plan to raise money, or you just pitched. Investors check the science, the team and the next milestone. Link: See stage 5
-- **6. Launch the company.** You have formed a company around the research. Investors, first hires and partners look for the science behind the new name. Link: See stage 6
-- **7. Help buyers find your product.** You sell a product or a service. Buyers and purchasing teams compare options before they contact you. Link: See stage 7
+Diagram: stage-rows
 
 ## Common gaps
 
@@ -82,12 +76,12 @@ Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-ver
 
 H2: One fee. No monthly retainer.
 
-Our Findability Build is $4,995, paid once, for a website of up to 15 pages that Google and AI assistants can read. Many agencies charge for this kind of work every month instead, with published plans starting around $3,000 a month. Early on, every dollar is a research dollar, and your money belongs in the lab.
+Our Findability Build is $5,995, paid once, for a website of up to 15 pages that Google and AI assistants can read. Many agencies charge for this kind of work every month instead, with published plans starting around $3,000 a month. Early on, every dollar is a research dollar, and your money belongs in the lab.
 
 Stat row:
-- **$4,995** our fee for a Findability Build, paid once
+- **$5,995** our fee for a Findability Build, paid once
 - **$0** a month after launch, because there is no retainer
-- **$50** a month for an optional care plan, month to month
+- **$95** a month for an optional care plan, month to month
 
 ### Why it costs less
 
@@ -99,7 +93,7 @@ Before you pay for advertising, make sure your public information is accurate an
 
 | | The usual agency | Isovertic |
 |---|---|---|
-| What you pay | About $3,000 every month | $4,995, once |
+| What you pay | About $3,000 every month | $5,995, once |
 | How you pay | A monthly retainer | One fee |
 | Priced for | Marketing budgets | Research budgets |
 | Who does the work | An account team | Scientists and engineers |
@@ -162,19 +156,19 @@ Closing line: Scientific and technical expertise on one team
 
 ## Pricing
 
-H2: Two website packages, each with a one time fee
+H2: Three website packages, each with a one time fee
 
-| | Findability Build | Full Build |
-|---|---|---|
-| Price | $4,995, one time | $8,995, one time |
-| Payment | In full, or in two payments: half to start, half at launch | Two payments: half to start, half at launch |
-| For | A lab, a new venture, or a team heading into a raise | A product team, a funded company, or a larger site |
-| Pages | Up to 15 | Up to 40 |
-| Proof and purchasing pages | | Included |
-| Searches checked at launch | Included | Included |
-| Searches rechecked at 90 days | | Included |
+| | Research Page | Findability Build | Full Build |
+|---|---|---|---|
+| Price | $1,295, one time | $5,995, one time | $9,995, one time |
+| Payment | In full | In full, or in two payments: half to start, half at launch | Two payments: half to start, half at launch |
+| For | An early researcher who wants the work found | A lab, a new venture, or a team heading into a raise | A product team, a funded company, or a larger site |
+| Pages | One | Up to 15 | Up to 40 |
+| Proof and purchasing pages | | | Included |
+| Searches checked at launch | Included | Included | Included |
+| Searches rechecked at 90 days | | | Included |
 
-Then keep it running with a care plan from $50 a month. No retainer and no long contract.
+Then keep it running with a care plan from $95 a month. No retainer and no long contract.
 
 Button: See pricing
 
@@ -210,13 +204,13 @@ Most of our clients do. The question is whether an investor who starts at your n
 You can, and AI is good at a first draft. It also makes things up, including in the hidden code that tells Google and AI assistants who you are, and nobody notices until a wrong answer comes back. We use the same tools, with more than 30 years of building websites for Google behind them, and nothing goes live until a person has checked it. A diagnostic computer did not replace mechanics. It changed what a good mechanic does.
 
 **Will a free search turn into a big bill?**
-No. The search is free and you owe nothing. If we find gaps worth fixing, you get one fixed price in writing, $4,995 or $8,995, for a scope we agree before anything starts. No retainer, and no list of surprise repairs.
+No. The search is free and you owe nothing. If we find gaps worth fixing, you get one fixed price in writing, $5,995 or $9,995, for a scope we agree before anything starts. No retainer, and no list of surprise repairs.
 
 **We just want our website redone.**
 That is most of what we do. Every build is a new website made to be found in Google and read by AI assistants, not only to look good.
 
 **What does it cost?**
-$4,995 for a Findability Build, or $8,995 in two payments for a Full Build. Both one time, for a scope we agree in writing before anything starts. Then a care plan from $50 a month. No retainer and no long contract.
+$5,995 for a Findability Build, or $9,995 in two payments for a Full Build. Both one time, for a scope we agree in writing before anything starts. Then a care plan from $95 a month. No retainer and no long contract.
 
 **Why is it so much less than an agency?**
 We use AI for the production work, the same way anyone can, and we do not carry an account team that a retainer has to pay for. What you pay for is the part AI cannot do: language our scientists have shaped and a build our engineers stand behind. Early on, the money you save belongs in the lab.
@@ -248,7 +242,7 @@ Research moves through seven stages, from a first idea to a product on sale, and
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Seven stages · From first idea to product · One fee from $4,995
+Trust line: Seven stages · From first idea to product · One fee from $1,295
 
 ## The seven stages
 
@@ -256,27 +250,7 @@ H2: The seven stages, from first idea to product
 
 Most teams move through these in order, and many are in two at once. Pick the one that sounds like this week.
 
-- **1. Explain a new idea.** You are starting a project. Collaborators, grant reviewers and people who might join your lab look you up. Link: See stage 1
-- **2. Show the work is active.** The project is running, but your public pages have not changed in a while. Funders and collaborators check whether it is still moving. Link: See stage 2
-- **3. Share a first result.** You have a paper, a preprint or a poster. Other scientists, your tech transfer office and reporters look for what it shows. Link: See stage 3
-- **4. Find a validation partner.** You need another lab, a hospital or a company to test the work. Possible partners look for what you need and who to contact. Link: See stage 4
-- **5. Prepare for investors.** You plan to raise money, or you just pitched. Investors check the science, the team and the next milestone. Link: See stage 5
-- **6. Launch the company.** You have formed a company around the research. Investors, first hires and partners look for the science behind the new name. Link: See stage 6
-- **7. Help buyers find your product.** You sell a product or a service. Buyers and purchasing teams compare options before they contact you. Link: See stage 7
-
-## Who looks you up
-
-H2: Who looks you up at each stage
-
-| Stage | Who looks you up | What they need to find |
-|---|---|---|
-| 1. Explain a new idea | Collaborators, grant reviewers, future lab members | What you are studying and why it matters |
-| 2. Show the work is active | Funders, collaborators | That the project is moving, who leads it, and a recent date |
-| 3. Share a first result | Other scientists, tech transfer, reporters | What the result shows, its limits, and the publication |
-| 4. Find a validation partner | Labs, hospitals, companies | What you need tested and who to contact |
-| 5. Prepare for investors | Investors, accelerators, pitch judges | The problem, the evidence, the team and the next milestone |
-| 6. Launch the company | Investors, first hires, partners | The science behind the new company name |
-| 7. Help buyers find your product | Buyers, purchasing teams, clinicians | The product, specifications, proof and how to order |
+Diagram: stage-rows
 
 ## Why every stage
 
@@ -311,7 +285,7 @@ Every project starts with a question you cannot stop thinking about. When someon
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
+Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
 
 ## Watch
 
@@ -344,7 +318,7 @@ Our scientists capture the question in your own words, approved by you, and our 
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time, for up to 15 pages. At this stage, that is usually more than enough. The money you do not spend on a retainer stays in the research.
+A Research Page is $1,295, one time: one clear page about the question, linked to your papers and profiles. When you need more, a Findability Build is $5,995 for up to 15 pages. The money you do not spend on a retainer stays in the research.
 
 Button: See pricing
 
@@ -386,7 +360,7 @@ Your research is progressing, but your website may look out of date. To an inves
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
+Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
 
 ## Watch
 
@@ -419,7 +393,7 @@ Our engineers connect the project, the people and a dated update, so anyone can 
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time. A care plan from $50 a month keeps the dates current, so the page never goes stale again.
+A Research Page is $1,295, one time, and a Findability Build is $5,995 for up to 15 pages. A care plan from $95 a month keeps the dates current, so the page never goes stale again.
 
 Button: See pricing
 
@@ -461,7 +435,7 @@ You have a result, and the version going around is a headline. Readers cannot te
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
+Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
 
 ## Watch
 
@@ -494,7 +468,7 @@ Our scientists explain the finding for specialists and for everyone else, with t
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time, for up to 15 pages. The money you do not spend on a retainer stays in the research.
+A Research Page is $1,295, one time, for one clear page about the result. A Findability Build is $5,995 for up to 15 pages. The money you do not spend on a retainer stays in the research.
 
 Button: See pricing
 
@@ -536,7 +510,7 @@ AI may find your paper but not know that you are looking for a partner. A clear 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
+Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
 
 ## Watch
 
@@ -568,7 +542,7 @@ Our scientists make the open question and the ask clear enough to decide on in t
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time. The money you do not spend on a retainer stays in the research.
+A Findability Build is $5,995, one time. The money you do not spend on a retainer stays in the research.
 
 Button: See pricing
 
@@ -610,7 +584,7 @@ They liked the pitch. Now they need to confirm the science, the team and where t
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
+Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
 
 ## Watch
 
@@ -645,7 +619,7 @@ PitchBook, Crunchbase and Dealroom each offer their own route to correct a profi
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year, money that comes straight out of the raise you are working on.
+A Findability Build is $5,995, one time. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year, money that comes straight out of the raise you are working on.
 
 Button: See pricing
 
@@ -690,7 +664,7 @@ AI may know your lab and your papers, but not the company you just formed. Peopl
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
+Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
 
 ## Watch
 
@@ -721,7 +695,7 @@ Our scientists and engineers connect the lab, the evidence and the company, and 
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $4,995, one time. If the company already needs product pages and proof pages, the Full Build is $8,995, in two payments.
+A Findability Build is $5,995, one time. If the company already needs product pages and proof pages, the Full Build is $9,995, in two payments.
 
 Button: See pricing
 
@@ -763,7 +737,7 @@ After a demo, buyers look for specifications, evidence and pricing information. 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · Full Build $8,995 in two payments
+Trust line: Scientists on the words · Engineers on the build · Full Build $9,995 in two payments
 
 ## Watch
 
@@ -795,7 +769,7 @@ Our engineers put the exact product, approved specifications and proof within re
 
 H2: One fee. Your money belongs in the lab.
 
-Product teams usually need the Full Build: $8,995, in two payments, half to start and half at launch, with proof pages, product and purchasing pages, and the searches rechecked at 90 days.
+Product teams usually need the Full Build: $9,995, in two payments, half to start and half at launch, with proof pages, product and purchasing pages, and the searches rechecked at 90 days.
 
 Button: See pricing
 
@@ -821,28 +795,39 @@ Link: Stages
 # PRICING
 
 URL: /pricing
-Title tag: Pricing: One Fee From $4,995, No Retainer | Isovertic
-Meta description: Two prices, both one time: $4,995 for a Findability Build or $8,995 in two payments for a Full Build. Care plans from $50 a month. No retainer.
+Title tag: Pricing: One Fee From $1,295, No Retainer | Isovertic
+Meta description: Three prices, all one time: $1,295 for a Research Page, $5,995 for a Findability Build or $9,995 in two payments for a Full Build. Care plans from $95 a month. No retainer.
 Primary query: life science marketing pricing. Secondary: biotech website cost, life science website price.
 
 ## Hero
 
 Eyebrow: Pricing
 
-H1: Two website packages, each with a one time fee
+H1: Three website packages, each with a one time fee
 
 Subhead:
-Pay once for your website: $4,995 for up to 15 pages, or $8,995 for up to 40. Start with a free search, and pay only if there are gaps worth fixing. Care plans from $50 a month are optional and run month to month, with no retainer and no long contract.
+Pay once: $1,295 for a single research page, $5,995 for a website of up to 15 pages, or $9,995 for up to 40. Start with a free search, and pay only if there are gaps worth fixing. Care plans from $95 a month are optional and run month to month, with no retainer and no long contract.
 
 Primary button: See what AI and Google say about you
 
 Trust line: Scope agreed in writing before anything starts · You approve every public claim
 
-## The two builds
+## The three builds
 
-H2: Findability Build or Full Build
+H2: Research Page, Findability Build or Full Build
 
-### Findability Build, $4,995
+### Research Page, $1,295
+
+One time, paid in full. For an early researcher who has a new idea or a project underway and wants people to find it.
+
+- One page for you, your lab or your project, written and built.
+- Wording shaped for business readers and scientists, with the final wording overseen so it matches what you publish.
+- Linked to your papers, your lab page and your ORCID and other profiles.
+- Structured data, a sitemap and Google Search Console set up, so Google and AI assistants can read it.
+- Your key searches checked at launch, with a dated report.
+- Add pages later at $250 each, or move up to a Findability Build when you are ready.
+
+### Findability Build, $5,995
 
 One time. Pay in full, or in two payments: half to start, half at launch. For a lab, a new venture, or a team heading into a raise.
 
@@ -854,7 +839,7 @@ One time. Pay in full, or in two payments: half to start, half at launch. For a 
 - Clear contact details that work well on a phone.
 - Your key searches checked again at launch, with a dated report.
 
-### Full Build, $8,995
+### Full Build, $9,995
 
 For larger work. Two payments: half to start, half at launch. For a product team, a funded company, or a larger site.
 
@@ -870,12 +855,12 @@ Button: Get my free AI and Google search
 
 H2: One fee. No monthly retainer.
 
-Our price is $4,995 or $8,995, paid once. Many agencies sell this work as a monthly retainer instead, with published plans starting around $3,000 a month, which comes to $36,000 over a year. Your money belongs in the lab.
+Our price is $5,995 or $9,995, paid once. Many agencies sell this work as a monthly retainer instead, with published plans starting around $3,000 a month, which comes to $36,000 over a year. Your money belongs in the lab.
 
 Stat row:
-- **$4,995** our fee for the Findability Build, paid once
+- **$5,995** our fee for the Findability Build, paid once
 - **$3,000** a month, where other agencies' published plans start
-- **$31,005** what you keep in the first year by paying once
+- **$30,005** what you keep in the first year by paying once
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -885,9 +870,9 @@ H2: Monthly website support
 
 | Plan | Price | Includes |
 |---|---|---|
-| Care | $50 a month | Hosting, security updates, backups, uptime monitoring |
-| Care Plus | $150 a month | Everything in Care, small content updates each month, and your key searches rechecked every quarter |
-| Care Pro | $300 a month | Everything in Care Plus, more update time, a monthly search report, and a review whenever you reach a new stage |
+| Care | $95 a month | Hosting, security updates, backups, uptime monitoring |
+| Care Plus | $195 a month | Everything in Care, small content updates each month, and your key searches rechecked every quarter |
+| Care Pro | $395 a month | Everything in Care Plus, more update time, a monthly search report, and a review whenever you reach a new stage |
 
 Every care plan runs month to month.
 
@@ -919,7 +904,7 @@ No. The search is free and you owe nothing. If we find gaps worth fixing, you ge
 Each build is one fee for a scope we agree in writing. Care plans run month to month.
 
 **Which build do I need?**
-Most labs, new ventures and teams heading into a raise need the Findability Build. Product teams and funded companies with more pages, proof and purchasing paths usually need the Full Build. If you are not sure, start with a search and we will tell you.
+An early researcher who wants one clear page about the work needs the Research Page. Most labs, new ventures and teams heading into a raise need the Findability Build. Product teams and funded companies with more pages, proof and purchasing paths usually need the Full Build. If you are not sure, start with a search and we will tell you.
 
 **Why is it so much less than an agency?**
 We use AI for the production work and we do not carry an account team that a retainer has to pay for. You pay for language our scientists have shaped and a build our engineers stand behind.

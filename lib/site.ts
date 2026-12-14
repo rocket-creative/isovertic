@@ -2,7 +2,7 @@ export const site = {
   name: "Isovertic",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://isovertic.com",
   description:
-    "Isovertic gets life science researchers, spinouts and product teams found when investors, collaborators and buyers look them up. Scientists on the words, engineers on the build. One fee from $4,995, not a monthly retainer.",
+    "Isovertic gets life science researchers, spinouts and product teams found when investors, collaborators and buyers look them up. Scientists on the words, engineers on the build. One fee from $1,295, not a monthly retainer.",
   locality: "Long Island, New York",
   // The date the page copy last changed. Used by the sitemap and by each page's structured data.
   copyUpdated: "2026-12-14",

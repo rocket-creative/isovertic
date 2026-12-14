@@ -2,6 +2,9 @@
 // motion graphic cards under the buttons. Cards arrive one after another and stay on screen.
 // Keep the words to labels: the pictures do the explaining.
 
+/** One price in the hero price card: the big number on the left, what it buys in a box on the right. */
+export type PriceRow = { value: string; name: string; info: string };
+
 export type HeroCard =
   /** A search box that types a buyer's question. */
   | { kind: "search"; label: string; query: string }
@@ -10,7 +13,7 @@ export type HeroCard =
   /** Two bars: what the same website cost a year ago against our price today. */
   | { kind: "bars"; label: string; otherLabel: string; otherValue: string; ourLabel: string; ourValue: string }
   /** Our price, stated first and plainly, with what it buys and the one line of comparison under it. */
-  | { kind: "price"; label: string; value: string; unit: string; note: string }
+  | { kind: "price"; label: string; rows: readonly PriceRow[]; note: string }
   /** A task moving through steps, left to right, joined by arrows. */
   | { kind: "flow"; label: string; steps: readonly string[] }
   /** Four drawn icons, one word each. Takes two columns. */
@@ -28,8 +31,14 @@ const search: HeroCard = { kind: "search", label: "Your buyer asks", query: "Whe
 const answer: HeroCard = { kind: "answer", label: "Example AI answer", you: "Your company" };
 // George, 2026-12-14: a bar chart led with someone else's price, so at a glance it read as if we charged $30,000 or more.
 // The hero now states our price first; the comparison with monthly retainers lives in the pricing sections.
-const price: HeroCard = { kind: "price", label: "What it costs", value: "$4,995", unit: "paid once, for a website of up to 15 pages", note: "No monthly retainer. Care plans from $50 a month are optional." };
+const R: PriceRow = { value: "$1,295", name: "Research Page", info: "One page for an early researcher. Paid once." };
+const F: PriceRow = { value: "$5,995", name: "Findability Build", info: "A website of up to 15 pages. Paid once, or in two payments." };
+const B: PriceRow = { value: "$9,995", name: "Full Build", info: "Up to 40 pages, with product and evidence pages. Two payments." };
+const NOTE = "No monthly retainer. Care plans from $95 a month are optional.";
+const price: HeroCard = { kind: "price", label: "What it costs", rows: [R, F, B], note: NOTE };
 const bars = price;
+// Early research stages (1 to 3) and the home page lead with the Research Page, the lowest price.
+const starter: HeroCard = { kind: "price", label: "What it costs", rows: [R, F], note: NOTE };
 const steps: HeroCard = { kind: "steps", label: "What we do", words: ["Write", "Design", "Build", "Secure"] };
 
 const asks = (query: string): HeroDesign => ({ cards: [{ kind: "search", label: "Your buyer asks", query }, answer, bars] });
@@ -38,7 +47,7 @@ const asks = (query: string): HeroDesign => ({ cards: [{ kind: "search", label: 
 const lookup = (query: string): HeroCard => ({ kind: "search", label: "Someone looks you up", query });
 const retainer = price;
 // Product teams are pointed at the Full Build, so their page shows that price.
-const retainerFull: HeroCard = { kind: "price", label: "What it costs", value: "$8,995", unit: "paid in two payments, for a website of up to 40 pages", note: "No monthly retainer. Care plans from $50 a month are optional." };
+const retainerFull: HeroCard = { kind: "price", label: "What it costs", rows: [F, B], note: NOTE };
 
 export const heroDesigns: Record<string, HeroDesign> = {
   "/life-science-ai-automation": {
@@ -57,12 +66,12 @@ export const heroDesigns: Record<string, HeroDesign> = {
   // The new site (2026-12-06). No "answer" card here: we never show or promise an AI recommending anyone.
   "/": {
     headline: ["AI can write the page. AI can design the page.", "We get you found."],
-    cards: [lookup("your name + your lab"), retainer],
+    cards: [lookup("your name + your lab"), price],
   },
-  "/stages": { cards: [lookup("your name + your lab"), retainer] },
-  "/stages/the-question": { cards: [lookup("your name + your institution"), retainer] },
-  "/stages/work-underway": { cards: [lookup("your project + your lab"), retainer] },
-  "/stages/the-first-finding": { cards: [lookup("your finding, in plain words"), retainer] },
+  "/stages": { cards: [lookup("your name + your lab"), starter] },
+  "/stages/the-question": { cards: [lookup("your name + your institution"), starter] },
+  "/stages/work-underway": { cards: [lookup("your project + your lab"), starter] },
+  "/stages/the-first-finding": { cards: [lookup("your finding, in plain words"), starter] },
   "/stages/outside-validation": { cards: [lookup("your method + collaboration"), retainer] },
   "/stages/funding": { cards: [lookup("your name + your technology"), retainer] },
   "/stages/becoming-a-company": { cards: [lookup("your lab name"), retainer] },
@@ -91,6 +100,6 @@ export const heroDesigns: Record<string, HeroDesign> = {
   "/life-science-website-design": { cards: [lookup("your company name"), retainer] },
   "/life-science-marketing-agency": { cards: [lookup("your company name"), retainer] },
   "/pricing": {
-    cards: [{ kind: "price", label: "What it costs", value: "From $4,995", unit: "paid once: $4,995 for up to 15 pages, or $8,995 for up to 40", note: "No monthly retainer. Care plans from $50 a month are optional." }],
+    cards: [price],
   },
 };

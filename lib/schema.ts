@@ -3,8 +3,8 @@ import { people, type Person } from "@/content/people";
 
 const orgId = `${site.url}/#org`;
 const personId = `${site.url}/#george`;
-// The date the current prices took effect ($4,995 and $8,995 one time, care plans from $50 a month).
-const PRICE_CURRENT = "2026-12-06";
+// The date the current prices took effect ($1,295, $5,995 and $9,995 one time, care plans from $95 a month; George, 2026-12-14).
+const PRICE_CURRENT = "2026-12-14";
 
 function imageLd(which: "og" | "logo") {
   const img = site.images[which];
@@ -217,7 +217,7 @@ export function agencyLd(a: { description: string; knowsAbout: readonly string[]
     employee: people.filter((p) => p.slug === "george-stoff" || p.slug === "kristen-coughlin").map((p) => personRef(p.slug)),
     knowsAbout: a.knowsAbout,
     areaServed: { "@type": "Country", name: "United States" },
-    priceRange: "$4,995 or $8,995, one time. Care plans from $50 a month.",
+    priceRange: "$1,295, $5,995 or $9,995, one time. Care plans from $95 a month.",
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Published prices",
