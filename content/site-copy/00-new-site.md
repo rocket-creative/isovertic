@@ -167,6 +167,7 @@ H2: Two website packages, each with a one time fee
 | For | A lab, a new venture, or a team heading into a raise | A product team, a funded company, or a larger site |
 | Pages | Up to 15 | Up to 40 |
 | Proof and purchasing pages | | Included |
+| Searches checked at launch | Included | Included |
 | Searches rechecked at 90 days | | Included |
 
 Then keep it running with a care plan from $50 a month. No retainer and no long contract.
@@ -211,7 +212,7 @@ We use AI for the production work, the same way anyone can, and we do not carry 
 
 H2: See what AI says before an investor, partner or buyer asks
 
-Send us a name, a lab, a project or a product. We will check what AI and Google say about you and send you the results, free. If there are gaps worth fixing, you get a fixed price in writing.
+Send us a name, a lab, a project or a product. We will check what AI and Google say about you by hand and send you the results within 24 hours, free. If there are gaps worth fixing, you get a fixed price in writing.
 
 Button: Get my free AI and Google search
 
@@ -845,6 +846,7 @@ One time. Pay in full, or in two payments: half to start, half at launch. For a 
 - A check of your PitchBook and Crunchbase profiles, with corrections prepared where those sites allow them.
 - Structured data, a sitemap and Google Search Console set up.
 - Clear contact details that work well on a phone.
+- Your key searches checked again at launch, with a dated report.
 
 ### Full Build, $8,995
 
@@ -1013,7 +1015,7 @@ Eyebrow: Contact
 H1: See what AI and Google say about your work
 
 Subhead:
-Send us a name, a lab, a project or a product. We check what AI and Google say about you and send you the results, free. Please send public information only, and leave out unpublished data and unfiled inventions. Our team reads every request. We will not call unless you ask us to.
+Send us a name, a lab, a project or a product. We check what AI and Google say about you by hand and send you the results within 24 hours, free. Please send public information only, and leave out unpublished data and unfiled inventions. Our team reads every request. We will not call unless you ask us to.
 
 ## The form
 
@@ -1038,7 +1040,7 @@ Under the button: We use this to run your search and to reply to you. We do not 
 
 H2: What happens next
 
-- **Free search:** we check what AI and Google say about you, the way an investor, a partner or a buyer would, and send you a dated record of what came back and what is missing.
+- **Free search:** we check what AI and Google say about you, the way an investor, a partner or a buyer would, and send you a dated record of what came back and what is missing, within 24 hours. A person runs every search by hand.
 - **A price:** you get a fixed price in writing for the Findability Build or the Full Build, with anything outside the scope noted.
 - **Other questions:** our team will reply by email.
 
