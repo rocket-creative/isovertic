@@ -1,4 +1,4 @@
-# The new site, December 2026: home, stages, pricing, team, contact
+| | | | | | | | | | | | | | | | | | | | | # The new site, December 2026: home, stages, pricing, team, contact
 
 [Written December 6, 2026 from the campaign "Your money belongs in the lab". Source notes: Isovertic Website Rewrite/planning/campaign-money-belongs-in-the-lab-2026-12-06.md and homepage-copy-draft-2026-12-06.md. No hyphens or dashes anywhere in copy. Kristen and her team shape the language and oversee final wording; never write that anyone here checks or validates a client's science.]
 
@@ -11,17 +11,37 @@ Primary query: get found by investors life science. Secondary: life science rese
 
 ## Hero
 
-Eyebrow: For life science researchers, spinouts and product teams
+Eyebrow: For life science and healthtech teams, from first pitch to product sales
 
 H1: AI can write the page. AI can design the page. We get you found.
 
 Subhead:
-When an investor, a collaborator or a buyer looks you up, we make sure they find your work, understand it, and reach the right person. For one fee, not a monthly retainer, so more of your money stays in the lab.
+We build websites for life science and healthtech teams, so investors, partners and buyers who look you up in Google or an AI assistant find your work, understand it and reach the right person. One fee from $4,995, paid once. No monthly retainer.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $4,995 · No retainer
+Trust line: Scientists on the words · Engineers on the build · One fee from $4,995 · No monthly retainer
+
+## Who needs to find you
+
+H2: Who needs to find you next?
+
+- **Investors.** You are preparing to raise. Help investors connect the science, the team and the next milestone. Link: Prepare for investors
+- **Partners and your next round.** You need a partner, or you have raised and need to show what changed. Show what you have proved and what you need next. Link: Find a validation partner
+- **Buyers.** You have something to sell. Help buyers find the right product, the proof and a way to order. Link: Help buyers find your product
+
+Link: Still building the evidence? Start here
+
+## Common gaps
+
+H2: What AI and Google often get wrong
+
+- AI knows the paper but not the venture.
+- Old funding news reads as if it were current.
+- The company is named, but not the product.
+- The lab name and the company name do not connect.
+- There is no current milestone and no one to contact.
 
 ## What you get
 
@@ -34,13 +54,13 @@ H2: What investors, partners and buyers need to find
 
 ## The moment
 
-H2: Someone just looked you up
+H2: They heard about you. Now they look you up.
 
 It starts somewhere you do not control. An investor is scanning PitchBook or Crunchbase. An AI assistant answers a question and names your field. A possible collaborator reads a preprint. A clinician sees a demo from your rep and has to explain it to procurement.
 
-Then every one of them does the same thing next. They open a second tab and search your name, your lab, your project or your company, and if they are serious they open PubMed. What they find in the next ninety seconds decides whether there is a conversation.
+Then every one of them does the same thing next. They search your name, your lab, your project or your company in Google, or ask an AI assistant, and if they are serious they open PubMed. What they find decides whether they contact you.
 
-"Before they contact you, people check Google, AI assistants, your website and your papers. We help make that information clear and consistent."
+Before they contact you, people check Google, AI assistants, your website and your papers. We help make that information clear and consistent.
 
 They are asking three questions, in this order:
 
@@ -50,20 +70,20 @@ They are asking three questions, in this order:
 
 ## Watch
 
-H2: One stage, in under forty seconds
+H2: Watch: what investors find when they look you up (under 40 seconds)
 
-Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-vertical.mp4 | Stage 05, funding: what an investor finds when they look you up today, and what we fix.
+Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-vertical.mp4 | What an investor finds when they look you up today, and what we fix.
 
 ## The money
 
-H2: Your money belongs in the lab
+H2: One fee. No monthly retainer.
 
-Early on, every dollar is a research dollar. The agency model was built for companies with marketing budgets: a monthly retainer, an account manager, a report every month. A lab, a spinout or a team heading into a raise has a research budget, and every month of retainer comes out of it.
+Our Findability Build is $4,995, paid once, for a website of up to 15 pages that Google and AI assistants can read. Many agencies charge for this kind of work every month instead, with published plans starting around $3,000 a month. Early on, every dollar is a research dollar, and your money belongs in the lab.
 
 Stat row:
-- **$36,000** a year for another agency's monthly retainer, at published rates of about $3,000 a month
-- **$4,995** once, for our Findability Build
-- **$31,005** back in the lab
+- **$4,995** our fee for a Findability Build, paid once
+- **$0** a month after launch, because there is no retainer
+- **$50** a month for an optional care plan, month to month
 
 ### Why it costs less
 
@@ -75,6 +95,7 @@ Before you pay for advertising, make sure your public information is accurate an
 
 | | The usual agency | Isovertic |
 |---|---|---|
+| What you pay | About $3,000 every month | $4,995, once |
 | How you pay | A monthly retainer | One fee |
 | Priced for | Marketing budgets | Research budgets |
 | Who does the work | An account team | Scientists and engineers |
@@ -82,29 +103,15 @@ Before you pay for advertising, make sure your public information is accurate an
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
-## The stages
-
-H2: Find the stage you are at
-
-Every stage, from the question to the sale. Seven stages, one team. Agencies sell you the stage you are standing in. We stay for the next one.
-
-- **01. The question.** You have a question you cannot stop thinking about, and almost nobody knows yet. Link: The question
-- **02. Work underway.** The project is moving and nothing public has changed in a year. Link: Work underway
-- **03. The first finding.** You have a result, and the version going around is the headline. Link: The first finding
-- **04. Outside validation.** The next step needs a partner you do not have yet. Link: Outside validation
-- **05. Funding.** There is promising data and a raise ahead, and investors have to find you first. Link: Funding
-- **06. Becoming a company.** There is a new company name that almost nobody has heard. Link: Becoming a company
-- **07. Selling a real product.** The rep gave a good demo and left the room. Link: Selling a real product
-
 ## Proof
 
-H2: A site we rebuilt, recorded in November 2026
+H2: A site we rebuilt: ingenious targeting laboratory
 
 "We have worked with several independent marketers and digital marketing firms over the years, with mixed results. Working with George Stoff and the Isovertic team was a meaningful change. They were responsive, easy to work with, and substantially improved our online visibility and the volume of qualified inbound leads."
 
 Paul Sheiffele, President, ingenious targeting laboratory
 
-In searches we recorded in November 2026, ingenious targeting laboratory was the first free result on Google for CTLA4 humanized mouse models, right under the ads. When we asked Google's AI where to buy an IL6 conditional knockout mouse, it listed ingenious first among commercial suppliers. ingenious paid for no ads on these searches. Results like these change over time, which is why we record the date and check again.
+On December 7, 2026 we ran 62 searches a buyer of ingenious targeting laboratory might type. ingenious appeared in Google's AI answers for 33 of them, was on page one for 35, and was the first free result for 13. Results like these change over time, which is why we record the date and check again, and why the case study shows the misses too.
 
 Image: /images/proof/genetargeting-home.jpg | The ingenious targeting laboratory home page at genetargeting.com, recorded November 2026.
 Image: /images/proof/il6-knockout-google-ai-listed-first.jpg | Google AI Mode answering where to buy an IL6 conditional knockout mouse, recorded November 2026. ingenious targeting laboratory is listed first under commercial suppliers.
@@ -137,7 +144,7 @@ Kristen Coughlin leads our team of scientists. George Stoff leads our team of en
 
 ### Kristen Coughlin and our scientists
 
-Scientific review and translational research sales. Kristen and her team shape the language so a business reader and another scientist both understand it, and oversee the final wording so it matches what you publish.
+Molecular biology and translational research sales. Kristen and her team shape the language so a business reader and another scientist both understand it, and oversee the final wording so it matches what you publish.
 
 Link: Meet the team
 
@@ -202,11 +209,11 @@ We use AI for the production work, the same way anyone can, and we do not carry 
 
 ## Call to action
 
-H2: See what people find about your work
+H2: See what AI says before an investor, partner or buyer asks
 
-Send us a name, a lab, a project or a product. We will check what AI and Google say about you and send you the results. Your money belongs in the lab.
+Send us a name, a lab, a project or a product. We will check what AI and Google say about you and send you the results, free. If there are gaps worth fixing, you get a fixed price in writing.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 # STAGES
 
@@ -219,78 +226,91 @@ Primary query: life science startup stages. Secondary: biotech spinout stages, r
 
 Eyebrow: Stages
 
-H1: Find the stage you are at
+H1: Who needs to find you next?
 
 Subhead:
-What people check about your work changes as the work moves. First they check the science. Then the team and the ask. Then the product. Pick the stage that sounds like this week.
+Investors, partners and buyers each look for something different. See what AI and Google need to get right for yours. Choose who you want to reach, and we will show you the gaps that could get in the way.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Seven stages · One team · One fee from $4,995
+Trust line: Investors · Partners · Buyers · One fee from $4,995
 
-## Act one
+## Investors
 
-H2: Act one. People are checking the science.
+H2: Investors need to find you
 
-- **01. The question.** You have a question you cannot stop thinking about, and almost nobody knows yet. Link: The question
-- **02. Work underway.** The project is moving and nothing public has changed in a year. Link: Work underway
-- **03. The first finding.** You have a result, and the version going around is the headline. Link: The first finding
+Help them understand the science, the team and what the funding will make possible.
 
-## Act two
+- **Prepare for investors.** You have promising data and plan to raise. Make sure AI and Google can explain the problem, the evidence and your next milestone. Link: Prepare for investors
+- **Launch the company.** Your company is new, but the science is not. Connect the two so people can see the research behind the name. Link: Launch the company
 
-H2: Act two. People are checking the team and the ask.
+## Partners
 
-- **04. Outside validation.** The next step needs a lab, a hospital or an industry partner you do not have yet. Link: Outside validation
-- **05. Funding.** There is promising data and a raise ahead, and the people who could write a check have to find you first. Link: Funding
-- **06. Becoming a company.** There is a new entity, advisors, maybe filings, and a name nobody has heard yet. Link: Becoming a company
+H2: Partners or your next investors need to find you
 
-## Act three
+Show what you have proved, what has changed and what you need next.
 
-H2: Act three. A buyer is checking the product.
+- **Find a validation partner.** You need a lab, hospital or industry partner. Make it clear what you want to test and who should contact you. Link: Find a validation partner
 
-- **07. Selling a real product.** The rep gave a good demo and left the room. Now the buyer has to find the exact product and take it to procurement. Link: Selling a real product
+## Buyers
+
+H2: Buyers need to find you
+
+Help them find the right product, check the proof and contact your team.
+
+- **Help buyers find your product.** Buyers compare options before they contact you. Make your products, specifications and proof easy for them, and for AI, to find. Link: Help buyers find your product
+
+## Still building the evidence
+
+H2: Still building the evidence?
+
+Start with a clear, accurate public record of your research.
+
+- **Explain a new idea.** Your research is just starting. Explain what you are studying and why it matters. Link: Explain a new idea
+- **Show the work is active.** Your project is moving, but your public pages look out of date. Show what is underway and who is leading it. Link: Show the work is active
+- **Share a first result.** You have an early result. Explain what it shows, what it does not show yet and where to read the evidence. Link: Share a first result
 
 ## Why every stage
 
-H2: We stay for the next one
+H2: Support as you grow
 
-Agencies sell you the stage you are standing in. A research team moves. Each move changes what people check, and breaks something that used to work: the lab page that did not mention the company, the old financing news that reads as current, the product page that only the rep can find. Being the same team across that whole path is worth more than being the biggest firm at one point on it.
+What people need to know about you changes as you raise money, find partners and start selling. We can update your public information at each step, so AI and Google have current facts to work from.
 
 ## Call to action
 
-H2: Your money belongs in the lab
+H2: See what AI and Google say about you
 
-Tell us your stage and send us a name. We will check what AI and Google say about you and send you the results.
+Send us your name, lab, company or product. We will show you what AI and Google say now, free.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 # THE QUESTION
 
 URL: /stages/the-question
 Title tag: Early Research Stage: Tell Why the Work Matters | Isovertic
-Meta description: Stage 01. When someone looks up a researcher with a new idea, they find a title and an email. We put the question in your words and connect it to your lab.
+Meta description: When someone looks up a researcher with a new idea, they find a title and an email. We put the question in your words and connect it to your lab.
 Primary query: share early stage research. Secondary: researcher profile, lab website, research story.
 
 ## Hero
 
-Eyebrow: Stage 01 of 07 · Act one
+Eyebrow: Explain a new idea
 
 H1: Help people understand your new research idea
 
 Subhead:
 Every project starts with a question you cannot stop thinking about. When someone looks you up today, they find a title and an email address. Not why you started.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
 ## Watch
 
-H2: Stage 01 in under forty seconds
+H2: Watch: what people find when they look up a researcher with a new idea (under 40 seconds)
 
-Video: /video/stages/isovertic-stage-01.mp4 /video/stages/isovertic-stage-01-vertical.mp4 | Stage 01, the question: what someone finds when they look up a researcher with a new idea, and what we fix.
+Video: /video/stages/isovertic-stage-01.mp4 /video/stages/isovertic-stage-01-vertical.mp4 | What someone finds when they look up a researcher with a new idea, and what we fix.
 
 ## What people often find today
 
@@ -333,39 +353,39 @@ No. A hypothesis stays a hypothesis. You approve every word before it goes publi
 
 ## Call to action
 
-H2: See what people find about your work
+H2: See what AI and Google say about you
 
 Send us your name and your lab. We will check what AI and Google say about you and send you the results.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Work underway
 
 # WORK UNDERWAY
 
 URL: /stages/work-underway
 Title tag: Research Underway: Show the Work Is Active | Isovertic
-Meta description: Stage 02. To an investor, an old project page reads like the work stopped. We connect the project, the people and a dated update, so anyone can see it is active.
+Meta description: To an investor, an old project page reads like the work stopped. We connect the project, the people and a dated update, so anyone can see it is active.
 Primary query: show research progress online. Secondary: lab project page, research update, active research.
 
 ## Hero
 
-Eyebrow: Stage 02 of 07 · Act one
+Eyebrow: Show the work is active
 
 H1: Show that your research is active
 
 Subhead:
 Your research is progressing, but your website may look out of date. To an investor, an old page reads like the work stopped.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
 ## Watch
 
-H2: Stage 02 in under forty seconds
+H2: Watch: what people find when they look up an active project (under 40 seconds)
 
-Video: /video/stages/isovertic-stage-02.mp4 /video/stages/isovertic-stage-02-vertical.mp4 | Stage 02, work underway: what someone finds when they look up an active project, and what we fix.
+Video: /video/stages/isovertic-stage-02.mp4 /video/stages/isovertic-stage-02-vertical.mp4 | What someone finds when they look up an active project, and what we fix.
 
 ## What people often find today
 
@@ -408,39 +428,39 @@ Often enough that the date stays recent. A care plan covers small updates each m
 
 ## Call to action
 
-H2: See what people find about your work
+H2: See what AI and Google say about you
 
 Send us the project name and your lab. We will check what AI and Google say about you and send you the results.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: The first finding
 
 # THE FIRST FINDING
 
 URL: /stages/the-first-finding
 Title tag: First Research Finding: Explain It Accurately | Isovertic
-Meta description: Stage 03. The version of your result going around is a headline. We explain it for specialists and everyone else, with the source and limits beside it.
+Meta description: The version of your result going around is a headline. We explain it for specialists and everyone else, with the source and limits beside it.
 Primary query: explain research findings. Secondary: communicate research results, research summary, publication summary.
 
 ## Hero
 
-Eyebrow: Stage 03 of 07 · Act one
+Eyebrow: Share a first result
 
 H1: Help people understand your first result
 
 Subhead:
 You have a result, and the version going around is a headline. Readers cannot tell what is preliminary and what has been shown.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
 ## Watch
 
-H2: Stage 03 in under forty seconds
+H2: Watch: what people find when they look up a new result (under 40 seconds)
 
-Video: /video/stages/isovertic-stage-03.mp4 /video/stages/isovertic-stage-03-vertical.mp4 | Stage 03, the first finding: what someone finds when they look up a new result, and what we fix.
+Video: /video/stages/isovertic-stage-03.mp4 /video/stages/isovertic-stage-03-vertical.mp4 | What someone finds when they look up a new result, and what we fix.
 
 ## What people often find today
 
@@ -483,39 +503,39 @@ We write the pages people land on when they look you up. Press releases stay wit
 
 ## Call to action
 
-H2: See what people find about your work
+H2: See what AI and Google say about you
 
 Send us the finding and the paper. We will check what AI and Google say about you and send you the results.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Outside validation
 
 # OUTSIDE VALIDATION
 
 URL: /stages/outside-validation
 Title tag: Find a Research Partner to Validate Your Work | Isovertic
-Meta description: Stage 04. A lab that could help finds your paper but not what you are trying to prove. We make the open question and the ask clear in thirty seconds.
+Meta description: A lab that could help finds your paper but not what you are trying to prove. We make the open question and the ask clear in thirty seconds.
 Primary query: find research collaborators. Secondary: research partnership, validation partner, industry collaboration.
 
 ## Hero
 
-Eyebrow: Stage 04 of 07 · Act two
+Eyebrow: Find a validation partner
 
 H1: Help the right validation partner find you
 
 Subhead:
-The next step needs a partner you do not have yet. A lab that could help finds your paper, but not what you are trying to prove.
+AI may find your paper but not know that you are looking for a partner. A clear validation plan also helps an investor understand your next milestone.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
 ## Watch
 
-H2: Stage 04 in under forty seconds
+H2: Watch: what a possible partner finds when they look you up (under 40 seconds)
 
-Video: /video/stages/isovertic-stage-04.mp4 /video/stages/isovertic-stage-04-vertical.mp4 | Stage 04, outside validation: what a possible partner finds when they look you up, and what we fix.
+Video: /video/stages/isovertic-stage-04.mp4 /video/stages/isovertic-stage-04-vertical.mp4 | What a possible partner finds when they look you up, and what we fix.
 
 ## What people often find today
 
@@ -557,39 +577,39 @@ Then the public page says what kind of collaboration you welcome and who to cont
 
 ## Call to action
 
-H2: See what people find about your work
+H2: See what AI and Google say about you
 
 Send us your lab and the paper. We will look it up the way a possible partner would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Funding
 
 # FUNDING
 
 URL: /stages/funding
 Title tag: Funding Stage: Help Investors Find You | Isovertic
-Meta description: Stage 05. An investor hears about your work, then searches you in a second tab. We connect the lab to the venture, with a dated status and a route to a person.
+Meta description: An investor hears about your work, then searches you in a second tab. We connect the lab to the venture, with a dated status and a route to a person.
 Primary query: help investors find my startup. Secondary: biotech startup investors, angel investors life science, investor ready website.
 
 ## Hero
 
-Eyebrow: Stage 05 of 07 · Act two
+Eyebrow: Prepare for investors
 
-H1: Will an investor understand where you stand?
+H1: When an investor asks AI about you, what comes back?
 
 Subhead:
-An investor hears about your work, or sees it in a funding database. Then they open a second tab, and find a profile nobody at your company wrote.
+They liked the pitch. Now they need to confirm the science, the team and where the venture stands, and they may find an outdated profile that your team did not write.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
 ## Watch
 
-H2: Stage 05 in under forty seconds
+H2: Watch: what investors find when they look you up (under 40 seconds)
 
-Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-vertical.mp4 | Stage 05, funding: what an investor finds when they look you up today, and what we fix.
+Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-vertical.mp4 | What an investor finds when they look you up today, and what we fix.
 
 ## What people often find today
 
@@ -641,35 +661,35 @@ H2: See what an investor finds about you
 
 Send us your company name. We will look it up the way an investor would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Becoming a company
 
 # BECOMING A COMPANY
 
 URL: /stages/becoming-a-company
 Title tag: Spinout Stage: Connect Your Lab and Company | Isovertic
-Meta description: Stage 06. People who know the lab cannot find the company. People who find the company cannot see the science. We connect the lab, the evidence and the company.
+Meta description: People who know the lab cannot find the company. People who find the company cannot see the science. We connect the lab, the evidence and the company.
 Primary query: university spinout website. Secondary: spinout company, lab to company, startup from university research.
 
 ## Hero
 
-Eyebrow: Stage 06 of 07 · Act two
+Eyebrow: Launch the company
 
 H1: Can people connect your science to your new company?
 
 Subhead:
-The work has a new company name that almost nobody has heard. People who know the lab cannot find the company. People who find the company cannot see the science.
+AI may know your lab and your papers, but not the company you just formed. People who know the lab cannot find the company. People who find the company cannot see the science.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995
 
 ## Watch
 
-H2: Stage 06 in under forty seconds
+H2: Watch: what people find when the lab and the company have different names (under 40 seconds)
 
-Video: /video/stages/isovertic-stage-06.mp4 /video/stages/isovertic-stage-06-vertical.mp4 | Stage 06, becoming a company: what someone finds when the lab and the company carry different names, and what we fix.
+Video: /video/stages/isovertic-stage-06.mp4 /video/stages/isovertic-stage-06-vertical.mp4 | What someone finds when the lab and the company carry different names, and what we fix.
 
 ## What people often find today
 
@@ -710,39 +730,39 @@ We state them exactly as filed and approved, and nothing stronger.
 
 ## Call to action
 
-H2: See what people find about your work
+H2: See what AI and Google say about you
 
 Send us the lab name and the company name. We will look up both and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Selling a real product
 
 # SELLING A REAL PRODUCT
 
 URL: /stages/selling-a-real-product
 Title tag: Selling a Life Science Product Online | Isovertic
-Meta description: Stage 07. The clinician searches your product name and finds a category page. We put the product, specifications and proof in front of the buying team.
+Meta description: The clinician searches your product name and finds a category page. We put the product, specifications and proof in front of the buying team.
 Primary query: medical device product page. Secondary: life science product website, sales enablement website, procurement information.
 
 ## Hero
 
-Eyebrow: Stage 07 of 07 · Act three
+Eyebrow: Help buyers find your product
 
-H1: What does the buyer find after the rep leaves?
+H1: When a buyer asks AI about your product, what comes back?
 
 Subhead:
 After a demo, buyers look for specifications, evidence and pricing information. The clinician searches the product name and finds a category page instead of your product.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · Full Build $8,995 in two payments
 
 ## Watch
 
-H2: Stage 07 in under forty seconds
+H2: Watch: what a buyer finds after the demo (under 40 seconds)
 
-Video: /video/stages/isovertic-stage-07.mp4 /video/stages/isovertic-stage-07-vertical.mp4 | Stage 07, selling a real product: what a buyer finds after the demo, and what we fix.
+Video: /video/stages/isovertic-stage-07.mp4 /video/stages/isovertic-stage-07-vertical.mp4 | What a buyer finds after the demo, and what we fix.
 
 ## What people often find today
 
@@ -788,7 +808,7 @@ H2: See what a buyer finds about your product
 
 Send us the product name. We will look it up the way a clinician and a buyer would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Stages
 
 # PRICING
@@ -805,9 +825,9 @@ Eyebrow: Pricing
 H1: Two website packages, each with a one time fee
 
 Subhead:
-Pick by the size of the job. Monthly website support with a care plan from $50 a month. No retainer and no long contract.
+Pay once for your website: $4,995 for up to 15 pages, or $8,995 for up to 40. Start with a free search, and pay only if there are gaps worth fixing. Care plans from $50 a month are optional and run month to month, with no retainer and no long contract.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 
 Trust line: Scope agreed in writing before anything starts · You approve every public claim
 
@@ -836,18 +856,18 @@ For larger work. Two payments: half to start, half at launch. For a product team
 - Product pages with specifications and ways to request a demo, get a quote or order.
 - A recheck of the same searches at 90 days, with a dated before and after report.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ## One fee, not a retainer
 
-H2: Your money belongs in the lab
+H2: One fee. No monthly retainer.
 
-Other agencies sell this as a monthly retainer, with published plans starting around $3,000 a month. That is $36,000 a year, paid to them. Ours is $4,995 or $8,995, once.
+Our price is $4,995 or $8,995, paid once. Many agencies sell this work as a monthly retainer instead, with published plans starting around $3,000 a month, which comes to $36,000 over a year. Your money belongs in the lab.
 
 Stat row:
-- **$36,000** a year for another agency's retainer at about $3,000 a month
-- **$4,995** once, for the Findability Build
-- **$31,005** back in the lab
+- **$4,995** our fee for the Findability Build, paid once
+- **$3,000** a month, where other agencies' published plans start
+- **$31,005** what you keep in the first year by paying once
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -895,11 +915,11 @@ We use AI for the production work and we do not carry an account team that a ret
 
 ## Call to action
 
-H2: Start with a search
+H2: Start with a free search
 
 Send us a name, a lab, a project or a product. We will check what AI and Google say about you and send you the results, before you pay anything.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 # ABOUT
 
@@ -919,7 +939,7 @@ H1: Scientists on the words. Engineers on the build.
 Subhead:
 Isovertic is new, and we say so. Kristen Coughlin leads our team of scientists. George Stoff leads our team of engineers. They lead every engagement themselves, and you talk to them, not to an account manager.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The scientists
@@ -973,16 +993,16 @@ Button: See pricing
 
 ## Call to action
 
-H2: See what people find about your work
+H2: See what AI and Google say about you
 
 Send us a name, a lab, a project or a product. We will check what AI and Google say about you and send you the results.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 # CONTACT
 
 URL: /contact
-Title tag: Start With a Search | Isovertic
+Title tag: Free Search: What AI and Google Say About You | Isovertic
 Meta description: Send us a name, a lab, a project or a product. We look it up the way an investor, a collaborator or a buyer would and show you what came back.
 Primary query: Isovertic contact.
 
@@ -990,30 +1010,27 @@ Primary query: Isovertic contact.
 
 Eyebrow: Contact
 
-H1: Start with a search
+H1: See what AI and Google say about your work
 
 Subhead:
-Send us a name, a lab, a project or a product. We check what AI and Google say about you and send you the results. Our team reads every request. We will not call unless you ask us to.
-
-Link: Run the free search now
+Send us a name, a lab, a project or a product. We check what AI and Google say about you and send you the results, free. Please send public information only, and leave out unpublished data and unfiled inventions. Our team reads every request. We will not call unless you ask us to.
 
 ## The form
 
 Choice (required, one of):
-- A free search: show me what people find about my work
+- A free search: show me what AI and Google say, and what is missing
 - A price for a Findability Build or a Full Build
 - Something else
 
 Fields:
 - Your name
 - Work email
-- Company or lab website (optional)
+- Lab or company website (optional, if you have one)
 - What should we search for? Enter a person, lab, company or product.
-- Which stage are you at? (optional)
 - Who needs to find you? (optional)
 - Anything else we should know (optional)
 
-Button: Send it
+Button: Request my free search
 
 Under the button: We use this to run your search and to reply to you. We do not add you to a list. This form is for people who want our help. We do not answer sales offers sent through it.
 
@@ -1021,7 +1038,7 @@ Under the button: We use this to run your search and to reply to you. We do not 
 
 H2: What happens next
 
-- **Free search:** we look you up the way an investor, a collaborator and a buyer would, and send you what came back, dated. You can also run it yourself and read the report the moment it finishes. Link: Run the free search now
+- **Free search:** we check what AI and Google say about you, the way an investor, a partner or a buyer would, and send you a dated record of what came back and what is missing.
 - **A price:** you get a fixed price in writing for the Findability Build or the Full Build, with anything outside the scope noted.
 - **Other questions:** our team will reply by email.
 

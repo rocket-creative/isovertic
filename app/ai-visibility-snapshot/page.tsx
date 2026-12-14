@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   title: { absolute: c.title },
   description: c.description,
   alternates: { canonical: c.path },
+  ...(c.listed ? {} : { robots: { index: false, follow: false } }),
   openGraph: { title: c.title.split(" | ")[0], description: c.description, url: c.path, type: "website" },
 };
 export const dynamic = "force-dynamic";

@@ -270,7 +270,7 @@ const LONG_ISLAND = { "@type": "AdministrativeArea", name: "Long Island, New Yor
 function crumbs(path: string, h1: string) {
   const label = new Map<string, string>();
   for (const c of footerCols) for (const [l, href] of c.items) label.set(href, l.replace(/^\d\d\s+/, ""));
-  label.set("/stages", "Stages");
+  label.set("/stages", "Who needs to find you");
   label.set("/guides", "Guides");
   const out = [{ name: "Home", path: "/" }];
   const hub = path.match(/^\/(stages|guides)\//)?.[1];

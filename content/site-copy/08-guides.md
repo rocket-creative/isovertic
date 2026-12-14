@@ -18,7 +18,7 @@ H1: Guides to getting found by investors, partners and buyers
 Subhead:
 Scientists starting companies, physicians with a device idea, the advisors who back them and the universities that spin them out all search the same handful of questions. Here are straight answers, with sources.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## Your website
@@ -76,7 +76,7 @@ H2: See what AI and Google say about you
 
 Send us a name: yours, your lab, your company or your product. We will look it up the way an investor, a collaborator or a buyer would and show you what came back. It is free.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -96,7 +96,7 @@ H1: What a biotech startup website needs before seed funding
 Subhead:
 Five things: the problem you solve, the evidence so far, where you stand today, who is doing the work, and a person to contact. Investors often spend seconds on a site before deciding whether to read further, so those five need to be on the first screen, not buried.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The short answer
@@ -160,7 +160,7 @@ H2: See what an investor finds about you
 
 Send us your company name. We will look it up the way an investor would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Funding
 
 ---
@@ -181,7 +181,7 @@ H1: Should a stealth biotech have a website?
 Subhead:
 Usually yes, a simple one. It names the company, states the problem in general terms, shows the founders and gives a way to reach a person. Technical detail waits until your patent attorney says it can be public.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## Why
@@ -236,7 +236,7 @@ H2: See what people find about you today
 
 Send us your company name. We will look it up the way an investor would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Biotech startup website
 
 ---
@@ -257,7 +257,7 @@ H1: How to explain your science to investors
 Subhead:
 Lead with the problem, then the evidence, then what happens next, in words a smart person outside your field can follow. Features and mechanism come after the investor knows why they matter.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## Three sentences
@@ -311,7 +311,7 @@ H2: See how your work reads to an investor
 
 Send us your name or your company. We will show you what comes back and how it reads.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Biotech startup website
 
 ---
@@ -332,7 +332,7 @@ H1: What a medical device startup website needs
 Subhead:
 The clinical problem, how the device fits into the way care is actually delivered, its regulatory status exactly as granted, and the clinician behind it. Investors in medical devices look for clinical experience on the team, so put yours where they can see it.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## What goes on it
@@ -387,7 +387,7 @@ H2: See what an investor finds about your device
 
 Send us your company or device name. We will look it up the way an investor would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Explain your science to investors
 
 ---
@@ -408,7 +408,7 @@ H1: Lab website or company website?
 Subhead:
 If your university offers lab websites, use it for the lab: many institutions provide a template and some pay for it. When the work turns into a venture, the venture needs its own site, connected to the lab, because a university page cannot speak for a company.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## What a lab site needs
@@ -465,7 +465,7 @@ H2: See what people find when they look up your lab
 
 Send us your lab name. We will show you what comes back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: The question
 
 ---
@@ -486,7 +486,7 @@ H1: How to update your PitchBook and Crunchbase profile
 Subhead:
 On Crunchbase, sign in with your company email address, verify your employment, and verified employees can edit the overview of the company profile. On PitchBook, request a review of your profile and submit updates through their research team, who decide what they publish.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## Why it matters
@@ -548,7 +548,7 @@ H2: See what the databases say about you
 
 Send us your company name. We will look it up the way an investor would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: What investors find
 
 ---
@@ -569,7 +569,7 @@ H1: What investors find when they google your startup
 Subhead:
 Usually a database profile somebody else wrote, a paper with no sign of the company, an old financing announcement that reads as current, and a LinkedIn page. What is usually missing is a dated status and a person to call.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The usual results
@@ -627,7 +627,7 @@ H2: Let us run the search for you
 
 Send us your company name. We will look it up the way an investor would and show you what came back. It is free.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: PitchBook and Crunchbase profile
 
 ---
@@ -648,7 +648,7 @@ H1: How a biotech gets found in ChatGPT
 Subhead:
 AI assistants answer from what they can read: your website, your papers, news coverage and the databases. Make the parts you control clear, current and consistent, and make sure the assistants can read them. Nobody can promise an assistant will name you, and we do not.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## What assistants read
@@ -698,7 +698,7 @@ H2: See what an AI assistant says about you
 
 Send us your company name. We will ask the assistants and show you the answers.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: What investors find
 
 ---
@@ -719,7 +719,7 @@ H1: Can SBIR or STTR money pay for a website?
 Subhead:
 Possibly, but check with your program official first. NIH lets Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) applicants request Technical and Business Assistance funds, up to $6,500 per Phase I project, for commercialization help. NIH does not list a website by name, so ask your program official before you count on it.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## What NIH says
@@ -767,7 +767,7 @@ H2: See what a reviewer finds about you
 
 Send us your company name. We will show you what comes back when someone looks you up.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Biotech startup website
 
 ---
@@ -788,7 +788,7 @@ H1: How to check a biotech startup online before you invest
 Subhead:
 Ten minutes covers the basics: the company website, its database profiles, the founders' papers, the patents and any trial registration. You are looking for whether they agree with each other and with what the founders told you.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The ten minute look
@@ -841,7 +841,7 @@ H2: Send us a company you back
 
 Send us the company name. We will run the search and show the founders what an investor finds.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: What investors find
 
 ---
@@ -862,7 +862,7 @@ H1: Startup support for university spinouts
 Subhead:
 Technology transfer offices protect the invention and negotiate the license. What happens next, when an investor or a partner searches the new company, is often left to founders who have never built a website. Some offices now keep a list of vetted firms their startups can hire for that. We would like to be on yours.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The gap
@@ -909,5 +909,5 @@ H2: See what investors find about your spinouts
 
 Send us a few company names. We will run the search for each and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 Link: Becoming a company

@@ -60,7 +60,7 @@ H2: Would you like our team to check for you?
 
 Send us your company name. We will look it up the way an investor would, in Google and in AI assistants, and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -122,11 +122,11 @@ We do not put unpublished data into AI tools. If a page needs it, it waits until
 
 ## Call to action
 
-H2: See what people find about your work
+H2: See what AI and Google say about you
 
 Send us a name. We will check what AI and Google say about you and send you the results.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -205,7 +205,7 @@ H2: Find out what you need before you pay for it
 
 Send us your company name. We will look it up and tell you which build fits, or whether you need one at all.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -284,7 +284,7 @@ H2: See what AI and Google say about you
 
 Send us your company name. We will look it up the way an investor would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -350,7 +350,7 @@ H2: See what a sponsor finds about you
 
 Send us your company name and your main capability. We will search the way a sponsor would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -414,7 +414,7 @@ H2: See what a buyer finds when they search your instrument
 
 Send us a product name. We will search it the way a buyer would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -523,7 +523,7 @@ H2: See what AI and Google say about you
 
 Send us your company name. We will look it up the way an investor would, in Google and in AI assistants, and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -741,4 +741,4 @@ H2: See what a researcher finds when they search your products
 
 Send us a product, a model name or a question your buyers ask. We will search it the way a buyer would, in Google and in Google's AI answers, and show you what came back, dated.
 
-Button: Start with a search
+Button: Get my free AI and Google search

@@ -17,6 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date(site.copyUpdated);
   return [
     ...copyPages().map((p) => ({ url: `${site.url}${p.path === "/" ? "" : p.path}`, lastModified })),
-    { url: `${site.url}${visibility.path}`, lastModified },
+    ...(visibility.listed ? [{ url: `${site.url}${visibility.path}`, lastModified }] : []),
   ];
 }

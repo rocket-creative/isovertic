@@ -1,6 +1,10 @@
 // Copy for the free AI visibility snapshot tool. Software only: nobody at Isovertic reads a snapshot
 // before the requester does. Google AI answers are a separate, human run upgrade the requester asks for.
+// listed: false hides every link to the free search (footer, contact page, field notes, sitemap, llms.txt)
+// and asks search engines not to index it, while the page itself keeps working at its address for staff
+// tests. George, 2026-12-11: hidden until a full test run passes. Set true to bring every link back.
 export const visibility = {
+  listed: false,
   path: "/ai-visibility-snapshot",
   product: "AI visibility snapshot",
   title: "Free Search: What AI Says When Someone Looks Up Your Work | Isovertic",
@@ -185,7 +189,7 @@ export const visibility = {
       h2: "Want a page those assistants can read?",
       text: "A Findability Build is $4,995, one time, for up to 15 pages. A Full Build is $8,995 in two payments. One fee, not a monthly retainer, so your money stays in the lab.",
       buttons: [
-        ["See every price", "/pricing"],
+        ["See pricing", "/pricing"],
         ["Talk to us about your results", "/contact"],
       ] as const,
     },

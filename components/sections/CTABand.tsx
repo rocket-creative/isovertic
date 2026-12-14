@@ -17,10 +17,10 @@ export function CTABand({ tone = "slate" }: { tone?: "slate" | "bright" } = {}) 
           <div className="iso-mark mt-10 max-w-[420px]" aria-hidden="true" />
           <div className="mt-10 flex flex-wrap items-center gap-6">
             <Link href="/contact" className="btn btn-solid">
-              Start with a search <Arrow />
+              Get a free search <Arrow />
             </Link>
             <Link href="/pricing" className="cta-link">
-              See every price <Arrow />
+              See pricing <Arrow />
             </Link>
           </div>
         </RevealBlock>

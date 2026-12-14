@@ -20,7 +20,7 @@ H1: Life science website design, from $4,995 once
 Subhead:
 A life science website has two readers: the scientist who checks your evidence and the investor, partner or buyer who needs the point in one screen. We design and build sites that work for both, and that Google and AI assistants can read. One fee, then a care plan from $50 a month if you want us to keep it current.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## What makes it different
@@ -90,7 +90,7 @@ H2: See what AI and Google say about you
 
 Send us a name: your company, your lab or your product. We will look it up the way an investor, a partner or a buyer would and show you what came back. It is free.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -110,7 +110,7 @@ H1: A life science marketing agency that starts with what people find
 Subhead:
 Before anyone answers your ad, reads your email or takes your meeting, they look you up. We start by improving what people find when they look you up: what an investor, a partner or a buyer finds when they search your name, your lab, your company or your product. One fee, not a monthly retainer.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## What we do
@@ -171,7 +171,7 @@ H2: See what AI and Google say about you
 
 Send us a name. We will look it up the way an investor, a partner or a buyer would and show you what came back. It is free.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -192,7 +192,7 @@ H1: How much does a biotech website cost?
 Subhead:
 Ours costs $4,995 one time for up to 15 pages, or $8,995 in two payments for up to 40 pages. Across the market the price depends on four things: how many pages, who writes the science, how custom the design is, and whether you pay once or every month.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## What drives the price
@@ -250,7 +250,7 @@ H2: Find out what you need before you pay for it
 
 Send us your company name. We will look it up the way an investor would and tell you which build fits, or whether you need one at all.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -271,7 +271,7 @@ H1: What a diagnostics startup website needs to say
 Subhead:
 Three things, in plain words: what the test measures, who it is for, and its status today. Always state the test's current regulatory status, and never overstate it.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The short answer
@@ -319,7 +319,7 @@ H2: See what a lab or an investor finds about you
 
 Send us your company or test name. We will look it up the way they would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -340,7 +340,7 @@ H1: How scientists find research tools, and what your website needs
 Subhead:
 A scientist looking for a reagent searches the target, the species and the application, then looks for papers that used it. Your website needs a page that answers that exact search, for every product, with the data and the papers behind it.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The short answer
@@ -388,7 +388,7 @@ H2: See what a scientist finds when they search your products
 
 Send us a product name. We will search it the way a buyer would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -409,7 +409,7 @@ H1: What a contract research organization website needs
 Subhead:
 A sponsor building a shortlist of contract research organizations (CROs) searches the study type, the model and the therapeutic area. Your site needs a page for each service you run, with the capacity, the timelines and a person to ask.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The short answer
@@ -457,7 +457,7 @@ H2: See what a sponsor finds about you
 
 Send us your company name and your main service. We will search the way a sponsor would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -478,7 +478,7 @@ H1: What a digital health startup website needs
 Subhead:
 Four readers look you up: an investor, a health system, a clinician and a patient. Each one wants to know who you help, what the evidence shows, how you handle their data, and whether the product is regulated.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The short answer
@@ -526,7 +526,7 @@ H2: See what a health system finds about you
 
 Send us your company name. We will look it up the way a health system or an investor would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -547,7 +547,7 @@ H1: How to show up in Google AI Overviews
 Subhead:
 Google's own guidance is plain: the pages it uses in AI Overviews and AI Mode are chosen with the same systems as regular Search. There is no special file, tag or markup to add. A page has to be indexed, eligible for a snippet, and answer the question clearly.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The short answer
@@ -601,7 +601,7 @@ H2: See what Google shows when someone looks you up
 
 Send us a name. We will search it and show you what came back, in regular results and in AI answers.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -622,7 +622,7 @@ H1: How to get a Google knowledge panel for your company
 Subhead:
 You cannot apply for a knowledge panel, but you can make your company easier for Google to recognize. Google shows a knowledge panel when it is confident it knows who you are, from sources it trusts. What you can do is make your company easy to recognize, claim the panel when it appears, and keep the facts the same everywhere.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The short answer
@@ -669,7 +669,7 @@ H2: See what Google knows about you
 
 Send us your company name. We will search it and show you what came back, panel or not.
 
-Button: Start with a search
+Button: Get my free AI and Google search
 
 ---
 
@@ -690,7 +690,7 @@ H1: Your researcher profile: Google Scholar, ORCID and the lab page
 Subhead:
 When someone looks up a scientist, three things usually come back: a Google Scholar profile, an ORCID record and a lab page. If they are current and point to each other, an investor can find your work and reach you in a minute.
 
-Primary button: See what people find about your work
+Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
 ## The short answer
@@ -736,4 +736,4 @@ H2: See what AI and Google say about you
 
 Send us your name and your institution. We will search the way a collaborator or an investor would and show you what came back.
 
-Button: Start with a search
+Button: Get my free AI and Google search

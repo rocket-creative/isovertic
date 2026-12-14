@@ -23,7 +23,7 @@ export function GET() {
     `- Full list: ${u}/pricing`,
     ``,
     `## Free tools`,
-    `- [${visibility.product}](${u}${visibility.path}): ${visibility.description}`,
+    ...(visibility.listed ? [`- [${visibility.product}](${u}${visibility.path}): ${visibility.description}`] : []),
     `- [PaperBrief](${u}${paperbrief.path}): ${paperbrief.description}`,
     ``,
     `## Pages`,

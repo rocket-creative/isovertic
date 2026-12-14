@@ -7,6 +7,7 @@ import { Arrow } from "@/components/ui/Arrow";
 import { CTABand } from "@/components/sections/CTABand";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbLd } from "@/lib/schema";
+import { visibility } from "@/content/visibility";
 import { FlagshipCard, DiagnosticCard, EssayArchive, AuthorGrid } from "@/components/thought/Cards";
 import { SubscribeCard } from "@/components/thought/SubscribeCard";
 import { hub } from "@/content/thought";
@@ -27,11 +28,13 @@ export default function FieldNotes() {
 
       {flagship && <FlagshipCard a={flagship} />}
 
-      <Section label="Tools" tone="bright" deferred={false}>
-        <RevealBlock className="max-w-[720px]">
-          <DiagnosticCard />
-        </RevealBlock>
-      </Section>
+      {visibility.listed && (
+        <Section label="Tools" tone="bright" deferred={false}>
+          <RevealBlock className="max-w-[720px]">
+            <DiagnosticCard />
+          </RevealBlock>
+        </Section>
+      )}
 
       <Section label="Archive">
         <RevealBlock>

@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 import type { HeroCard } from "@/content/hero-explainers";
 
 // How long each card takes to play, so the next one starts when it is done.
-const LENGTH: Record<HeroCard["kind"], number> = { search: 1900, answer: 2300, bars: 2400, steps: 2400, flow: 3200 };
+const LENGTH: Record<HeroCard["kind"], number> = { search: 1900, answer: 2300, bars: 2400, price: 1800, steps: 2400, flow: 3200 };
 const START_MS = 1100; // after the headline and buttons have come in
 
 const at = (ms: number): CSSProperties => ({ animationDelay: `${ms}ms` });
@@ -49,6 +49,15 @@ function Body({ card, t }: { card: HeroCard; t: number }) {
           <span className="hx-bar hx-bar-ours hx-grow" style={at(t + 1300)} />
           <span className="hx-value hx-value-ours hx-in" style={at(t + 1700)}>{card.ourValue}</span>
         </div>
+      </>
+    );
+  }
+  if (card.kind === "price") {
+    return (
+      <>
+        <p className="hx-price hx-in" style={at(t + 200)}>{card.value}</p>
+        <p className="hx-unit hx-in" style={at(t + 600)}>{card.unit}</p>
+        <p className="hx-note hx-in" style={at(t + 1000)}>{card.note}</p>
       </>
     );
   }

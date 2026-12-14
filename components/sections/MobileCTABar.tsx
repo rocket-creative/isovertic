@@ -13,13 +13,13 @@ export function MobileCTABar() {
           href="/pricing"
           className="flex h-14 flex-1 items-center justify-center border-r border-rule text-[13px] uppercase tracking-[0.1em]"
         >
-          See every price
+          See pricing
         </Link>
         <Link
           href="/contact"
           className="flex h-14 flex-1 items-center justify-center bg-navy text-[13px] uppercase tracking-[0.1em] text-paper"
         >
-          Start with a search
+          Get a free search
         </Link>
       </div>
     </nav>

@@ -9,6 +9,8 @@ export type HeroCard =
   | { kind: "answer"; label: string; you: string }
   /** Two bars: what the same website cost a year ago against our price today. */
   | { kind: "bars"; label: string; otherLabel: string; otherValue: string; ourLabel: string; ourValue: string }
+  /** Our price, stated first and plainly, with what it buys and the one line of comparison under it. */
+  | { kind: "price"; label: string; value: string; unit: string; note: string }
   /** A task moving through steps, left to right, joined by arrows. */
   | { kind: "flow"; label: string; steps: readonly string[] }
   /** Four drawn icons, one word each. Takes two columns. */
@@ -24,16 +26,19 @@ export type HeroDesign = {
 
 const search: HeroCard = { kind: "search", label: "Your buyer asks", query: "Where can I buy an IL6 knockout mouse?" };
 const answer: HeroCard = { kind: "answer", label: "Example AI answer", you: "Your company" };
-const bars: HeroCard = { kind: "bars", label: "The same website", otherLabel: "A year ago", otherValue: "$34,000", ourLabel: "Today", ourValue: "$4,995" };
+// George, 2026-12-14: a bar chart led with someone else's price, so at a glance it read as if we charged $30,000 or more.
+// The hero now states our price first; the comparison with monthly retainers lives in the pricing sections.
+const price: HeroCard = { kind: "price", label: "What it costs", value: "$4,995", unit: "paid once, for a website of up to 15 pages", note: "No monthly retainer. Care plans from $50 a month are optional." };
+const bars = price;
 const steps: HeroCard = { kind: "steps", label: "What we do", words: ["Write", "Design", "Build", "Secure"] };
 
 const asks = (query: string): HeroDesign => ({ cards: [{ kind: "search", label: "Your buyer asks", query }, answer, bars] });
 
 // Cards for the new site: the stranger's search, the path they need to finish, and the money line.
 const lookup = (query: string): HeroCard => ({ kind: "search", label: "Someone looks you up", query });
-const retainer: HeroCard = { kind: "bars", label: "A year of marketing", otherLabel: "Other agencies, a year", otherValue: "$36,000", ourLabel: "Isovertic, once", ourValue: "$4,995" };
+const retainer = price;
 // Product teams are pointed at the Full Build, so their page shows that price.
-const retainerFull: HeroCard = { ...retainer, ourValue: "$8,995" } as HeroCard;
+const retainerFull: HeroCard = { kind: "price", label: "What it costs", value: "$8,995", unit: "paid in two payments, for a website of up to 40 pages", note: "No monthly retainer. Care plans from $50 a month are optional." };
 
 export const heroDesigns: Record<string, HeroDesign> = {
   "/life-science-ai-automation": {
@@ -59,7 +64,7 @@ export const heroDesigns: Record<string, HeroDesign> = {
   "/stages/work-underway": { cards: [lookup("your project + your lab"), retainer] },
   "/stages/the-first-finding": { cards: [lookup("your finding, in plain words"), retainer] },
   "/stages/outside-validation": { cards: [lookup("your method + collaboration"), retainer] },
-  "/stages/funding": { cards: [lookup("your company + funding"), retainer] },
+  "/stages/funding": { cards: [lookup("your name + your technology"), retainer] },
   "/stages/becoming-a-company": { cards: [lookup("your lab name"), retainer] },
   "/stages/selling-a-real-product": { cards: [lookup("your product name"), retainerFull] },
   // Guides (2026-12-06): what each reader types, then the one fee against a year of retainer.
@@ -86,6 +91,6 @@ export const heroDesigns: Record<string, HeroDesign> = {
   "/life-science-website-design": { cards: [lookup("your company name"), retainer] },
   "/life-science-marketing-agency": { cards: [lookup("your company name"), retainer] },
   "/pricing": {
-    cards: [retainer],
+    cards: [{ kind: "price", label: "What it costs", value: "From $4,995", unit: "paid once: $4,995 for up to 15 pages, or $8,995 for up to 40", note: "No monthly retainer. Care plans from $50 a month are optional." }],
   },
 };

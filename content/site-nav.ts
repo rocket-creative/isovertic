@@ -1,28 +1,30 @@
 // Navigation and review notices for the rewritten site. Paths match the URL lines in content/site-copy.
 // The new site (2026-12-06): stages, pricing, team, contact. Older pages stay reachable from the footer
 // because middleware.ts only serves paths linked from the nav or the footer; dropping a link retires a page.
+import { visibility } from "@/content/visibility";
+
 export const primaryNav = [
-  { href: "/stages", label: "Stages" },
+  { href: "/stages", label: "Who needs to find you" },
   { href: "/ingenious-case-study", label: "Case study" },
   { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "Team" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
-export const headerCta = { href: "/contact", label: "See what people find" } as const;
+export const headerCta = { href: "/contact", label: "See what AI says" } as const;
 
 export const footerCols = [
   {
-    h: "Stages",
+    h: "Who needs to find you",
     items: [
-      ["All seven stages", "/stages"],
-      ["01 The question", "/stages/the-question"],
-      ["02 Work underway", "/stages/work-underway"],
-      ["03 The first finding", "/stages/the-first-finding"],
-      ["04 Outside validation", "/stages/outside-validation"],
-      ["05 Funding", "/stages/funding"],
-      ["06 Becoming a company", "/stages/becoming-a-company"],
-      ["07 Selling a real product", "/stages/selling-a-real-product"],
+      ["Investors, partners and buyers", "/stages"],
+      ["Explain a new idea", "/stages/the-question"],
+      ["Show the work is active", "/stages/work-underway"],
+      ["Share a first result", "/stages/the-first-finding"],
+      ["Find a validation partner", "/stages/outside-validation"],
+      ["Prepare for investors", "/stages/funding"],
+      ["Launch the company", "/stages/becoming-a-company"],
+      ["Help buyers find your product", "/stages/selling-a-real-product"],
     ],
   },
   {
@@ -68,7 +70,7 @@ export const footerCols = [
     h: "More",
     items: [
       ["ingenious case study", "/ingenious-case-study"],
-      ["Free search: what AI says about you", "/ai-visibility-snapshot"],
+      ...(visibility.listed ? [["Free search: what AI says about you", visibility.path] as [string, string]] : []),
       ["Free website check", "/website-check"],
       ["Biotech startup website study", "/biotech-startup-website-study"],
       ["How we use AI", "/how-we-use-ai"],

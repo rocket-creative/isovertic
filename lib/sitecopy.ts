@@ -61,6 +61,15 @@ export const plain = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").re
 
 // Labels that point somewhere other than a page of the same name.
 const LINKS: [RegExp, string][] = [
+  // Stage pages under the names visitors see (Kristen's brief, 2026-12-08); the addresses stay the same.
+  [/^prepare for investors$/i, "/stages/funding"],
+  [/^launch the company$/i, "/stages/becoming-a-company"],
+  [/^find a validation partner$/i, "/stages/outside-validation"],
+  [/^help buyers find your product$/i, "/stages/selling-a-real-product"],
+  [/^explain a new idea$/i, "/stages/the-question"],
+  [/^show the work is active$/i, "/stages/work-underway"],
+  [/^share a first result$/i, "/stages/the-first-finding"],
+  [/^still building the evidence/i, "/stages#still-building-the-evidence"],
   [/paperbrief/i, "/paperbrief"],
   [/run the free search|free search/i, "/ai-visibility-snapshot"],
   [/what we automate/i, "/life-science-ai-automation"],
