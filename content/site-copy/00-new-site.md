@@ -23,15 +23,19 @@ Secondary button: See pricing
 
 Trust line: Scientists on the words · Engineers on the build · One fee from $4,995 · No monthly retainer
 
-## Who needs to find you
+## Where is your research right now
 
-H2: Who needs to find you next?
+H2: Where is your research right now?
 
-- **Investors.** You are preparing to raise. Help investors connect the science, the team and the next milestone. Link: Prepare for investors
-- **Partners and your next round.** You need a partner, or you have raised and need to show what changed. Show what you have proved and what you need next. Link: Find a validation partner
-- **Buyers.** You have something to sell. Help buyers find the right product, the proof and a way to order. Link: Help buyers find your product
+Research moves through seven stages, from a first idea to a product on sale. At each one, different people look you up and need different things. Find yours. Many teams are in two at once.
 
-Link: Still building the evidence? Start here
+- **1. Explain a new idea.** You are starting a project. Collaborators, grant reviewers and people who might join your lab look you up. Link: See stage 1
+- **2. Show the work is active.** The project is running, but your public pages have not changed in a while. Funders and collaborators check whether it is still moving. Link: See stage 2
+- **3. Share a first result.** You have a paper, a preprint or a poster. Other scientists, your tech transfer office and reporters look for what it shows. Link: See stage 3
+- **4. Find a validation partner.** You need another lab, a hospital or a company to test the work. Possible partners look for what you need and who to contact. Link: See stage 4
+- **5. Prepare for investors.** You plan to raise money, or you just pitched. Investors check the science, the team and the next milestone. Link: See stage 5
+- **6. Launch the company.** You have formed a company around the research. Investors, first hires and partners look for the science behind the new name. Link: See stage 6
+- **7. Help buyers find your product.** You sell a product or a service. Buyers and purchasing teams compare options before they contact you. Link: See stage 7
 
 ## Common gaps
 
@@ -202,6 +206,15 @@ Most teams we talk to have one, and we are not here to review their work. A comm
 **We already have a website.**
 Most of our clients do. The question is whether an investor who starts at your name can get to your evidence, your current status and a person, without giving up.
 
+**Can't we just build it ourselves with ChatGPT?**
+You can, and AI is good at a first draft. It also makes things up, including in the hidden code that tells Google and AI assistants who you are, and nobody notices until a wrong answer comes back. We use the same tools, with more than 30 years of building websites for Google behind them, and nothing goes live until a person has checked it. A diagnostic computer did not replace mechanics. It changed what a good mechanic does.
+
+**Will a free search turn into a big bill?**
+No. The search is free and you owe nothing. If we find gaps worth fixing, you get one fixed price in writing, $4,995 or $8,995, for a scope we agree before anything starts. No retainer, and no list of surprise repairs.
+
+**We just want our website redone.**
+That is most of what we do. Every build is a new website made to be found in Google and read by AI assistants, not only to look good.
+
 **What does it cost?**
 $4,995 for a Findability Build, or $8,995 in two payments for a Full Build. Both one time, for a scope we agree in writing before anything starts. Then a care plan from $50 a month. No retainer and no long contract.
 
@@ -227,50 +240,43 @@ Primary query: life science startup stages. Secondary: biotech spinout stages, r
 
 Eyebrow: Stages
 
-H1: Who needs to find you next?
+H1: Where is your research right now?
 
 Subhead:
-Investors, partners and buyers each look for something different. See what AI and Google need to get right for yours. Choose who you want to reach, and we will show you the gaps that could get in the way.
+Research moves through seven stages, from a first idea to a product on sale, and at each one different people look you up. Find your stage, and see what AI and Google need to get right for it.
 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Investors · Partners · Buyers · One fee from $4,995
+Trust line: Seven stages · From first idea to product · One fee from $4,995
 
-## Investors
+## The seven stages
 
-H2: Investors need to find you
+H2: The seven stages, from first idea to product
 
-Help them understand the science, the team and what the funding will make possible.
+Most teams move through these in order, and many are in two at once. Pick the one that sounds like this week.
 
-- **Prepare for investors.** You have promising data and plan to raise. Make sure AI and Google can explain the problem, the evidence and your next milestone. Link: Prepare for investors
-- **Launch the company.** Your company is new, but the science is not. Connect the two so people can see the research behind the name. Link: Launch the company
+- **1. Explain a new idea.** You are starting a project. Collaborators, grant reviewers and people who might join your lab look you up. Link: See stage 1
+- **2. Show the work is active.** The project is running, but your public pages have not changed in a while. Funders and collaborators check whether it is still moving. Link: See stage 2
+- **3. Share a first result.** You have a paper, a preprint or a poster. Other scientists, your tech transfer office and reporters look for what it shows. Link: See stage 3
+- **4. Find a validation partner.** You need another lab, a hospital or a company to test the work. Possible partners look for what you need and who to contact. Link: See stage 4
+- **5. Prepare for investors.** You plan to raise money, or you just pitched. Investors check the science, the team and the next milestone. Link: See stage 5
+- **6. Launch the company.** You have formed a company around the research. Investors, first hires and partners look for the science behind the new name. Link: See stage 6
+- **7. Help buyers find your product.** You sell a product or a service. Buyers and purchasing teams compare options before they contact you. Link: See stage 7
 
-## Partners
+## Who looks you up
 
-H2: Partners or your next investors need to find you
+H2: Who looks you up at each stage
 
-Show what you have proved, what has changed and what you need next.
-
-- **Find a validation partner.** You need a lab, hospital or industry partner. Make it clear what you want to test and who should contact you. Link: Find a validation partner
-
-## Buyers
-
-H2: Buyers need to find you
-
-Help them find the right product, check the proof and contact your team.
-
-- **Help buyers find your product.** Buyers compare options before they contact you. Make your products, specifications and proof easy for them, and for AI, to find. Link: Help buyers find your product
-
-## Still building the evidence
-
-H2: Still building the evidence?
-
-Start with a clear, accurate public record of your research.
-
-- **Explain a new idea.** Your research is just starting. Explain what you are studying and why it matters. Link: Explain a new idea
-- **Show the work is active.** Your project is moving, but your public pages look out of date. Show what is underway and who is leading it. Link: Show the work is active
-- **Share a first result.** You have an early result. Explain what it shows, what it does not show yet and where to read the evidence. Link: Share a first result
+| Stage | Who looks you up | What they need to find |
+|---|---|---|
+| 1. Explain a new idea | Collaborators, grant reviewers, future lab members | What you are studying and why it matters |
+| 2. Show the work is active | Funders, collaborators | That the project is moving, who leads it, and a recent date |
+| 3. Share a first result | Other scientists, tech transfer, reporters | What the result shows, its limits, and the publication |
+| 4. Find a validation partner | Labs, hospitals, companies | What you need tested and who to contact |
+| 5. Prepare for investors | Investors, accelerators, pitch judges | The problem, the evidence, the team and the next milestone |
+| 6. Launch the company | Investors, first hires, partners | The science behind the new company name |
+| 7. Help buyers find your product | Buyers, purchasing teams, clinicians | The product, specifications, proof and how to order |
 
 ## Why every stage
 
@@ -295,7 +301,7 @@ Primary query: share early stage research. Secondary: researcher profile, lab we
 
 ## Hero
 
-Eyebrow: Explain a new idea
+Eyebrow: Stage 1 of 7 · Explain a new idea
 
 H1: Help people understand your new research idea
 
@@ -370,7 +376,7 @@ Primary query: show research progress online. Secondary: lab project page, resea
 
 ## Hero
 
-Eyebrow: Show the work is active
+Eyebrow: Stage 2 of 7 · Show the work is active
 
 H1: Show that your research is active
 
@@ -445,7 +451,7 @@ Primary query: explain research findings. Secondary: communicate research result
 
 ## Hero
 
-Eyebrow: Share a first result
+Eyebrow: Stage 3 of 7 · Share a first result
 
 H1: Help people understand your first result
 
@@ -520,7 +526,7 @@ Primary query: find research collaborators. Secondary: research partnership, val
 
 ## Hero
 
-Eyebrow: Find a validation partner
+Eyebrow: Stage 4 of 7 · Find a validation partner
 
 H1: Help the right validation partner find you
 
@@ -594,7 +600,7 @@ Primary query: help investors find my startup. Secondary: biotech startup invest
 
 ## Hero
 
-Eyebrow: Prepare for investors
+Eyebrow: Stage 5 of 7 · Prepare for investors
 
 H1: When an investor asks AI about you, what comes back?
 
@@ -674,7 +680,7 @@ Primary query: university spinout website. Secondary: spinout company, lab to co
 
 ## Hero
 
-Eyebrow: Launch the company
+Eyebrow: Stage 6 of 7 · Launch the company
 
 H1: Can people connect your science to your new company?
 
@@ -747,7 +753,7 @@ Primary query: medical device product page. Secondary: life science product webs
 
 ## Hero
 
-Eyebrow: Help buyers find your product
+Eyebrow: Stage 7 of 7 · Help buyers find your product
 
 H1: When a buyer asks AI about your product, what comes back?
 
@@ -905,6 +911,9 @@ Small print: Prices in US dollars. Scope agreed in writing before any work start
 ## Questions
 
 H2: Pricing questions
+
+**Will a free search turn into a big bill?**
+No. The search is free and you owe nothing. If we find gaps worth fixing, you get one fixed price in writing for a scope we agree before anything starts. No retainer, and no list of surprise repairs.
 
 **Is there a contract?**
 Each build is one fee for a scope we agree in writing. Care plans run month to month.

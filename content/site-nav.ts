@@ -4,7 +4,7 @@
 import { visibility } from "@/content/visibility";
 
 export const primaryNav = [
-  { href: "/stages", label: "Who needs to find you" },
+  { href: "/stages", label: "Research stages" },
   { href: "/ingenious-case-study", label: "Case study" },
   { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "Team" },
@@ -15,16 +15,16 @@ export const headerCta = { href: "/contact", label: "See what AI says" } as cons
 
 export const footerCols = [
   {
-    h: "Who needs to find you",
+    h: "Research stages",
     items: [
-      ["Investors, partners and buyers", "/stages"],
-      ["Explain a new idea", "/stages/the-question"],
-      ["Show the work is active", "/stages/work-underway"],
-      ["Share a first result", "/stages/the-first-finding"],
-      ["Find a validation partner", "/stages/outside-validation"],
-      ["Prepare for investors", "/stages/funding"],
-      ["Launch the company", "/stages/becoming-a-company"],
-      ["Help buyers find your product", "/stages/selling-a-real-product"],
+      ["All seven stages", "/stages"],
+      ["1. Explain a new idea", "/stages/the-question"],
+      ["2. Show the work is active", "/stages/work-underway"],
+      ["3. Share a first result", "/stages/the-first-finding"],
+      ["4. Find a validation partner", "/stages/outside-validation"],
+      ["5. Prepare for investors", "/stages/funding"],
+      ["6. Launch the company", "/stages/becoming-a-company"],
+      ["7. Help buyers find your product", "/stages/selling-a-real-product"],
     ],
   },
   {
