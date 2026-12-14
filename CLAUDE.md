@@ -6,7 +6,7 @@ Rules for AI assisted maintenance of this repo (Cursor, Claude Code).
 Next.js App Router, TypeScript strict, Tailwind v4 (CSS first, tokens in app/globals.css @theme), Supabase with RLS, Resend, Vercel. No new UI libraries, no CSS in JS, no component frameworks.
 
 ## Design law
-Editorial luxury minimalism. Warm white #F5F4F0, ink #14181B, one accent: Navy #0F2C3F. No gradients, no shadows, no border radius above 4px, no stock photos except generic people photos (licensed from Envato) that never claim to show a client or the founders, example pictures drawn by tools/figures always carry the word Example or Sample and use made up company names, no custom cursor (system cursor only), no decoration that does not encode information. The ISOVERTIC mark motif (.iso-mark) is the signature: a filled circle and an angled rise. Do not invent new motifs.
+Editorial luxury minimalism. Warm white #F5F4F0, ink #14181B, one accent: Navy #0F2C3F. Exception (George, 2026-12-14): price tiers only use --tier-starter blue #2F6690, navy for the Full Build, and gold #C9A227 (text #7A5C00) for the $5,995 Findability Build. No gradients, no shadows, no border radius above 4px, no stock photos except generic people photos (licensed from Envato) that never claim to show a client or the founders, example pictures drawn by tools/figures always carry the word Example or Sample and use made up company names, no custom cursor (system cursor only), no decoration that does not encode information. The ISOVERTIC mark motif (.iso-mark) is the signature: a filled circle and an angled rise. Do not invent new motifs.
 
 ## Positioning canon, current (George, 2026-12-06)
 This section overrides everything below it and overrides CORE-MESSAGE-FOUNDATION.md where they disagree.

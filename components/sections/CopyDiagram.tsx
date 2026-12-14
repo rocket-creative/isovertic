@@ -161,7 +161,7 @@ function StageRows() {
               <span className="stage-line">{r.where}</span>
               <span className="stage-line"><span className="stage-who">Who looks you up:</span> {r.who}</span>
             </Link>
-            <span className="stage-price">
+            <span className="stage-price" data-tier={r.price === "$1,295" ? "starter" : r.price === "$5,995" ? "gold" : "full"}>
               <span className="stage-price-value">{r.price}</span>
               <span className="stage-price-name">{r.build}, once</span>
             </span>

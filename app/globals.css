@@ -601,3 +601,12 @@ h1, h2, h3 { text-wrap: balance; }
   .stage-box { padding: 14px 16px; }
   .stage-title { font-size: 18px; }
 }
+
+/* Price tiers (George, 2026-12-14): shades of blue, with gold on the $5,995 Findability Build. */
+:root { --tier-starter: #2F6690; --tier-full: #0F2C3F; --tier-gold: #C9A227; --tier-gold-ink: #7A5C00; }
+.stage-price[data-tier="starter"] { background: var(--tier-starter); }
+.stage-price[data-tier="full"] { background: var(--tier-full); }
+.stage-price[data-tier="gold"] { background: var(--tier-gold); color: var(--color-ink); }
+.hx-price-row[data-tier="starter"] .hx-price { color: var(--tier-starter); }
+.hx-price-row[data-tier="gold"] .hx-price { color: var(--tier-gold-ink); }
+.hx-price-row[data-tier="gold"] .hx-price-box { border-color: var(--tier-gold); border-width: 2px; }
