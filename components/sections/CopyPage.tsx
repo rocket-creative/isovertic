@@ -105,11 +105,12 @@ function Block({ b }: { b: CopyBlock }) {
         <ul className="mt-12 grid gap-10 md:grid-cols-3">
           {b.items.map((s, i) => {
             const m = s.match(/^\*\*(.+?)\*\*\s*(.*)$/);
+            const tier = m ? (/\$5,995/.test(m[1]) ? "gold" : /\$1,295/.test(m[1]) ? "starter" : /\$9,995/.test(m[1]) ? "full" : "") : "";
             return (
-              <RevealBlock as="li" key={s} delay={i * 120} className="border-t border-ink pt-5">
+              <RevealBlock as="li" key={s} delay={i * 120} className={`border-t border-ink pt-5${tier === "gold" ? " stat-item--gold" : ""}`}>
                 {m ? (
                   <>
-                    <CountText text={m[1]} className="stat-figure" />
+                    <CountText text={m[1]} className={`stat-figure${tier ? ` stat-figure--${tier}` : ""}`} />
                     <span className="mt-3 block max-w-[30ch] leading-relaxed text-ink-soft">{m[2]}</span>
                   </>
                 ) : (

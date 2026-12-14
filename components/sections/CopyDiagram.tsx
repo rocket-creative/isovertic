@@ -41,7 +41,7 @@ function Price() {
             <div key={r.name}>
               <div className="flex items-baseline justify-between gap-6">
                 <span className="text-[13px] uppercase tracking-[0.1em] text-ink-soft">{r.name}</span>
-                <span className={`font-display font-medium ${ours ? "text-[clamp(28px,4vw,44px)] text-signal" : "text-[clamp(18px,2.2vw,24px)]"}`}>{r.value}</span>
+                <span className={`font-display font-medium ${ours ? "text-[clamp(28px,4vw,44px)] text-gold-ink" : "text-[clamp(18px,2.2vw,24px)]"}`}>{r.value}</span>
               </div>
               <div className="relative mt-2 h-3 bg-rule">
                 <span
@@ -106,7 +106,7 @@ function QuestionLift() {
                       <span className="relative block h-5 flex-1 bg-rule">
                         <span className={`bar-grow absolute inset-y-0 left-0 ${gi === 0 ? "bg-signal" : "bg-ink"}`} style={{ width: `${pct}%` }} />
                       </span>
-                      <span className={`w-[13ch] flex-none font-display text-[15px] font-medium ${gi === 0 ? "text-signal-ink" : ""}`}>
+                      <span className={`w-[13ch] flex-none font-display text-[15px] font-medium ${gi === 0 ? "text-gold-ink" : ""}`}>
                         {pct}% · {value} of {g.searches}
                       </span>
                     </span>
@@ -132,7 +132,7 @@ function AiAnswers() {
             <div key={r.name}>
               <div className="flex items-baseline justify-between gap-6">
                 <span className="text-[13px] uppercase tracking-[0.1em] text-ink-soft">{r.name}</span>
-                <span className={`font-display font-medium ${ours ? "text-[clamp(28px,4vw,44px)] text-signal" : "text-[clamp(18px,2.2vw,24px)]"}`}>
+                <span className={`font-display font-medium ${ours ? "text-[clamp(28px,4vw,44px)] text-gold-ink" : "text-[clamp(18px,2.2vw,24px)]"}`}>
                   {r.value} of {d.max}
                 </span>
               </div>

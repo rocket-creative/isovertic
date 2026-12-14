@@ -2,7 +2,7 @@
 // no decoration that does not encode information. Every label is real text so it reads without CSS.
 
 const ink = "currentColor";
-const signal = "#0AB1FF";
+const signal = "#2F6690";
 
 export function InlineDiagram({ name }: { name: string }) {
   if (name === "vendor-stack") return <VendorStack />;
