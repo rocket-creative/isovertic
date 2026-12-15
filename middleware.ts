@@ -9,6 +9,8 @@ const livePaths = new Set<string>([
   "/",
   // Where Stripe returns a buyer after paying.
   "/thanks",
+  // Unlisted public sector page, sent by direct link on bids (2026-12-15). Not in the nav, footer or sitemap.
+  "/public-sector",
   ...primaryNav.map((l) => l.href),
   ...footerCols.flatMap((c) => c.items.map(([, href]) => href)),
 ]);
