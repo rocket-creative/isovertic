@@ -104,7 +104,7 @@ export const publishedOffers: readonly { name: string; price: number; unit?: str
   { name: "Research Page, one page, one time", price: 1295 },
   { name: "Findability Build, up to 15 pages, one time", price: 5995 },
   { name: "Full Build, up to 40 pages, one time in two payments", price: 9995 },
-  { name: "Care plan", price: 50, unit: "a month and up" },
+  { name: "Care plan", price: 95, unit: "a month and up" },
   { name: "Extra page", price: 250 },
 ];
 
