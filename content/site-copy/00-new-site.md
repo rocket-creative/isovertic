@@ -1,6 +1,6 @@
 | | | | | | | | | | | | | | | | | | | | | # The new site, December 2026: home, stages, pricing, team, contact
 
-[Written December 6, 2026 from the campaign "Your money belongs in the lab". Source notes: Isovertic Website Rewrite/planning/campaign-money-belongs-in-the-lab-2026-12-06.md and homepage-copy-draft-2026-12-06.md. No hyphens or dashes anywhere in copy. Kristen and her team shape the language and oversee final wording; never write that anyone here checks or validates a client's science.]
+[Team roles updated December 15, 2026: scientists check what Google and AI assistants say against what the client published; engineers code to the standards they read. Written December 6, 2026 from the campaign "Your money belongs in the lab". Source notes: Isovertic Website Rewrite/planning/campaign-money-belongs-in-the-lab-2026-12-06.md and homepage-copy-draft-2026-12-06.md. No hyphens or dashes anywhere in copy. Kristen and her team shape the language and oversee final wording; never write that anyone here checks or validates a client's science.]
 
 # HOME
 
@@ -85,7 +85,7 @@ Stat row:
 
 ### Why it costs less
 
-AI can write the page. AI can design the page. We use it for that too, and that is why we cost a fraction of an agency. You pay for what those tools cannot do: language our scientists have shaped, a build our engineers stand behind, and a record that gets you found.
+AI can write the page. AI can design the page. We use it for that too, and that is why we cost a fraction of an agency. You pay for what those tools cannot do: scientists who check that Google and AI show your science the way you published it, engineers who code your site to the standards they read, and a record that gets you found.
 
 ### Get found first
 
@@ -138,17 +138,17 @@ H2: How it works: check, fix, check again
 
 H2: Scientists on the words. Engineers on the build.
 
-AI is one of our tools. People do the work: a team of scientists on the language, a team of engineers on the build, and you talk to both. Kristen Coughlin leads our scientists and George Stoff leads our engineers. They lead every engagement themselves, and you talk to them, not to an account manager.
+AI is one of our tools. People do the work. Our scientists check what Google and AI assistants say about your science against what you have published, and catch anything invented or misstated. Our engineers build the site and code it to the standards Google and AI assistants read, so the correct information is there to find. Kristen Coughlin leads our scientists and George Stoff leads our engineers. They lead every engagement themselves, and you talk to them, not to an account manager.
 
 ### Kristen Coughlin and our scientists
 
-Molecular biology and translational research sales. Kristen and her team shape the language so a business reader and another scientist both understand it, and oversee the final wording so it matches what you publish.
+Molecular biology and translational research sales. Kristen and her team compare what Google and AI assistants say about your work with what you have published, and flag anything an AI invented or Google got wrong. They shape the language so a business reader and another scientist both understand it, and oversee the final wording so it matches what you publish.
 
 Link: Meet the team
 
 ### George Stoff and our engineers
 
-Web, software and implementation. George and his team build the pages, the structure and the automation that carry the work, and make sure the next step works on the device people are holding.
+Web, software and implementation. George and his team build the site, put the correct information in front of Google, and code every page to the standards Google and AI assistants read: structured data, a clear page structure, and public profiles that agree with each other. That is how you get found when someone looks you up.
 
 Link: Meet the team
 
@@ -213,7 +213,7 @@ That is most of what we do. Every build is a new website made to be found in Goo
 $5,995 for a Findability Build, or $9,995 in two payments for a Full Build. Both one time, for a scope we agree in writing before anything starts. Then a care plan from $95 a month. No retainer and no long contract.
 
 **Why is it so much less than an agency?**
-We use AI for the production work, the same way anyone can, and we do not carry an account team that a retainer has to pay for. What you pay for is the part AI cannot do: language our scientists have shaped and a build our engineers stand behind. Early on, the money you save belongs in the lab.
+We use AI for the production work, the same way anyone can, and we do not carry an account team that a retainer has to pay for. What you pay for is the part AI cannot do: scientists who check that Google and AI show your science the way you published it, and engineers who code your site to the standards they read. Early on, the money you save belongs in the lab.
 
 ## Call to action
 
@@ -907,7 +907,7 @@ Each build is one fee for a scope we agree in writing. Care plans run month to m
 An early researcher who wants one clear page about the work needs the Research Page. Most labs, new ventures and teams heading into a raise need the Findability Build. Product teams and funded companies with more pages, proof and purchasing paths usually need the Full Build. If you are not sure, start with a search and we will tell you.
 
 **Why is it so much less than an agency?**
-We use AI for the production work and we do not carry an account team that a retainer has to pay for. You pay for language our scientists have shaped and a build our engineers stand behind.
+We use AI for the production work and we do not carry an account team that a retainer has to pay for. You pay for scientists who check that Google and AI show your science the way you published it, and engineers who code your site to the standards they read.
 
 ## Call to action
 
@@ -948,7 +948,7 @@ Kristen trained as a molecular biologist, with graduate laboratory work at Stony
 
 After that she ran institutional operations at the Yale School of Medicine, where she saw how a research institution decides who to work with: by looking you up.
 
-That is the job she does here. Kristen and her team of scientists shape the language so an investor and another scientist can both follow it, and oversee the final wording so it matches what you publish. Your own team approves every word before anything goes public.
+That is the job she does here. Kristen and her team of scientists check what Google and AI assistants say about your science against what you have published, and catch anything invented or misstated. They shape the language so an investor and another scientist can both follow it, and oversee the final wording so it matches what you publish. Your own team approves every word before anything goes public.
 
 Small print: Kristen previously worked at ingenious targeting laboratory, now an Isovertic client. She steps out of account decisions where a conflict is possible.
 
@@ -960,7 +960,7 @@ Image: /images/people/george-stoff.webp | Portrait of George Stoff.
 
 George has built software for more than 30 years, and for most of them he has also run his own company. He is the person who designs the page, writes the code that runs it, and then answers for whether it brought in business, because it was his business. He founded Rocket Creative, the company behind Isovertic, and has run go to market work for healthcare, pharma, biotech, medical device and life science companies.
 
-Most agencies split those jobs between a designer, a developer and an account manager who never meet. George does all three on the same page, and his team of engineers builds to the standard he set: fast, readable by Google and AI assistants, secure, and working on the phone in your visitor's hand.
+Most agencies split those jobs between a designer, a developer and an account manager who never meet. George does all three on the same page, and his team of engineers builds to the standard he set: coded to the standards Google and AI assistants read, so the correct information about you is there to find, and fast, secure and working on the phone in your visitor's hand.
 
 ## Why a new agency
 
