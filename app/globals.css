@@ -58,7 +58,8 @@
 /* Layout metrics start at the phone and step up. Fixed chrome, hero offsets and
    anchor scrolling all measure from these, so a height change happens in one place. */
 :root {
-  --header-h: 4rem;
+  --banner-h: 36px; /* PitchFest strip in the header; set to 0px when content/site-nav.ts promoBanner is null. */
+  --header-h: calc(4rem + var(--banner-h));
   --bottom-bar-h: 3.5rem;
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
@@ -67,7 +68,7 @@
   --tap: 48px;
 }
 @media (min-width: 1024px) {
-  :root { --header-h: 4.75rem; --bottom-bar-h: 0px; }
+  :root { --header-h: calc(4.75rem + var(--banner-h)); --bottom-bar-h: 0px; }
 }
 
 html {
@@ -618,3 +619,7 @@ h1, h2, h3 { text-wrap: balance; }
 .stat-figure--gold { color: var(--color-gold-ink); }
 .stat-figure--full { color: var(--color-navy); }
 .stat-item--gold { border-top-color: var(--color-gold) !important; border-top-width: 2px; }
+/* PitchFest offer strip, the first line of the fixed header. */
+.promo-banner { display: flex; align-items: center; justify-content: center; gap: 14px; height: var(--banner-h); padding: 0 16px; background: var(--color-gold); color: var(--color-ink); font-size: 13px; font-weight: 500; letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; }
+.promo-cta { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.promo-banner:hover .promo-cta { text-decoration-thickness: 2px; }

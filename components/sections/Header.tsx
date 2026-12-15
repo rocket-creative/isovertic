@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { BrandLogo } from "@/components/ui/Logo";
 import { site } from "@/lib/site";
-import { headerCta, primaryNav } from "@/content/site-nav";
+import { headerCta, primaryNav, promoBanner } from "@/content/site-nav";
 
 const links = primaryNav;
 
@@ -60,6 +60,13 @@ export function Header() {
           scrolled ? "bg-background/85 backdrop-blur" : "bg-transparent"
         } ${scrolled ? "border-b border-rule lg:border-b-0" : "border-b border-transparent"}`}
       >
+        {promoBanner && (
+          <Link href={promoBanner.href} className="promo-banner">
+            <span className="hidden sm:inline">{promoBanner.long}</span>
+            <span className="sm:hidden">{promoBanner.short}</span>
+            <span className="promo-cta">{promoBanner.cta} <span aria-hidden="true">→</span></span>
+          </Link>
+        )}
         <div className="gutter mx-auto max-w-[1440px]">
           <div className="flex h-16 items-center justify-between lg:h-[4.75rem]">
             <Link href="/" className="-ml-1 flex min-h-11 items-center px-1 select-none" aria-label={`${site.name} home`}>
