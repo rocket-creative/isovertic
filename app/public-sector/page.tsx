@@ -110,12 +110,19 @@ export default function PublicSector() {
           <h2 className="font-display text-h2 font-medium">Tell us what you&rsquo;re building.</h2>
           <p className="mt-4 max-w-[62ch] leading-relaxed text-ink/90">
             Send us the solicitation or a short description of the work. Isovertic is the delivery team. Contracts and
-            invoices are issued by Rocket Creative LLC.
+            invoices are issued by our parent company,{" "}
+            <a href="https://www.rocketcreative.net/" className="underline decoration-gold decoration-2 underline-offset-4">
+              Rocket Creative LLC
+            </a>
+            , which builds websites, databases and secure systems for towns, cities and public agencies.
           </p>
-          <div className="mt-8">
+          <div className="mt-8 flex flex-wrap items-center gap-6">
             <Link href="/contact" className="btn btn-solid">
               Contact Isovertic <Arrow />
             </Link>
+            <a href="https://www.rocketcreative.net/" className="cta-link">
+              See our full public sector capabilities <Arrow />
+            </a>
           </div>
         </RevealBlock>
       </Section>
