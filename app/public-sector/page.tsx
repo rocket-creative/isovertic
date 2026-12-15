@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { PageHero, Section } from "@/components/sections/Shell";
 import { RevealBlock } from "@/components/ui/RevealBlock";
 import { Arrow } from "@/components/ui/Arrow";
-import { title, description, build, steps, demo, controls } from "@/content/public-sector";
+import { title, description, h1, lead, ai, build, steps, demo, controls } from "@/content/public-sector";
 
 // Public sector capabilities page, 2026-12-15. Unlisted: not in the navigation, the footer or the sitemap,
 // and noindex until George approves it for search. It is sent by direct link to evaluators on bids.
@@ -21,8 +21,8 @@ export default function PublicSector() {
     <>
       <PageHero
         eyebrow="Public sector"
-        h1="Websites people can use. Systems your team can run."
-        lead="Isovertic builds searchable websites, staff managed publishing tools and private resource libraries for public serving organizations. We can show a working prototype early, so your team can test the important steps before committing to a build."
+        h1={h1}
+        lead={lead}
         cta={
           <Link href="/contact" className="btn btn-solid">
             Tell us what you&rsquo;re building <Arrow />
@@ -39,6 +39,20 @@ export default function PublicSector() {
             <RevealBlock key={b.h} className="border-t border-ink pt-5">
               <h3 className="font-display text-h3 font-medium">{b.h}</h3>
               <p className="mt-3 leading-relaxed text-ink/90">{b.p}</p>
+            </RevealBlock>
+          ))}
+        </div>
+      </Section>
+
+      <Section label="AI" tone="navy">
+        <RevealBlock>
+          <h2 className="font-display text-h2 font-medium text-paper">{ai.h}</h2>
+        </RevealBlock>
+        <div className="mt-10 grid gap-10 md:grid-cols-3">
+          {ai.points.map(([h, p]) => (
+            <RevealBlock key={h} className="border-t-2 border-gold pt-5">
+              <h3 className="font-display text-h3 font-medium text-paper">{h}</h3>
+              <p className="mt-3 leading-relaxed text-paper/85">{p}</p>
             </RevealBlock>
           ))}
         </div>

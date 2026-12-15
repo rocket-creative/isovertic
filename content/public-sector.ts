@@ -4,8 +4,22 @@
 
 export const title = "Public Sector Websites and Staff Portals | Isovertic";
 export const description =
-  "Isovertic builds searchable websites, staff publishing tools and private resource libraries for public serving organizations, with a working prototype early.";
+  "Isovertic builds public sector websites, staff publishing tools and private resource libraries. AI makes the build faster and costs less; people review every step.";
 
+export const h1 = "Websites people can use. Systems your team can run.";
+export const lead = [
+  "We use AI to build faster and for less, with real people reviewing and deciding at every step. Isovertic builds searchable websites, staff publishing tools and private resource libraries for public serving organizations.",
+  "You see a working prototype early, so your team can test the important steps before committing to a build.",
+];
+
+export const ai = {
+  h: "AI is one of our tools. People do the work.",
+  points: [
+    ["Faster", "AI handles the repetitive work: the content inventory, redirect maps, first drafts of templates and test scripts. That is how you get a working prototype in front of your staff early."],
+    ["Costs less", "Fewer hours go to routine work, so more of the budget goes to the parts that need judgment: your workflows, your content and your users."],
+    ["People at every step", "Our engineers review every page and every line of code before it ships, and your staff approve each stage. Nothing AI produces goes live without a person checking it."],
+  ],
+};
 
 export const build = [
   {
@@ -24,7 +38,7 @@ export const build = [
 
 export const steps = [
   ["Agree on outcomes", "We write down what the work must do and the tests that will show it does."],
-  ["Build one real workflow", "We build the hardest representative workflow first, so you see it working early."],
+  ["Build one real workflow", "We build the hardest representative workflow first, using AI for speed and an engineer to review every part of it."],
   ["Test with your staff", "Your team uses it and tells us what breaks before anything is final."],
   ["Migrate and launch in stages", "Content moves in planned batches, with a fallback for each step."],
   ["Hand it over", "We document who owns what and train the people who will run it."],
