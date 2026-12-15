@@ -16,12 +16,12 @@ Eyebrow: For life science and healthtech teams, from first pitch to product sale
 H1: AI can write the page. AI can design the page. We get you found.
 
 Subhead:
-We build websites for life science and healthtech teams, so investors, partners and buyers who look you up in Google or an AI assistant find your work, understand it and reach the right person. One fee from $1,295, paid once. No monthly retainer.
+Our scientists and engineers build websites for life science and healthtech teams, so investors, partners and buyers who look you up in Google or an AI assistant find your work, understand it and reach the right person. One fee from $1,295, paid once. No monthly retainer.
 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $1,295 · No monthly retainer
+Trust line: Written by scientists · Built by engineers · One fee from $1,295 · No monthly retainer
 
 ## Where is your research right now
 
@@ -138,7 +138,7 @@ H2: How it works: check, fix, check again
 
 H2: Scientists on the words. Engineers on the build.
 
-Kristen Coughlin leads our team of scientists. George Stoff leads our team of engineers. They lead every engagement themselves, and you talk to them, not to an account manager.
+AI is one of our tools. People do the work: a team of scientists on the language, a team of engineers on the build, and you talk to both. Kristen Coughlin leads our scientists and George Stoff leads our engineers. They lead every engagement themselves, and you talk to them, not to an account manager.
 
 ### Kristen Coughlin and our scientists
 
@@ -285,7 +285,7 @@ Every project starts with a question you cannot stop thinking about. When someon
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
+Trust line: Written by scientists · Built by engineers · One fee from $1,295
 
 ## Watch
 
@@ -360,7 +360,7 @@ Your research is progressing, but your website may look out of date. To an inves
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
+Trust line: Written by scientists · Built by engineers · One fee from $1,295
 
 ## Watch
 
@@ -435,7 +435,7 @@ You have a result, and the version going around is a headline. Readers cannot te
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
+Trust line: Written by scientists · Built by engineers · One fee from $1,295
 
 ## Watch
 
@@ -510,7 +510,7 @@ AI may find your paper but not know that you are looking for a partner. A clear 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
+Trust line: Written by scientists · Built by engineers · One fee from $1,295
 
 ## Watch
 
@@ -584,7 +584,7 @@ They liked the pitch. Now they need to confirm the science, the team and where t
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
+Trust line: Written by scientists · Built by engineers · One fee from $1,295
 
 ## Watch
 
@@ -664,7 +664,7 @@ AI may know your lab and your papers, but not the company you just formed. Peopl
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · One fee from $1,295
+Trust line: Written by scientists · Built by engineers · One fee from $1,295
 
 ## Watch
 
@@ -737,7 +737,7 @@ After a demo, buyers look for specifications, evidence and pricing information. 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Scientists on the words · Engineers on the build · Full Build $9,995 in two payments
+Trust line: Written by scientists · Built by engineers · Full Build $9,995 in two payments
 
 ## Watch
 
