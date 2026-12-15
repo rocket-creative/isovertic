@@ -15,8 +15,8 @@ export const headerCta = { href: "/contact", label: "See what AI says" } as cons
 
 // Sitewide offer strip above the header. Set to null to remove it.
 export const promoBanner: { long: string; short: string; href: string; cta: string } | null = {
-  long: "Met us at PitchFest? Take $1,000 off a Findability Build or Full Build.",
-  short: "Met us at PitchFest? $1,000 off your build.",
+  long: "Met us at PitchFest? Take $1,000 off a Findability Build or Full Build through December 31.",
+  short: "PitchFest: $1,000 off your build until Dec 31.",
   href: "/contact",
   cta: "Claim it",
 };

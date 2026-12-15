@@ -62,8 +62,8 @@ export function Header() {
       >
         {promoBanner && (
           <Link href={promoBanner.href} className="promo-banner">
-            <span className="hidden sm:inline">{promoBanner.long}</span>
-            <span className="sm:hidden">{promoBanner.short}</span>
+            <span className="hidden md:inline">{promoBanner.long}</span>
+            <span className="md:hidden">{promoBanner.short}</span>
             <span className="promo-cta">{promoBanner.cta} <span aria-hidden="true">→</span></span>
           </Link>
         )}

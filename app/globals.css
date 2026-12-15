@@ -623,3 +623,5 @@ h1, h2, h3 { text-wrap: balance; }
 .promo-banner { display: flex; align-items: center; justify-content: center; gap: 14px; height: var(--banner-h); padding: 0 16px; background: var(--color-gold); color: var(--color-ink); font-size: 13px; font-weight: 500; letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; }
 .promo-cta { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
 .promo-banner:hover .promo-cta { text-decoration-thickness: 2px; }
+@media (max-width: 400px) { .promo-banner { font-size: 12px; gap: 10px; padding: 0 12px; } }
+@media (max-width: 340px) { .promo-banner { font-size: 11px; gap: 8px; padding: 0 8px; } }
