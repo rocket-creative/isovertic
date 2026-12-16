@@ -135,7 +135,7 @@ Button: Get my free AI and Google search
 URL: /guides/agency-retainer-vs-one-fee
 Published: 2026-12-07
 Title tag: Agency Retainer or One Fee? Biotech Website Cost Compared | Isovertic
-Meta description: Another agency's $3,000 a month retainer is $36,000 a year. A Findability Build is $5,995 once. When a retainer is worth it, when it is not, and what to ask.
+Meta description: Compare a fixed website build with ongoing agency work. See Isovertic's build and optional care costs, and what to ask before you sign.
 Primary query: agency retainer vs one time fee. Secondary: marketing retainer biotech, is a marketing retainer worth it, one time website fee, website retainer cost.
 
 ## Hero
@@ -145,20 +145,19 @@ Eyebrow: Guide · Comparison
 H1: Agency retainer or one fee: which one fits a biotech?
 
 Subhead:
-A retainer fits work that never ends, such as advertising you manage every week. A website is mostly built once. At about $3,000 a month, another agency's retainer is $36,000 a year; a Findability Build is $5,995 once, and the difference stays in the lab.
+A retainer can fit recurring work such as weekly advertising. A fixed build covers an agreed project. Compare the work and the total cost before you choose.
 
 ## The comparison
 
 H2: Side by side
 
-| | Isovertic, one fee | Other agencies, monthly retainer |
+| | Fixed website build | Ongoing services |
 |---|---|---|
-| First year cost | $5,995 or $9,995 | About $36,000 |
-| What you own at the end | The site, the words and the code | Usually the site; ask about the rest |
-| When you can stop | Any time after launch | Read the notice period |
-| Best for | A site that has to be right and found | Ongoing campaigns, ads, frequent content |
+| What it pays for | An agreed scope and launch | Recurring work such as content or campaign management |
+| Isovertic example | Findability Build: $5,995 once | Optional website care: $95, $195 or $395 a month |
+| First year example | $5,995 for the build alone | $7,135 for the same build plus 12 months of $95 Care |
 
-Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
+Small print: Compare matching scopes. Website care is not the same as a marketing retainer.
 
 ## When a retainer makes sense
 
@@ -194,7 +193,7 @@ H2: Questions about retainers and one time fees
 For ongoing work such as advertising, it can be. For a website that is built once, a one time fee usually costs far less over a year.
 
 **How much is a typical marketing retainer?**
-Other agencies' published monthly plans for AI search optimization run about $3,000 a month as of December 2026, and full service retainers often cost more.
+Prices depend on the work included. Ask for a written scope, the monthly fee, and anything billed separately.
 
 **What happens after a one time build?**
 You own the site. You can update it yourself, or choose a care plan from $95 a month.
@@ -433,7 +432,7 @@ Eyebrow: Research · December 2026
 H1: We checked 100 biotech startup websites. Here is what investors and AI assistants see.
 
 Subhead:
-We took 100 US biotech, medtech, diagnostics and research tools startups that announced a pre seed, seed or Series A round, or launched as a spinout, between January 2025 and November 2026. On December 7, 2026 we ran seventeen checks on each home page, the way a search crawler reads it. 98 sites answered. The median passed 14.5 of 17. Only 8 passed every check.
+We took 100 US biotech, medtech, diagnostics and research tools startups that announced a pre seed, seed or Series A round, or launched as a spinout, between January 2025 and November 2026. On December 7, 2026 we attempted to check all 100 homepages. We scored the 98 that responded within eight seconds. The median passed 14.5 of 17 checks, and eight passed every check.
 
 ## Key findings
 
@@ -469,7 +468,7 @@ H2: How many sites passed each check
 | The page title says what you do | 68% |
 | Organization data for search engines | 43% |
 
-Small print: Percentages of the 98 sites that answered. Two sites did not answer within 8 seconds and are left out.
+Small print: Percentages use the 98 responding sites as the denominator. The two that timed out after eight seconds were excluded, not counted as fails.
 
 ## By type of company
 
@@ -499,7 +498,7 @@ H2: Method
 
 - **Sample.** 100 US headquartered companies in therapeutics (49), medtech (20), diagnostics (12), research tools (10) and platform biotech (9), each with a pre seed, seed or Series A round or a spinout launch announced between January 2025 and November 2026, taken from press releases, trade press and public funding trackers. We publish totals only, never company names.
 - **Check.** One automated pass on December 7, 2026, reading each public home page, robots.txt and sitemap without running JavaScript, the way most crawlers do. The code is the same code behind our free website check.
-- **Limits.** We checked home pages only, so a site with organization data or a team page elsewhere may be counted as missing it. A pass means the thing is present, not that it is good. Nothing here measures whether an AI assistant names a company.
+- **Limits.** We checked home pages only, so a site with organization data or a team page elsewhere may be counted as missing it. A pass records whether a check met its threshold, not the quality of the site. These tests do not measure accessibility compliance, Google rankings, or AI mentions.
 
 ## Questions
 
@@ -561,15 +560,15 @@ Small print: Recorded December 7, 2026 in Chrome, not signed in, from Long Islan
 
 ## The finding
 
-H2: The questions buyers type outperform the product pages
+H2: In this sample, questions did better than the other searches
 
-Nine of the 62 searches were plain questions and comparisons rather than model names: how long a knockout takes, conditional versus conventional, in house versus outsourced breeding, what a floxed allele is. They did better than the rest of the set on every measure we counted.
+Nine of the 62 searches were plain questions and comparisons rather than model names: how long a knockout takes, conditional versus conventional, in house versus outsourced breeding, what a floxed allele is. They did better than the rest of the set on the three measures we counted. There were only nine question and comparison queries.
 
 Diagram: question-lift
 
-One result makes the same point from the other side. The search "who makes custom knockout mice" does not put ingenious on page one at all, and Google's AI Mode still answers it by naming ingenious targeting laboratory as a United States supplier. The AI reads the guides even where the ranking has not arrived.
+One result makes the same point from the other side. The search "who makes custom knockout mice" does not put ingenious on page one at all, and Google's AI Mode still answers it by naming ingenious targeting laboratory as a United States supplier. We did not establish which page caused AI Mode to name the company.
 
-So the pages that answer a question in plain words are pulling more weight than the catalog pages, and they are the cheaper pages to write. That is where the next stage of the work goes.
+That makes plain-language guides worth testing next. This snapshot does not show that the guides caused the difference.
 
 ## Where it leads
 
@@ -581,7 +580,7 @@ H2: First on Google, with no ads
 - **"speed expansion mouse breeding"** first. Both AI answers name ingenious.
 - **"mouse model company Long Island"** first. Both AI answers name ingenious.
 - **"reporter knockin mouse"** first. The AI Overview points readers to the ingenious guide.
-- **"HA tag knockin mouse"** first. Both AI answers name ingenious.
+- **"HA tag knockin mouse"** first. The AI Overview links genetargeting.com; AI Mode names ingenious.
 - **"cDNA knockin mouse"** first. The AI Overview cites ingenious three times.
 - **"conditional knockin mouse"** first. Both AI answers cite ingenious.
 - **"Cre driver line mouse"** first. AI Mode names ingenious.
@@ -597,7 +596,7 @@ Third on Google: "CTLA4 humanized mouse", "IL6 conditional knockout mouse", "GFP
 
 H2: What Google's AI said
 
-Google answers many of these searches twice, once in the AI Overview above the results and once in AI Mode. We read both on every search and recorded whether ingenious was named or cited.
+Google answers many of these searches twice, once in the AI Overview above the results and once in AI Mode. We recorded mentions, citations and links separately in the full table. The counts include any of those appearances, including links without a name.
 
 Diagram: ai-answers
 
@@ -605,15 +604,15 @@ Twice, Google's AI named the company with a garbled name, writing "geneTargeter"
 
 ## What we built
 
-H2: A page for every model, and an answer for every question
+H2: What the catalog and guides cover
 
-- A page for each gene, model type and service, written from the ingenious catalog.
+- Pages organized by gene, model type and service, based on the ingenious catalog.
 - Guides and comparisons that answer the questions buyers type before they are ready to ask for a quote.
-- Plain answers on every page: what the model is, which background, how it ships, how to ask for a quote.
+- Catalog pages that show the model, its listed availability and how to ask for a quote.
 - Structured data that tells Google and AI assistants what each model is and who supplies it.
-- Links from each model to published papers that used ingenious models.
+- Links to published research where sources were available.
 
-Kristen Coughlin's team of scientists shaped the language. George Stoff's team of engineers built the catalog.
+Kristen Coughlin led scientific editorial review. George Stoff led the build.
 
 ## Full results: where ingenious appears and where it does not
 
@@ -621,7 +620,7 @@ H2: Where it has landed, and where it has not
 
 Strongest, after the questions: reporter models, tag knockins and allele design. Six of the thirteen first places sit here, plus the knockin searches further down the table. These are the pages written straight from the ingenious catalog. Then breeding and colony work: backcrossing is first, cohort breeding second, and Google's AI names ingenious on both.
 
-27 of the 62 searches do not show ingenious on page one. Being specific about which ones is the point of this page.
+Of the 62 searches, 13 ranked first, 15 ranked second or third, seven ranked elsewhere on page one, and 27 (44%) did not place on page one.
 
 - Broad category searches go to the largest providers: "knockout mouse model", "knockin mouse model", "humanized mouse model", "humanized mouse model company", "custom knockout mouse".
 - Five single genes do not place: PD1, PD L1, IL4, CD3E and ACE2.
@@ -706,7 +705,7 @@ Rank is the free web result position on Google page one. The word none means ing
 
 H2: November to December
 
-In November 2026, ingenious was the first free result for "CTLA4 humanized mouse model" and ranked above The Jackson Laboratory for "IL6 conditional knockout mouse". On December 7 those two searches put ingenious third. Rankings move, which is why every result here carries the date it was recorded, and why we count again.
+On December 7, ingenious ranked third in organic Google results for "CTLA4 humanized mouse" and "IL6 conditional knockout mouse". The November screenshots are earlier examples, not a matched baseline: they use different wording or a different result type.
 
 Image: /images/proof/ctla4-google-first-free-result.jpg | Google results for CTLA4 humanized mouse model, recorded November 2026. ingenious targeting laboratory is the first free result.
 Image: /images/proof/il6-knockout-google-ai-listed-first.jpg | Google AI answer on where to buy an IL6 conditional knockout mouse, recorded November 2026. ingenious is listed first under commercial suppliers.
@@ -715,9 +714,11 @@ Image: /images/proof/il6-knockout-google-ai-listed-first.jpg | Google AI answer 
 
 H2: In their words
 
-"We have worked with several independent marketers and digital marketing firms over the years, with mixed results. Working with George Stoff and the Isovertic team was a meaningful change. They were responsive, easy to work with, and substantially improved our online visibility and the volume of qualified inbound leads."
+"Working with George Stoff and the Isovertic team was a meaningful change."
 
 Paul Sheiffele, President, ingenious targeting laboratory
+
+Disclosure: Kristen Coughlin previously worked at ingenious targeting laboratory. She steps out of account decisions where a conflict is possible.
 
 ## Why one name
 
@@ -731,9 +732,9 @@ Where we cannot name a client, we publish the method instead, or we count someth
 
 H2: What this does and does not show
 
-This is where ingenious appeared on one day, across 62 searches we chose from its catalog, its services and the questions its buyers ask. It does not promise that another company will rank or be named by an AI tool, and we do not promise that to any client. We build what is in our hands, record the results with a date, and show you what changed, the misses with the wins.
+This is a one-day snapshot of 62 searches selected from the client’s catalog, services and buyer questions. There is no comparable pre-engagement baseline, and the question subset has just nine searches. The results show where ingenious appeared, not that the build caused the rankings or increased leads.
 
-Small print: Kristen Coughlin previously worked at ingenious targeting laboratory. She steps out of account decisions where a conflict is possible. Searches run on Google in the United States, signed out, from Long Island, New York.
+Small print: Searches run on Google in the United States, signed out, from Long Island, New York.
 
 ## Call to action
 

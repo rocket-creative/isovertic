@@ -2,10 +2,10 @@ export const site = {
   name: "Isovertic",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://isovertic.com",
   description:
-    "Isovertic gets life science researchers, spinouts and product teams found when investors, collaborators and buyers look them up. Scientists on the words, engineers on the build. One fee from $1,295, not a monthly retainer.",
+    "Isovertic gets life science researchers, spinouts and product teams found when investors, collaborators and buyers look them up. Kristen leads scientific review and George leads design and development. Fixed-price builds from $1,295; ongoing support is optional.",
   locality: "Long Island, New York",
   // The date the page copy last changed. Used by the sitemap and by each page's structured data.
-  copyUpdated: "2026-12-14",
+  copyUpdated: "2026-12-16",
   founder: "George Stoff",
   linkedin: "https://www.linkedin.com/in/george-stoff-b1826971",
   entity: "ISOVERTIC is an assumed name of Rocket Creative LLC.",

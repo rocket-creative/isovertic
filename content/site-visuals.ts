@@ -26,8 +26,8 @@ export const searchBoardDiagram = {
   label: "Where ingenious appeared across 62 searches, recorded December 7, 2026",
   tiers: [
     { name: "First on Google", count: 13, tone: "first" },
-    { name: "Second or third", count: 14, tone: "top" },
-    { name: "Elsewhere on page one", count: 8, tone: "page" },
+    { name: "Second or third", count: 15, tone: "top" },
+    { name: "Elsewhere on page one", count: 7, tone: "page" },
     { name: "Not on page one", count: 27, tone: "off" },
   ],
 } as const;
@@ -46,12 +46,12 @@ export const questionLiftDiagram = {
   rows: [
     { name: "On page one", values: [7, 28] },
     { name: "First on Google", values: [3, 10] },
-    { name: "Named or cited in an AI answer", values: [6, 27] },
+    { name: "Mentioned or linked in an AI answer", values: [6, 27] },
   ],
 } as const;
 
 export const aiAnswerDiagram = {
-  label: "How often Google's two AI answers named or cited ingenious, of 62 searches",
+  label: "How often Google's two AI answers mentioned or linked to ingenious, of 62 searches",
   max: 62,
   rows: [
     { name: "AI Overview", value: 29 },

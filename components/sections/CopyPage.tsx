@@ -285,7 +285,8 @@ function relatedLinks(path: string): (readonly [string, string])[] {
   if (path === "/" || path === "/contact") return [];
   const cols: readonly { items: readonly (readonly [string, string])[] }[] = footerCols;
   const column = cols.find((c) => c.items.some(([, href]) => href === path));
-  const siblings = (column?.items ?? []).filter(([, href]) => href !== path && !href.startsWith("/paperbrief")).slice(0, 5);
+  const candidates = (column?.items ?? []).filter(([, href]) => href !== path && !href.startsWith("/paperbrief"));
+  const siblings = path === "/stages" || path.startsWith("/stages/") ? candidates : candidates.slice(0, 5);
   const always = cols.flatMap((c) => c.items).filter(([, href]) => ["/stages", "/pricing", "/contact"].includes(href));
   const seen = new Set<string>([path]);
   return [...siblings, ...always].filter(([, href]) => (seen.has(href) ? false : (seen.add(href), true)));

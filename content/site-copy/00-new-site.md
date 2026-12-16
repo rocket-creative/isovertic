@@ -6,7 +6,7 @@
 
 URL: /
 Title tag: Get Found by Investors, Partners and Buyers | Isovertic
-Meta description: When an investor, a collaborator or a buyer looks up your research, they find it, understand it and reach you. One fee from $1,295, not a retainer.
+Meta description: Websites for life science teams. Help investors, collaborators and buyers find and understand your work. Fixed-price builds from $1,295; support is optional.
 Primary query: get found by investors life science. Secondary: life science research visibility, biotech startup website, spinout website, life science marketing agency.
 
 ## Hero
@@ -16,12 +16,12 @@ Eyebrow: For life science and healthtech teams, from first pitch to product sale
 H1: AI can write the page. AI can design the page. We get you found.
 
 Subhead:
-Our scientists and engineers build websites for life science and healthtech teams, so investors, partners and buyers who look you up in Google or an AI assistant find your work, understand it and reach the right person. One fee from $1,295, paid once. No monthly retainer.
+We build websites that help investors, partners and buyers find your work, understand it and reach the right person. Kristen Coughlin leads scientific review. George Stoff leads design and development. The build has a fixed fee starting at $1,295. Ongoing support is optional.
 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
 
-Trust line: Written by scientists · Built by engineers · One fee from $1,295 · No monthly retainer
+Trust line: Scientific review led by Kristen · Design and development led by George · Fixed-price builds from $1,295
 
 ## Where is your research right now
 
@@ -74,45 +74,38 @@ Video: /video/stages/isovertic-stage-05.mp4 /video/stages/isovertic-stage-05-ver
 
 ## The money
 
-H2: One fee. No monthly retainer.
+H2: One fee for the build. Support is optional.
 
-Our Findability Build is $5,995, paid once, for a website of up to 15 pages that Google and AI assistants can read. Many agencies charge for this kind of work every month instead, with published plans starting around $3,000 a month. Early on, every dollar is a research dollar, and your money belongs in the lab.
+Our Findability Build is $5,995 for a website of up to 15 pages. You can pay in full or in two installments. The build does not require a monthly retainer.
 
-Stat row:
-- **$5,995** our fee for a Findability Build, paid once
-- **$0** a month after launch, because there is no retainer
-- **$95** a month for an optional care plan, month to month
+| | Cost |
+|---|---|
+| Findability Build | $5,995, one time |
+| With 12 months of optional Care | $7,135 total ($5,995 for the build plus $1,140 for Care) |
+| Optional care plans | $95, $195 or $395 a month |
 
-### Why it costs less
-
-AI can write the page. AI can design the page. We use it for that too, and that is why we cost a fraction of an agency. You pay for what those tools cannot do: scientists who check that Google and AI show your science the way you published it, engineers who code your site to the standards they read, and a record that gets you found.
+The build and ongoing services are different things. If you are comparing bids, compare the scope, who owns the site, and what monthly support includes.
 
 ### Get found first
 
-Before you pay for advertising, make sure your public information is accurate and up to date. Get found first. Then decide what else is worth paying for.
+Before you pay for advertising, make sure your public information is accurate and up to date. Then decide what else is worth paying for.
 
-| | The usual agency | Isovertic |
-|---|---|---|
-| What you pay | About $3,000 every month | $5,995, once |
-| How you pay | A monthly retainer | One fee |
-| Priced for | Marketing budgets | Research budgets |
-| Who does the work | An account team | Scientists and engineers |
-| What you get | Reports on visibility | A record an investor can follow to you |
-
-Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
+Link: See pricing
 
 ## Proof
 
 H2: A site we rebuilt: ingenious targeting laboratory
 
-"We have worked with several independent marketers and digital marketing firms over the years, with mixed results. Working with George Stoff and the Isovertic team was a meaningful change. They were responsive, easy to work with, and substantially improved our online visibility and the volume of qualified inbound leads."
+"Working with George Stoff and the Isovertic team was a meaningful change."
 
 Paul Sheiffele, President, ingenious targeting laboratory
+
+Disclosure: Kristen Coughlin previously worked at ingenious targeting laboratory. She steps out of account decisions where a conflict is possible.
 
 On December 7, 2026 we ran 62 searches a buyer of ingenious targeting laboratory might type. ingenious appeared in Google's AI answers for 33 of them, was on page one for 35, and was the first free result for 13. Results like these change over time, which is why we record the date and check again, and why the case study shows the misses too.
 
 Image: /images/proof/genetargeting-home.jpg | The ingenious targeting laboratory home page at genetargeting.com, recorded November 2026.
-Image: /images/proof/il6-knockout-google-ai-listed-first.jpg | Google AI Mode answering where to buy an IL6 conditional knockout mouse, recorded November 2026. ingenious targeting laboratory is listed first under commercial suppliers.
+In that December 7 snapshot, ingenious was the third organic result for each of these exact queries: "CTLA4 humanized mouse" and "IL6 conditional knockout mouse".
 
 Link: Read the ingenious case study
 
@@ -120,9 +113,9 @@ Link: Read the ingenious case study
 
 H2: We checked 100 biotech startup websites
 
-In December 2026 we ran seventeen checks on the home pages of 100 US biotech startups that raised money in 2025 and 2026. 57% were missing the website code that tells search engines who the company is (organization data). 32% had a page title that was only the company name. Only 8 of the 98 sites that answered passed every check.
+On December 7, 2026 we tried 100 US biotech and related startup homepages. We scored the 98 that responded within eight seconds. Of those, 57% had no organization data for search engines, 32% used only the company name as the page title, and eight passed all 17 checks.
 
-Run the same seventeen checks on your own site, free, in about ten seconds.
+Try the free checker, or read the study for all 17 checks, the method, and what the results do not measure.
 
 Button: Free website check · Read the study
 
@@ -132,27 +125,25 @@ H2: How it works: check, fix, check again
 
 1. **We check what AI and Google say about you.** Real searches, on a phone, as an investor, a collaborator and a buyer. We record what came back, on what date, and where it led.
 2. **We fix what we found.** Writing, structure, status and the contact path. Our scientists oversee the final wording so it matches your own published material, and what goes out says what your science says, in language a business reader and another scientist both understand.
-3. **We check again, on a schedule.** Then we hand you the same report, dated, so you can see what changed and what still needs work.
+3. **We check again at launch.** Every build includes a dated launch check. The Full Build also includes a 90-day recheck; optional care plans have their own schedules.
 
 ## The team
 
-H2: Scientists on the words. Engineers on the build.
+H2: Who does the work
 
-AI is one of our tools. People do the work. Our scientists check what Google and AI assistants say about your science against what you have published, and catch anything invented or misstated. Our engineers build the site and code it to the standards Google and AI assistants read, so the correct information is there to find. Kristen Coughlin leads our scientists and George Stoff leads our engineers. They lead every engagement themselves, and you talk to them, not to an account manager.
+Kristen Coughlin reviews the scientific language against your published evidence. George Stoff leads design, software development and implementation. You work directly with them. We use AI to help with production; people review the work and your team approves what goes public.
 
-### Kristen Coughlin and our scientists
+### Kristen Coughlin: scientific review
 
-Molecular biology and translational research sales. Kristen and her team compare what Google and AI assistants say about your work with what you have published, and flag anything an AI invented or Google got wrong. They shape the language so a business reader and another scientist both understand it, and oversee the final wording so it matches what you publish.
-
-Link: Meet the team
-
-### George Stoff and our engineers
-
-Web, software and implementation. George and his team build the site, put the correct information in front of Google, and code every page to the standards Google and AI assistants read: structured data, a clear page structure, and public profiles that agree with each other. That is how you get found when someone looks you up.
+Kristen is a trained molecular biologist with experience in translational research sales. She helps explain what the evidence shows, what is still uncertain, and why the work matters.
 
 Link: Meet the team
 
-Closing line: Scientific and technical expertise on one team
+### George Stoff: design and development
+
+George leads the site build, from structure and accessibility to metadata and clear contact paths.
+
+Link: Meet the team
 
 ## Pricing
 
@@ -168,7 +159,7 @@ H2: Three website packages, each with a one time fee
 | Searches checked at launch | Included | Included | Included |
 | Searches rechecked at 90 days | | | Included |
 
-Then keep it running with a care plan from $95 a month. No retainer and no long contract.
+Keep it running yourself, or choose a month-to-month care plan from $95. The build fee does not include ongoing care.
 
 Button: See pricing
 
@@ -204,13 +195,13 @@ Most of our clients do. The question is whether an investor who starts at your n
 You can, and AI is good at a first draft. It also makes things up, including in the hidden code that tells Google and AI assistants who you are, and nobody notices until a wrong answer comes back. We use the same tools, with more than 30 years of building websites for Google behind them, and nothing goes live until a person has checked it. A diagnostic computer did not replace mechanics. It changed what a good mechanic does.
 
 **Will a free search turn into a big bill?**
-No. The search is free and you owe nothing. If we find gaps worth fixing, you get one fixed price in writing, $5,995 or $9,995, for a scope we agree before anything starts. No retainer, and no list of surprise repairs.
+No. The search is free and you owe nothing. If we find gaps worth fixing, you get a fixed price in writing for the package and scope we agree on before anything starts. No retainer, and no list of surprise repairs.
 
 **We just want our website redone.**
 That is most of what we do. Every build is a new website made to be found in Google and read by AI assistants, not only to look good.
 
 **What does it cost?**
-$5,995 for a Findability Build, or $9,995 in two payments for a Full Build. Both one time, for a scope we agree in writing before anything starts. Then a care plan from $95 a month. No retainer and no long contract.
+A Research Page is $1,295, a Findability Build is $5,995, and a Full Build is $9,995. These are fixed build prices, with payment options on the pricing page. Optional care plans start at $95 a month.
 
 **Why is it so much less than an agency?**
 We use AI for the production work, the same way anyone can, and we do not carry an account team that a retainer has to pay for. What you pay for is the part AI cannot do: scientists who check that Google and AI show your science the way you published it, and engineers who code your site to the standards they read. Early on, the money you save belongs in the lab.
@@ -619,7 +610,7 @@ PitchBook, Crunchbase and Dealroom each offer their own route to correct a profi
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $5,995, one time. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year, money that comes straight out of the raise you are working on.
+A Findability Build is $5,995 for the agreed scope. Optional ongoing care is priced separately.
 
 Button: See pricing
 
@@ -851,18 +842,17 @@ For larger work. Two payments: half to start, half at launch. For a product team
 
 Button: Get my free AI and Google search
 
-## One fee, not a retainer
+## Build fee and optional support
 
-H2: One fee. No monthly retainer.
+H2: What you pay in the first year
 
-Our price is $5,995 or $9,995, paid once. Many agencies sell this work as a monthly retainer instead, with published plans starting around $3,000 a month, which comes to $36,000 over a year. Your money belongs in the lab.
+| Package | One-time build | Total with 12 months of optional Care |
+|---|---|---|
+| Research Page | $1,295 | $2,435 |
+| Findability Build | $5,995 | $7,135 |
+| Full Build | $9,995 | $11,135 |
 
-Stat row:
-- **$5,995** our fee for the Findability Build, paid once
-- **$3,000** a month, where other agencies' published plans start
-- **$30,005** what you keep in the first year by paying once
-
-Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
+Small print: This example uses the $95/month Care plan for 12 months ($1,140). Care is optional and billed month to month. Care Plus and Care Pro are priced separately below. Build and monthly services are not like-for-like quotes.
 
 ## Care plans
 
@@ -930,10 +920,10 @@ Note for George and Kristen: the stories below use only facts already on the sit
 
 Eyebrow: Team
 
-H1: Scientists on the words. Engineers on the build.
+H1: Meet the people who lead your project.
 
 Subhead:
-Isovertic is new, and we say so. Kristen Coughlin leads our team of scientists. George Stoff leads our team of engineers. They lead every engagement themselves, and you talk to them, not to an account manager.
+Kristen Coughlin leads scientific review. George Stoff leads design and development. You work directly with them, not through an account manager.
 
 Primary button: See what AI and Google say about you
 Secondary button: See pricing
@@ -948,7 +938,7 @@ Kristen trained as a molecular biologist, with graduate laboratory work at Stony
 
 After that she ran institutional operations at the Yale School of Medicine, where she saw how a research institution decides who to work with: by looking you up.
 
-That is the job she does here. Kristen and her team of scientists check what Google and AI assistants say about your science against what you have published, and catch anything invented or misstated. They shape the language so an investor and another scientist can both follow it, and oversee the final wording so it matches what you publish. Your own team approves every word before anything goes public.
+Kristen checks claims against what you have published and helps explain the work in language an investor and another scientist can both follow. Your team approves what goes public.
 
 Small print: Kristen previously worked at ingenious targeting laboratory, now an Isovertic client. She steps out of account decisions where a conflict is possible.
 
@@ -960,13 +950,13 @@ Image: /images/people/george-stoff.webp | Portrait of George Stoff.
 
 George has built software for more than 30 years, and for most of them he has also run his own company. He is the person who designs the page, writes the code that runs it, and then answers for whether it brought in business, because it was his business. He founded Rocket Creative, the company behind Isovertic, and has run go to market work for healthcare, pharma, biotech, medical device and life science companies.
 
-Most agencies split those jobs between a designer, a developer and an account manager who never meet. George does all three on the same page, and his team of engineers builds to the standard he set: coded to the standards Google and AI assistants read, so the correct information about you is there to find, and fast, secure and working on the phone in your visitor's hand.
+Most agencies split those jobs between a designer, a developer and an account manager who never meet. George leads the design and the build, including how the site works on a phone and how search tools read it.
 
 ## Why a new agency
 
 H2: Why we can charge less
 
-We are a startup, and that is the point. We do not have a large account team, so we charge one fee instead of a retainer. We use AI for the production work, so most of our builds go live in a few weeks. And we publish our prices, which most agencies in this field do not.
+We are a startup, and that is the point. We do not have a large account team, so we charge one fee instead of a retainer. We use AI to help with production, not to replace review. We agree on your scope and launch timeline in writing. Our package prices are public.
 
 We are new, so our client list is short, and most of it is work we are not free to name. Healthcare and life science clients protect unpublished findings and intellectual property, so almost everything we build sits behind a confidentiality agreement. ingenious targeting laboratory agreed to let us publish theirs, and our study of 100 biotech startup websites names no company at all, so anyone can read it.
 
@@ -983,7 +973,7 @@ A writer who sounds scientific is easy to hire. So is a developer. What is rare 
 
 H2: Your money belongs in the lab
 
-AI can write the page. AI can design the page. We use it for that too, and that is why we cost a fraction of an agency. Early on, every dollar is a research dollar, so we charge one fee instead of a monthly retainer.
+We use AI for parts of the production work, and people review what goes live. For the website, we agree on a fixed build fee. Ongoing support is optional.
 
 Button: See pricing
 
@@ -1015,7 +1005,7 @@ Send us a name, a lab, a project or a product. We check what AI and Google say a
 
 Choice (required, one of):
 - A free search: show me what AI and Google say, and what is missing
-- A price for a Findability Build or a Full Build
+- A price for a Research Page, a Findability Build or a Full Build
 - Something else
 
 Fields:
@@ -1035,7 +1025,7 @@ Under the button: We use this to run your search and to reply to you. We do not 
 H2: What happens next
 
 - **Free search:** we check what AI and Google say about you, the way an investor, a partner or a buyer would, and send you a dated record of what came back and what is missing, within 24 hours. A person runs every search by hand.
-- **A price:** you get a fixed price in writing for the Findability Build or the Full Build, with anything outside the scope noted.
+- **A price:** you get a fixed price in writing for the package that fits, with anything outside the scope noted.
 - **Other questions:** our team will reply by email.
 
 ## Other ways to reach us

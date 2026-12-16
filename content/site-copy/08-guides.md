@@ -46,7 +46,7 @@ H2: For diagnostics, research tools, contract research and digital health teams
 
 H2: Before you hire anyone
 
-- **Agency retainer or one fee?** What $36,000 a year buys, and when a retainer is worth it. Link: Retainer or one fee
+- **Agency retainer or one fee?** How to compare a fixed build with ongoing monthly services. Link: Retainer or one fee
 - **Agency, freelancer or do it yourself?** Who writes the science, and what investors and AI assistants see. Link: Agency freelancer or DIY
 - **Free website check.** Seventeen checks on your own site, in about ten seconds. Link: Website check
 
@@ -130,7 +130,7 @@ Kristen Coughlin's team of scientists shapes the language so an investor and ano
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $5,995, one time, for up to 15 pages. A Full Build is $9,995 in two payments, for up to 40 pages. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year, money that comes out of the raise you are working on.
+A Findability Build is $5,995, one time, for up to 15 pages. A Full Build is $9,995 in two payments, for up to 40 pages. Optional website care starts at $95 a month, billed separately.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -602,7 +602,7 @@ Link: Funding
 
 H2: One fee. Your money belongs in the lab.
 
-A Findability Build is $5,995, one time. Another agency's monthly retainer, at published rates of about $3,000 a month, is $36,000 a year.
+A Findability Build is $5,995, one time. The build is fixed-price, and ongoing care is optional.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -671,7 +671,7 @@ H2: What you can control
 
 H2: One fee. Your money belongs in the lab.
 
-All five are part of every build. A Findability Build is $5,995, one time. A Full Build is $9,995 in two payments. Another agency's monthly AI search plan, at published rates of about $3,000 a month, is $36,000 a year.
+All five are part of every build. A Findability Build is $5,995, one time. A Full Build is $9,995 in two payments. Compare the price and scope separately from any ongoing marketing services.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 
@@ -814,7 +814,7 @@ It happens all the time. Founders who are careful scientists often leave their o
 
 H2: One fee. Their money belongs in the lab.
 
-A Findability Build is $5,995, one time, against about $36,000 a year for another agency's monthly retainer at published rates. For a company you have backed, that difference stays in the research.
+A Findability Build is $5,995, one time. Ongoing website care is optional, and recurring marketing is a separate decision.
 
 Small print: Comparison based on publicly listed monthly plans for AI search optimization as of December 2026.
 

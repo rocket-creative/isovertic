@@ -39,6 +39,7 @@ const MOVED: [string, string][] = [
   ["/answers", "/about"],
   ["/results", "/about"],
   ["/compare", "/pricing"],
+  ["/web-development", "/pricing"],
   ["/audit", "/pricing"],
   ["/start", "/contact"],
   ["/services", "/pricing"],

@@ -33,6 +33,7 @@ export function Footer() {
         <div className="mt-12 border-t border-paper/15 pt-6 sm:mt-16 flex flex-wrap gap-x-6 text-[13px] text-paper/60">
           <a href={`mailto:${site.email}`} className="flex min-h-[44px] items-center hover:text-paper sm:min-h-0">{site.email}</a>
           <a href={`tel:${site.phone}`} className="flex min-h-[44px] items-center hover:text-paper sm:min-h-0">{site.phone.replace("+1-", "")}</a>
+          <p className="py-2 sm:py-0">{site.address.street}, {site.address.locality}, {site.address.region} {site.address.postalCode}</p>
         </div>
       </div>
     </footer>
