@@ -932,7 +932,7 @@ Secondary button: See pricing
 
 H2: Kristen Coughlin: molecular biology and life science sales
 
-Image: Portrait photo of Kristen Coughlin, head and shoulders, plain background.
+Image: /images/people/kristen-coughlin.webp | Portrait of Kristen Coughlin.
 
 Kristen trained as a molecular biologist, with graduate laboratory work at Stony Brook University. She then moved into life science sales. For more than ten years she sold translational research products, including years at ingenious targeting laboratory, which builds custom mouse models for researchers. Her job was to understand what a scientist needed before the scientist finished explaining it, and to say it back in words a purchasing office would approve.
 

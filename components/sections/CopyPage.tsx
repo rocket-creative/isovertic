@@ -367,9 +367,12 @@ export function CopyPageView({ path, sent, problem, tool }: { path: string; sent
       {sections.map((s, i) => {
         const navy = closes && i === last;
         const isForm = s.blocks.some((b) => b.type === "fields");
+        // Keep the two team portraits beside their biographies on wide screens and above the copy on phones.
+        const portrait = path === "/about" ? s.blocks.find((b): b is Extract<CopyBlock, { type: "image" }> => b.type === "image" && Boolean(b.src?.startsWith("/images/people/"))) : undefined;
         // Image slots written one after another sit side by side as one row.
         const rows: { b: (typeof s.blocks)[number]; bi: number; run: number }[] = [];
         s.blocks.forEach((b, bi) => {
+          if (b === portrait) return;
           const prev = rows[rows.length - 1];
           const media = (t: string) => t === "image" || t === "video";
           if (media(b.type) && prev && media(prev.b.type) && prev.bi + prev.run === bi) prev.run += 1;
@@ -412,6 +415,11 @@ export function CopyPageView({ path, sent, problem, tool }: { path: string; sent
                   </div>
                   {body}
                 </form>
+              ) : portrait ? (
+                <div className="mt-8 grid items-start gap-8 md:grid-cols-[minmax(0,280px)_minmax(0,1fr)] lg:grid-cols-[300px_minmax(0,1fr)] lg:gap-12">
+                  <ImageSlot brief={portrait.brief} src={portrait.src} ratio="portrait" className="mx-auto w-full max-w-[300px] md:mx-0 [&_img]:aspect-[4/5] [&_img]:object-cover [&_img]:object-[center_35%]" />
+                  <div className="min-w-0 [&>*:first-child]:mt-0">{body}</div>
+                </div>
               ) : body}
               {s.faqs && (
                 <div className="mt-10 max-w-[72ch]">
