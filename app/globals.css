@@ -567,7 +567,7 @@ textarea.field { min-height: 96px; resize: vertical; }
 .paper-action:hover { color: var(--color-ink); }
 .paper-action--signal { color: var(--color-signal-ink); }
 .paper-filter { display: inline-flex; gap: 8px; min-height: var(--tap); align-items: center; margin-bottom: -1px; border-bottom: 2px solid transparent; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; }
-.paper-filter--on { border-bottom-color: var(--color-signal); }
+.paper-filter--on { border-bottom-color: var(--color-signal-ink); color: var(--color-signal-ink); font-weight: 600; }
 .draft { margin-top: 12px; }
 .draft > summary { display: inline-flex; align-items: center; list-style: none; }
 .draft > summary::-webkit-details-marker { display: none; }
