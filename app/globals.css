@@ -7,11 +7,12 @@
   --color-navy: #0F2C3F;
   --color-slate: color-mix(in oklab, #8A8A8A 60%, var(--color-paper) 40%);
   --color-slate-soft: color-mix(in oklab, #8A8A8A 16%, var(--color-paper) 84%);
-  --color-signal: #A9D2E7;
-  --color-signal-ink: #2F6690;
-  --color-blue: #2F6690;
-  --color-highlight: #315F6E;
-  --color-highlight-ink: #315F6E;
+  --color-signal: #0AB1FF;
+  --color-signal-ink: #00699D;
+  --color-blue: #00699D;
+  --color-highlight: #0AB1FF;
+  --color-tier-gray: #D0D3D5;
+  --color-highlight-ink: #00699D;
   --color-paper: #F5F4F0;
   --color-bright: #FFFFFF;
   --color-rule: #E0DED8;
@@ -447,7 +448,7 @@ textarea.field { min-height: 96px; resize: vertical; }
 .prose-iso ol { list-style: decimal; }
 .prose-iso ul { list-style: disc; }
 .prose-iso li { margin: 0 0 0.6em; padding-left: 0.2em; }
-.prose-iso a { text-decoration: underline; text-decoration-color: var(--color-highlight); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.prose-iso a { text-decoration: underline; text-decoration-color: var(--color-highlight-ink); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .prose-iso a:hover { color: var(--color-navy); }
 .prose-iso em { font-style: italic; }
 .prose-iso-table { margin: 0 0 1.6em; }
@@ -508,7 +509,8 @@ textarea.field { min-height: 96px; resize: vertical; }
 @media (max-width: 767px) { .board { grid-template-columns: repeat(9, 1fr); gap: 5px; } }
 .board-cell { display: block; aspect-ratio: 1; border-radius: 2px; }
 .board-key { display: block; width: 13px; height: 13px; flex: none; border-radius: 2px; }
-.board-first { background: var(--color-signal); }
+.board-first { background: var(--color-highlight-ink); }
+.bg-signal.bar-grow { background: var(--color-highlight-ink); }
 .board-top { background: var(--color-navy); }
 .board-page { background: color-mix(in oklab, var(--color-ink) 32%, transparent); }
 .board-off { border: 1px solid var(--color-rule); }
@@ -578,8 +580,8 @@ textarea.field { min-height: 96px; resize: vertical; }
 /* Headings break into even lines, so no heading ends on a single stranded word. */
 h1, h2, h3 { text-wrap: balance; }
 
-/* Deep blue on paper; ice blue on dark backgrounds. */
-.tone-navy, .bg-navy { --color-signal-ink: var(--color-signal); }
+/* Accessible deep blue on paper; exact logo blue on dark backgrounds. */
+.tone-navy, .bg-navy { --color-signal-ink: var(--color-signal); --color-highlight-ink: var(--color-signal); }
 .text-signal, .hover\:text-signal:hover, .group:hover .group-hover\:text-signal { color: var(--color-signal-ink); }
 .\!text-signal { color: var(--color-signal-ink) !important; }
 
@@ -606,21 +608,23 @@ h1, h2, h3 { text-wrap: balance; }
   .stage-title { font-size: 18px; }
 }
 
-/* The Findability Build uses muted teal with light text. */
-:root { --tier-starter: var(--color-blue); --tier-full: var(--color-navy); --tier-featured: var(--color-highlight); --tier-featured-ink: var(--color-highlight-ink); }
-.stage-price[data-tier="starter"] { background: var(--tier-starter); }
+/* Approved tiers: cool gray, exact logo blue, and navy. */
+:root { --tier-starter: var(--color-tier-gray); --tier-full: var(--color-navy); --tier-featured: var(--color-highlight); --tier-featured-ink: var(--color-highlight-ink); }
+.stage-price[data-tier="starter"] { background: var(--tier-starter); color: var(--color-navy); }
 .stage-price[data-tier="full"] { background: var(--tier-full); }
-.stage-price[data-tier="featured"] { background: var(--tier-featured); }
-.hx-price-row[data-tier="starter"] .hx-price { color: var(--tier-starter); }
+.stage-price[data-tier="featured"] { background: var(--tier-featured); color: var(--color-navy); }
+.hx-price-row[data-tier="starter"] .hx-price { color: var(--color-navy); }
+.hx-price-row[data-tier="starter"] .hx-price-box { background: var(--tier-starter); color: var(--color-navy); }
 .hx-price-row[data-tier="featured"] .hx-price { color: var(--tier-featured-ink); }
-.hx-price-row[data-tier="featured"] .hx-price-box { border-color: var(--tier-featured); }
+.hx-price-row[data-tier="featured"] .hx-price-box { background: var(--tier-featured); color: var(--color-navy); border-color: var(--tier-featured-ink); }
+.hx-price-row[data-tier="full"] .hx-price-box { background: var(--tier-full); color: var(--color-paper); border-color: var(--tier-full); }
 /* Our own prices in a stat row take their tier colour. */
-.stat-figure--starter { color: var(--color-blue); }
+.stat-figure--starter { color: var(--color-navy); }
 .stat-figure--featured { color: var(--color-highlight-ink); }
 .stat-figure--full { color: var(--color-navy); }
-.stat-item--featured { border-top-color: var(--color-highlight) !important; }
+.stat-item--featured { border-top-color: var(--color-highlight-ink) !important; }
 /* PitchFest offer strip, the first line of the fixed header. */
-.promo-banner { display: flex; align-items: center; justify-content: center; gap: 14px; height: var(--banner-h); padding: 0 16px; background: var(--color-highlight); color: var(--color-paper); font-size: 13px; font-weight: 500; letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; }
+.promo-banner { display: flex; align-items: center; justify-content: center; gap: 14px; height: var(--banner-h); padding: 0 16px; background: var(--color-navy); color: var(--color-paper); font-size: 13px; font-weight: 500; letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; }
 .promo-cta { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
 .promo-banner:hover .promo-cta { text-decoration-thickness: 2px; }
 @media (max-width: 400px) { .promo-banner { font-size: 12px; gap: 10px; padding: 0 12px; } }

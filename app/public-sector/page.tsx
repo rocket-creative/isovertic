@@ -100,7 +100,7 @@ export default function PublicSector() {
         </RevealBlock>
         <ul className="mt-8 max-w-[72ch] space-y-4">
           {controls.map((c) => (
-            <li key={c} className="border-l-2 border-highlight pl-4 leading-relaxed text-ink/90">{c}</li>
+            <li key={c} className="border-l-2 border-highlight-ink pl-4 leading-relaxed text-ink/90">{c}</li>
           ))}
         </ul>
       </Section>
@@ -111,7 +111,7 @@ export default function PublicSector() {
           <p className="mt-4 max-w-[62ch] leading-relaxed text-ink/90">
             Send us the solicitation or a short description of the work. Isovertic is the delivery team. Contracts and
             invoices are issued by our parent company,{" "}
-            <a href="https://www.rocketcreative.net/" className="underline decoration-highlight decoration-2 underline-offset-4">
+            <a href="https://www.rocketcreative.net/" className="underline decoration-highlight-ink decoration-2 underline-offset-4">
               Rocket Creative LLC
             </a>
             , which builds websites, databases and secure systems for towns, cities and public agencies.
