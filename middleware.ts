@@ -16,11 +16,34 @@ const livePaths = new Set<string>([
 ]);
 
 // Retired 2026-12-06 with the new site: each old page goes to the live page that answers the same need.
+// Exact matches are evaluated before broader retired sections. Do not send old articles to an unrelated
+// hub or to another retired URL. Search Console historically reported those as redirect/404 exclusions.
+const EXACT_MOVED = new Map<string, string>([
+  ["/industries/startups", "/guides/biotech-startup-website"],
+  ["/answers/how-do-i-get-my-company-cited-by-chatgpt", "/guides/biotech-found-in-chatgpt"],
+  ["/answers/how-much-does-a-life-science-marketing-agency-cost", "/guides/agency-retainer-vs-one-fee"],
+  ["/field-notes/how-to-get-cited-by-ai-search", "/guides/biotech-found-in-chatgpt"],
+]);
+// Withdrawn offers and medical-marketing compliance documents have no equivalent current page.
+// Keep their deliberate retirement explicit, without creating misleading or generic redirects.
+const EXACT_GONE = new Set([
+  "/compliance/baa-request",
+  "/compliance/sensitive-data-governance",
+  "/compliance/hipaa-posture",
+  "/review-status",
+  "/answers/how-long-does-mlr-review-take",
+  "/answers/what-happens-in-the-first-90-days",
+  "/answers/what-is-the-difference-between-baseline-and-catalyst",
+  "/answers/what-is-a-claim-library",
+  "/answers/do-social-posts-need-mlr-review",
+  "/answers/what-content-should-a-biotech-publish-monthly",
+]);
+
 const MOVED: [string, string][] = [
   // Printed on the conference cards as a QR code, so it must keep landing somewhere useful.
   ["/what-is-isovertic", "/about"],
   ["/ai-visibility-audit", "/pricing"],
-  ["/ai-search-optimization-life-sciences", "/pricing"],
+  ["/ai-search-optimization-life-sciences", "/guides/biotech-found-in-chatgpt"],
   ["/life-science-website-redesign", "/life-science-website-design"],
   ["/biotech-website-design", "/life-science-website-design"],
   ["/biotech-website-cost", "/guides/biotech-website-cost"],
@@ -33,7 +56,7 @@ const MOVED: [string, string][] = [
   ["/diagnostics-marketing", "/guides/diagnostics-startup-website"],
   ["/medical-device-marketing", "/guides/medical-device-startup-website"],
   ["/medical-device-launch-marketing", "/guides/medical-device-startup-website"],
-  ["/cdmo-marketing", "/stages/selling-a-real-product"],
+  ["/cdmo-marketing", "/guides/cdmo-website"],
   ["/biotech-marketing", "/life-science-marketing-agency"],
   ["/life-science-consulting-marketing", "/life-science-marketing-agency"],
   ["/answers", "/about"],
@@ -60,6 +83,9 @@ export function middleware(request: NextRequest) {
   if (path.startsWith("/api/") || (request.method !== "GET" && request.method !== "HEAD"))
     return new NextResponse("This address does not accept submissions.", { status: 503 });
   if (!livePaths.has(path)) {
+    const exact = EXACT_MOVED.get(path);
+    if (exact) return NextResponse.redirect(new URL(exact, request.url), 301);
+    if (EXACT_GONE.has(path)) return new NextResponse(gonePage, { status: 410, headers: { "Content-Type": "text/html; charset=utf-8" } });
     const moved = MOVED.find(([from]) => under(path, from));
     if (moved) return NextResponse.redirect(new URL(moved[1], request.url), 301);
     if (GONE.some((g) => under(path, g))) return new NextResponse(gonePage, { status: 410, headers: { "Content-Type": "text/html; charset=utf-8" } });
