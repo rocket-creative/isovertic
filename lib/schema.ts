@@ -200,13 +200,13 @@ export function offersLd(name: string, offers: { name: string; price: number; un
 export function agencyLd(a: { description: string; knowsAbout: readonly string[]; offers: readonly { name: string; price: number; unit?: string }[] }) {
   return {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    // ProfessionalService is deprecated. The brand is an organization; individual profiles are separate Person nodes.
+    "@type": "Organization",
     "@id": orgId,
     name: "Isovertic",
     alternateName: "ISOVERTIC",
     legalName: site.legalName,
     url: site.url,
-    sameAs: [site.linkedin],
     logo: imageLd("logo"),
     image: imageLd("og"),
     description: a.description,
@@ -217,7 +217,6 @@ export function agencyLd(a: { description: string; knowsAbout: readonly string[]
     employee: people.filter((p) => p.slug === "george-stoff" || p.slug === "kristen-coughlin").map((p) => personRef(p.slug)),
     knowsAbout: a.knowsAbout,
     areaServed: { "@type": "Country", name: "United States" },
-    priceRange: "$1,295, $5,995 or $9,995, one time. Care plans from $95 a month.",
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Published prices",
