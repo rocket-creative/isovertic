@@ -7,12 +7,11 @@
   --color-navy: #0F2C3F;
   --color-slate: color-mix(in oklab, #8A8A8A 60%, var(--color-paper) 40%);
   --color-slate-soft: color-mix(in oklab, #8A8A8A 16%, var(--color-paper) 84%);
-  --color-signal: #C9A227;
+  --color-signal: #A9D2E7;
   --color-signal-ink: #2F6690;
-  --color-brass: #C9A227;
   --color-blue: #2F6690;
-  --color-gold: #C9A227;
-  --color-gold-ink: #7A5C00;
+  --color-highlight: #315F6E;
+  --color-highlight-ink: #315F6E;
   --color-paper: #F5F4F0;
   --color-bright: #FFFFFF;
   --color-rule: #E0DED8;
@@ -265,12 +264,12 @@ textarea.field { min-height: 96px; resize: vertical; }
 .hx-bar-ours { width: 6.5%; background: var(--color-navy); }
 .hx-value { font-family: var(--font-display); font-weight: 600; font-size: 18px; white-space: nowrap; }
 .hx-value-ours { font-size: 38px; line-height: 1; letter-spacing: -0.02em; color: var(--color-navy); }
-.hx-prices { display: grid; gap: 10px; }
-.hx-price-row { display: grid; grid-template-columns: minmax(104px, auto) 1fr; align-items: stretch; gap: 14px; }
+.hx-prices { display: grid; grid-auto-rows: 1fr; gap: 10px; }
+.hx-price-row { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: stretch; gap: 14px; }
 .hx-price { font-family: var(--font-display); font-weight: 600; font-size: 34px; line-height: 1; letter-spacing: -0.02em; color: var(--color-navy); align-self: center; white-space: nowrap; }
 .hx-price-box { border: 1px solid var(--color-rule); border-radius: 4px; background: var(--color-bright); padding: 10px 14px; font-size: 14px; line-height: 1.4; }
 .hx-price-box strong { display: block; font-family: var(--font-display); font-weight: 600; font-size: 15px; }
-@media (max-width: 767px) { .hx-price { font-size: 26px; } .hx-price-row { grid-template-columns: 88px 1fr; gap: 10px; } .hx-price-box { font-size: 13px; padding: 8px 10px; } }
+@media (max-width: 767px) { .hx-price { font-size: 26px; } .hx-price-row { grid-template-columns: 86px minmax(0, 1fr); gap: 10px; } .hx-price-box { font-size: 13px; padding: 8px 10px; } }
 .hx-note { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--color-rule); font-size: 13px; line-height: 1.45; color: var(--color-ink-soft); }
 .hx-flow { display: grid; gap: 14px; }
 @media (min-width: 768px) { .hx-flow { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 34px; } }
@@ -448,7 +447,7 @@ textarea.field { min-height: 96px; resize: vertical; }
 .prose-iso ol { list-style: decimal; }
 .prose-iso ul { list-style: disc; }
 .prose-iso li { margin: 0 0 0.6em; padding-left: 0.2em; }
-.prose-iso a { text-decoration: underline; text-decoration-color: var(--color-gold); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.prose-iso a { text-decoration: underline; text-decoration-color: var(--color-highlight); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .prose-iso a:hover { color: var(--color-navy); }
 .prose-iso em { font-style: italic; }
 .prose-iso-table { margin: 0 0 1.6em; }
@@ -528,7 +527,7 @@ textarea.field { min-height: 96px; resize: vertical; }
 .tone-navy h2 { font-size: clamp(30px, 4.6vw, 64px); max-width: none; }
 
 .btn-solid { box-shadow: inset 0 0 0 0 var(--color-signal); transition: box-shadow 450ms var(--ease-out-soft), color 300ms var(--ease-hover); }
-.btn-solid:hover { opacity: 1; box-shadow: inset 32em 0 0 0 var(--color-gold); color: var(--color-ink); }
+.btn-solid:hover { opacity: 1; box-shadow: inset 32em 0 0 0 var(--color-signal); color: var(--color-navy); }
 .btn-solid svg { transition: transform 300ms var(--ease-out-soft); }
 .btn-solid:hover svg { transform: translateX(5px); }
 
@@ -579,14 +578,14 @@ textarea.field { min-height: 96px; resize: vertical; }
 /* Headings break into even lines, so no heading ends on a single stranded word. */
 h1, h2, h3 { text-wrap: balance; }
 
-/* Blue used as text is the tier blue #2F6690 (about 5.6 to 1 on paper). Gold #C9A227 is the fill and rule accent; as text on paper it uses #7A5C00. On navy, gold reads well as text, so it comes back there. */
+/* Deep blue on paper; ice blue on dark backgrounds. */
 .tone-navy, .bg-navy { --color-signal-ink: var(--color-signal); }
 .text-signal, .hover\:text-signal:hover, .group:hover .group-hover\:text-signal { color: var(--color-signal-ink); }
 .\!text-signal { color: var(--color-signal-ink) !important; }
 
 /* Research stages as rows: number, box, price square (George, 2026-12-14). */
 .stage-rows { display: grid; gap: 12px; list-style: none; padding: 0; margin: 0; }
-.stage-row { display: grid; grid-template-columns: 72px 1fr 150px; gap: 14px; align-items: stretch; }
+.stage-row { display: grid; grid-template-columns: 72px minmax(0, 1fr) 150px; gap: 14px; align-items: stretch; }
 .stage-num { font-family: var(--font-display); font-weight: 600; font-size: 64px; line-height: 1; color: var(--color-navy); align-self: center; text-align: center; }
 .stage-box { display: block; border: 1px solid var(--color-rule); border-radius: 4px; background: var(--color-paper); padding: 16px 20px; color: inherit; text-decoration: none; }
 .stage-box:hover { border-color: var(--color-navy); }
@@ -594,34 +593,54 @@ h1, h2, h3 { text-wrap: balance; }
 .stage-title { display: block; margin-top: 4px; font-family: var(--font-display); font-weight: 600; font-size: 20px; line-height: 1.25; }
 .stage-line { display: block; margin-top: 6px; font-size: 15px; line-height: 1.45; }
 .stage-who { color: var(--color-ink-soft); }
-.stage-price { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: var(--color-navy); color: var(--color-paper); border-radius: 4px; padding: 12px; aspect-ratio: 1 / 1; }
+.stage-price { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: var(--color-navy); color: var(--color-paper); border-radius: 4px; padding: 12px; aspect-ratio: 1 / 1; inline-size: 100%; align-self: center; }
 .stage-price-value { font-family: var(--font-display); font-weight: 600; font-size: 28px; line-height: 1; letter-spacing: -0.02em; }
-.stage-price-name { margin-top: 8px; font-size: 12px; line-height: 1.3; opacity: 0.85; }
+.stage-price-name { margin-top: 8px; font-size: 13px; line-height: 1.35; }
 @media (max-width: 767px) {
-  .stage-row { grid-template-columns: 44px 1fr; gap: 10px; }
+  .stage-row { grid-template-columns: 44px minmax(0, 1fr); gap: 10px; }
   .stage-num { font-size: 40px; align-self: start; padding-top: 10px; }
-  .stage-price { grid-column: 2; aspect-ratio: auto; flex-direction: row; justify-content: space-between; padding: 10px 14px; }
-  .stage-price-name { margin-top: 0; }
+  .stage-price { grid-column: 2; aspect-ratio: auto; display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: center; gap: 12px; min-block-size: 4.5rem; padding: 10px 14px; text-align: start; }
+  .stage-price-name { margin-top: 0; text-align: end; text-wrap: pretty; }
+  .stage-price-value { font-size: clamp(1.3rem, 5.6vw, 1.75rem); white-space: nowrap; }
   .stage-box { padding: 14px 16px; }
   .stage-title { font-size: 18px; }
 }
 
-/* Price tiers (George, 2026-12-14): shades of blue, with gold on the $5,995 Findability Build. */
-:root { --tier-starter: var(--color-blue); --tier-full: var(--color-navy); --tier-gold: var(--color-gold); --tier-gold-ink: var(--color-gold-ink); }
+/* The Findability Build uses muted teal with light text. */
+:root { --tier-starter: var(--color-blue); --tier-full: var(--color-navy); --tier-featured: var(--color-highlight); --tier-featured-ink: var(--color-highlight-ink); }
 .stage-price[data-tier="starter"] { background: var(--tier-starter); }
 .stage-price[data-tier="full"] { background: var(--tier-full); }
-.stage-price[data-tier="gold"] { background: var(--tier-gold); color: var(--color-ink); }
+.stage-price[data-tier="featured"] { background: var(--tier-featured); }
 .hx-price-row[data-tier="starter"] .hx-price { color: var(--tier-starter); }
-.hx-price-row[data-tier="gold"] .hx-price { color: var(--tier-gold-ink); }
-.hx-price-row[data-tier="gold"] .hx-price-box { border-color: var(--tier-gold); border-width: 2px; }
+.hx-price-row[data-tier="featured"] .hx-price { color: var(--tier-featured-ink); }
+.hx-price-row[data-tier="featured"] .hx-price-box { border-color: var(--tier-featured); }
 /* Our own prices in a stat row take their tier colour. */
 .stat-figure--starter { color: var(--color-blue); }
-.stat-figure--gold { color: var(--color-gold-ink); }
+.stat-figure--featured { color: var(--color-highlight-ink); }
 .stat-figure--full { color: var(--color-navy); }
-.stat-item--gold { border-top-color: var(--color-gold) !important; border-top-width: 2px; }
+.stat-item--featured { border-top-color: var(--color-highlight) !important; }
 /* PitchFest offer strip, the first line of the fixed header. */
-.promo-banner { display: flex; align-items: center; justify-content: center; gap: 14px; height: var(--banner-h); padding: 0 16px; background: var(--color-gold); color: var(--color-ink); font-size: 13px; font-weight: 500; letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; }
+.promo-banner { display: flex; align-items: center; justify-content: center; gap: 14px; height: var(--banner-h); padding: 0 16px; background: var(--color-highlight); color: var(--color-paper); font-size: 13px; font-weight: 500; letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; }
 .promo-cta { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
 .promo-banner:hover .promo-cta { text-decoration-thickness: 2px; }
 @media (max-width: 400px) { .promo-banner { font-size: 12px; gap: 10px; padding: 0 12px; } }
 @media (max-width: 340px) { .promo-banner { font-size: 11px; gap: 8px; padding: 0 8px; } }
+
+/* Shared sizing for pricing actions, with content allowed to grow at larger text sizes. */
+.copy-actions .btn, .copy-actions .cta-link { min-block-size: 44px; }
+.stage-box:focus-visible, .copy-actions :is(a, button):focus-visible, .promo-banner:focus-visible { outline: 3px solid var(--color-navy); outline-offset: 3px; }
+.promo-banner:focus-visible { outline-color: var(--color-paper); outline-offset: -4px; }
+@media (max-width: 479px) {
+  .copy-actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .copy-actions :is(.btn, .cta-link) { width: 100%; max-width: 100%; justify-content: center; margin-inline: 0; }
+  .hero-center .hero-price { display: inline-block; margin: 0; font-size: inherit; line-height: inherit; white-space: nowrap; }
+  .price-builder .quantity-line { flex-wrap: wrap; gap: .75rem; }
+  .price-builder .quantity-line > label { flex: 1 1 100%; }
+}
+@media (max-width: 359px) {
+  .stage-row { grid-template-columns: 30px minmax(0, 1fr); gap: 8px; }
+  .stage-num { font-size: 33px; }
+  .stage-price { padding-inline: 10px; gap: 8px; }
+  .hx-price-row { grid-template-columns: 77px minmax(0, 1fr); gap: 7px; }
+  .hx-price { font-size: 23px; }
+}

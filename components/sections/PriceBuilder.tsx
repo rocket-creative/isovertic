@@ -63,7 +63,7 @@ export function PriceBuilder({ list = "web" }: { list?: "web" | "automation" }) 
   )}`;
 
   return (
-    <div className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">
+    <div className="price-builder mt-10 grid gap-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">
       <div>
         {groups.map((g) => (
           <fieldset key={g.title} className="mb-10 border-t border-ink pt-4">
@@ -73,12 +73,12 @@ export function PriceBuilder({ list = "web" }: { list?: "web" | "automation" }) 
                 const on = Boolean(qty[item.id]);
                 return (
                   <li key={item.id} className="border-b border-rule py-4">
-                    <div className="flex items-start gap-4">
+                    <div className={`flex items-start gap-4${item.quantity ? " quantity-line" : ""}`}>
                       {item.quantity ? (
                         <div className="flex shrink-0 items-center border border-rule">
-                          <button type="button" onClick={() => step(item, -1)} disabled={!on} aria-label={`${c.remove}: ${item.name}`} className="h-9 w-9 text-lg disabled:opacity-30">−</button>
+                          <button type="button" onClick={() => step(item, -1)} disabled={!on} aria-label={`${c.remove}: ${item.name}`} className="h-11 w-11 text-lg disabled:opacity-30">−</button>
                           <output aria-live="polite" className="w-8 text-center text-[15px] tabular-nums">{qty[item.id] ?? 0}</output>
-                          <button type="button" onClick={() => step(item, 1)} aria-label={`${c.add}: ${item.name}`} className="h-9 w-9 text-lg">+</button>
+                          <button type="button" onClick={() => step(item, 1)} aria-label={`${c.add}: ${item.name}`} className="h-11 w-11 text-lg">+</button>
                         </div>
                       ) : (
                         <input id={`pb-${item.id}`} type="checkbox" checked={on} onChange={() => toggle(item)} className="mt-1 h-5 w-5 shrink-0 accent-navy" />

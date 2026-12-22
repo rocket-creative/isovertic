@@ -58,7 +58,7 @@ function Body({ card, t }: { card: HeroCard; t: number }) {
       <>
         <div className="hx-prices">
           {card.rows.map((r, i) => (
-            <div key={r.value} data-tier={r.value === "$1,295" ? "starter" : r.value === "$5,995" ? "gold" : "full"} className="hx-price-row hx-in" style={at(t + 200 + i * 350)}>
+            <div key={r.value} data-tier={r.value === "$1,295" ? "starter" : r.value === "$5,995" ? "featured" : "full"} className="hx-price-row hx-in" style={at(t + 200 + i * 350)}>
               <p className="hx-price">{r.value}</p>
               <div className="hx-price-box"><strong>{r.name}</strong> {r.info}</div>
             </div>

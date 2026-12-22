@@ -46,7 +46,7 @@ function inline(text: string): React.ReactNode[] {
 
 function Buttons({ links }: { links: readonly CopyLink[] }) {
   return (
-    <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+    <div className="copy-actions mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
       {links.map((l, i) =>
         i === 0 ? (
           <Link key={l.label} href={l.href} className="btn btn-solid">{l.label} <Arrow /></Link>
@@ -105,9 +105,9 @@ function Block({ b }: { b: CopyBlock }) {
         <ul className="mt-12 grid gap-10 md:grid-cols-3">
           {b.items.map((s, i) => {
             const m = s.match(/^\*\*(.+?)\*\*\s*(.*)$/);
-            const tier = m ? (/\$5,995/.test(m[1]) ? "gold" : /\$1,295/.test(m[1]) ? "starter" : /\$9,995/.test(m[1]) ? "full" : "") : "";
+            const tier = m ? (/\$5,995/.test(m[1]) ? "featured" : /\$1,295/.test(m[1]) ? "starter" : /\$9,995/.test(m[1]) ? "full" : "") : "";
             return (
-              <RevealBlock as="li" key={s} delay={i * 120} className={`border-t border-ink pt-5${tier === "gold" ? " stat-item--gold" : ""}`}>
+              <RevealBlock as="li" key={s} delay={i * 120} className={`border-t border-ink pt-5${tier === "featured" ? " stat-item--featured" : ""}`}>
                 {m ? (
                   <>
                     <CountText text={m[1]} className={`stat-figure${tier ? ` stat-figure--${tier}` : ""}`} />
@@ -229,8 +229,7 @@ function firstSentence(text: string): string {
   return m ? m[0] : text;
 }
 
-// The website price in a headline gets its own line at display size. The sentence stays intact for readers
-// and crawlers. Only $5,995 gets this; other prices in headlines stay in the running text.
+// Feature the website price on wider screens, while keeping the full sentence and punctuation intact.
 function heroTitle(h1: string): React.ReactNode {
   const m = h1.match(/^(.*?)(\$5,995)([.,]?)\s*(.*)$/);
   if (!m) return h1;
@@ -239,7 +238,7 @@ function heroTitle(h1: string): React.ReactNode {
       {m[1]}
       <span className="hero-price">
         {m[2]}
-        {m[3] && <span className="sr-only">{m[3]}</span>}
+        {m[3]}
       </span>{" "}
       {m[4]}
     </>
